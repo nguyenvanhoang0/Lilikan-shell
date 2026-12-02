@@ -1,0 +1,1181 @@
+<!doctype html>
+<html lang="vi" data-keeps-drags="" style="touch-action: pan-x pan-y; overscroll-behavior: none;"><head>
+
+
+<meta charset="utf-8">
+<title>Lilikan · Hồ sơ Wiki</title>
+
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&amp;display=swap"><style>.sc-placeholder { background: color-mix(in srgb, currentcolor 8%, transparent 92%); border: 1px solid color-mix(in srgb, currentcolor, transparent); border-radius: 2px; box-sizing: border-box; overflow: hidden; }
+@keyframes sc-shine { 
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+html.sc-dc-streaming .sc-placeholder, html.sc-dc-streaming .sc-interp.sc-missing { position: relative; background: color-mix(in srgb, currentcolor 5%, transparent 95%); border-color: transparent; }
+html.sc-dc-streaming .sc-placeholder::before, html.sc-dc-streaming .sc-interp.sc-missing::before { content: ""; position: absolute; inset: 0px; pointer-events: none; background: linear-gradient(90deg, rgba(217, 119, 87, 0) 25%, rgba(247, 225, 211, 0.95) 37%, rgba(217, 119, 87, 0) 63%) 0% 0% / 400% 100%; animation: 1.4s ease 0s infinite normal none running sc-shine; }
+html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before, html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before { animation: auto ease 0s 1 normal none running none; background: color-mix(in srgb, currentcolor 8%, transparent 92%); }
+.sc-placeholder-error { padding: 4px 8px; font: 11px / 1.4 ui-monospace, monospace; color: color-mix(in srgb, currentcolor 70%, transparent 30%); word-break: break-word; }
+.sc-interp.sc-missing { display: inline-block; width: 2em; height: 1em; overflow: hidden; vertical-align: text-bottom; background: rgba(255, 255, 255, 0.3); border: 1px solid rgba(0, 0, 0, 0.5); border-radius: 2px; box-sizing: border-box; color: transparent; user-select: none; }
+.sc-interp.sc-unresolved { font-family: ui-monospace, monospace; font-size: 0.85em; color: color-mix(in srgb, currentcolor, transparent); background: color-mix(in srgb, currentcolor 10%, transparent 90%); border-radius: 3px; padding: 0px 3px; }
+.sc-host.sc-has-error { position: relative; }
+.sc-logic-error { position: absolute; top: 8px; left: 8px; z-index: 2147483647; max-width: 60ch; padding: 6px 10px; background: rgb(176, 0, 32); color: rgb(255, 255, 255); font: 12px / 1.4 ui-monospace, monospace; border-radius: 4px; white-space: pre-wrap; pointer-events: none; }
+@media print {
+  @page { margin: 0.5cm; }
+  figure, table { break-inside: avoid; }
+  #dc-root, #dc-root > .sc-host { height: auto; }
+  *, ::before, ::after { print-color-adjust: exact; backdrop-filter: none !important; animation-delay: -99s !important; animation-duration: 0.001s !important; animation-iteration-count: 1 !important; animation-fill-mode: both !important; animation-play-state: running !important; transition-duration: 0s !important; }
+}
+x-dc { display: none !important; }
+.dd { position: relative; display: inline-block; vertical-align: middle; max-width: 100%; width: max-content; justify-self: start; margin: 0px; }
+.dd-btn { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; height: 32px; padding: 0px 9px 0px 12px; border: 1px solid var(--ctl); border-radius: 9px; background: var(--surface); font-size: 12.5px; color: var(--ink); cursor: pointer; }
+.dd-btn:hover { background: var(--line2); }
+.dd-btn[aria-expanded="true"] { border-color: var(--accent); }
+.dd-btn > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dd-btn > svg { flex: 0 0 auto; width: 12px; height: 12px; color: var(--muted); }
+.dd-bk { position: fixed; inset: 0px; z-index: 59; background: transparent; }
+.dd-menu { position: absolute; z-index: 60; top: calc(100% + 4px); left: 0px; min-width: 220px; width: max-content; max-width: min(420px, 92vw); max-height: 340px; overflow: auto; display: flex; flex-direction: column; gap: 1px; padding: 4px; background: var(--surface); border: 1px solid var(--ctl); border-radius: 10px; box-shadow: rgba(0, 0, 0, 0.14) 0px 8px 24px; }
+.dd-list { display: flex; flex-direction: column; gap: 1px; }
+.dd-q { flex: 0 0 auto; height: 30px; margin: 2px 2px 6px; padding: 0px 10px; border: 1px solid var(--ctl); border-radius: 7px; background: var(--bg); font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-size: 13px; color: var(--ink); }
+.dd-none { margin: 6px 10px; font-size: 12.5px; color: var(--muted); }
+.dd-list > button { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 1px 8px; flex: 0 0 auto; width: 100%; min-height: 32px; height: auto; margin: 0px; padding: 6px 10px 6px 28px; border: 0px; border-radius: 6px; background: transparent; text-align: left; font-size: 13px; line-height: 1.35; color: var(--ink); cursor: pointer; }
+.dd-list > button:hover { background: var(--line2); }
+.dd-list > button[aria-selected="true"] { background: var(--sel); }
+.dd-list > button[aria-selected="true"]::before { content: "✓"; position: absolute; left: 10px; top: 6px; color: var(--accent); }
+.dd-list > button[aria-disabled="true"] { opacity: 0.45; cursor: default; }
+.dd-list > button > * { max-width: 100%; }
+.dd-list > button > div { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; width: 100%; }
+.dd-menu [class*="radio"], .dd-menu [class*="-chk"], .dd-menu [class*="check"] { display: none; }
+body { margin: 0px; }
+.app { position: relative; display: flex; height: 900px; overflow: hidden; font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; font-size: 14px; color: var(--ink); background: var(--bg); }
+.app * { box-sizing: border-box; }
+:where(.app) button, :where(.app) input { font: inherit; color: inherit; }
+:where(.app) button { cursor: pointer; }
+.app :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; box-shadow: 0 0 0 4px var(--halo); }
+.app[data-nav="right"] { flex-direction: row-reverse; }
+.app[data-nav="top"] { flex-direction: column; }
+.app[data-nav="bottom"] { flex-direction: column-reverse; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; }
+.nav { flex: 0 0 var(--navW); display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 0px; background: var(--rail); }
+.app[data-nav="top"] .nav, .app[data-nav="bottom"] .nav { flex-direction: row; padding: 0px 14px; }
+.logo { position: relative; flex: 0 0 auto; width: 38px; height: 38px; margin-bottom: 10px; border-radius: 11px; background: var(--logoBg); border: 1px solid var(--logoLine); display: grid; place-items: center; }
+.app[data-nav="top"] .logo, .app[data-nav="bottom"] .logo { margin: 0px 10px 0px 0px; }
+.logo b { font-family: "Source Serif 4", Georgia, serif; font-weight: 500; font-size: 26px; line-height: 1; color: rgb(243, 239, 227); margin-top: -2px; }
+.logo i { position: absolute; left: 24px; bottom: 8px; width: 5px; height: 5px; border-radius: 50%; background: rgb(224, 174, 138); }
+.spring { flex: 1 1 auto; }
+.nb { flex: 0 0 auto; width: var(--nbS); height: var(--nbS); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 0px; border: 0px; border-radius: 12px; background: transparent; color: var(--railInk); }
+.nb:hover { background: var(--railHover); }
+.nb[aria-current="page"] { background: var(--railOn); color: var(--railOnInk); }
+.nb[aria-disabled="true"] { opacity: 0.45; cursor: default; }
+.nb svg, .ico { flex: 0 0 auto; width: 20px; height: 20px; fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.nbt { display: none; font-size: 10.5px; line-height: 1.1; text-align: center; }
+.app[data-size="l"] .nbt { display: block; }
+.body { position: relative; flex: 1 1 0px; min-width: 0px; min-height: 0px; display: flex; flex-direction: column; }
+.page { flex: 1 1 0px; min-height: 0px; display: flex; overflow: hidden; }
+.sb { flex: 0 0 30px; display: flex; align-items: center; gap: 2px; padding: 0px 10px; border-top: 1px solid var(--line2); background: var(--bg2); font-size: 12px; color: var(--muted); }
+.app[data-st="top"] .sb { order: -1; border-top: 0px; border-bottom: 1px solid var(--line2); }
+.app[data-st="hide"] .sb { display: none; }
+.si { display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0px 8px; border: 0px; border-radius: 6px; background: transparent; color: var(--muted); font-size: 12px; white-space: nowrap; }
+.si:hover { background: var(--line2); color: var(--ink); }
+.si.end { margin-left: auto; }
+[data-tone="ok"] { color: var(--accent); }
+[data-tone="warn"] { color: var(--warn); }
+[data-tone="err"] { color: var(--errText); font-weight: 600; }
+.dot { flex: 0 0 auto; width: 8px; height: 8px; border-radius: 50%; background: currentcolor; }
+[data-tone="warn"] .dot { background: transparent; border: 2px solid; }
+[data-tone="err"] .dot { border-radius: 2px; }
+.kick { margin: 0px 0px 6px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.h1 { margin: 0px; font-family: "Source Serif 4", Georgia, serif; font-weight: 500; font-size: 34px; line-height: 1.15; }
+.lead { margin: 8px 0px 0px; max-width: 720px; font-size: 14px; line-height: 1.6; color: var(--ink2); }
+.btn { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0px 12px; border: 1px solid var(--ctl); border-radius: 8px; background: var(--surface); color: var(--ink); font-size: 13px; white-space: nowrap; }
+.btn:hover { background: var(--sel); }
+.btn.pri { border-color: var(--btn); background: var(--btn); color: var(--onbtn); font-weight: 600; }
+.btn.pri:hover { filter: brightness(1.1); }
+.btn.danger { border-color: var(--err); color: var(--errText); }
+.btn.ghost { border-color: transparent; background: transparent; }
+.btn.ghost:hover { background: var(--line2); }
+.slot { flex: 1 1 0%; overflow: auto; padding: 32px 40px 60px; }
+.slotbox { margin-top: 24px; max-width: 840px; padding: 20px 22px; border: 1.5px dashed var(--ctl); border-radius: 14px; background: var(--surface); }
+.slotbox h2 { margin: 0px 0px 4px; font-size: 15px; }
+.slotbox p { margin: 0px 0px 12px; font-size: 13px; color: var(--muted); }
+.slotbox ul { margin: 0px 0px 16px; padding-left: 20px; font-size: 13.5px; line-height: 1.65; color: var(--ink2); }
+.acts { display: flex; gap: 8px; flex-wrap: wrap; }
+.wr { flex: 1 1 0%; min-width: 0px; display: flex; flex-direction: column; }
+.wh { flex: 0 0 48px; display: flex; align-items: center; gap: 12px; padding: 0px 18px; border-bottom: 1px solid var(--line); background: var(--bg); }
+.crumb { flex: 1 1 0%; min-width: 0px; font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.save { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0px 6px; border: 0px; border-radius: 6px; background: transparent; font-size: 12.5px; white-space: nowrap; }
+.chip { height: 28px; padding: 0px 10px; border: 1px solid var(--ctl); border-radius: 99px; background: var(--surface); font-size: 12.5px; white-space: nowrap; }
+.desk { flex: 1 1 0%; min-height: 0px; overflow: auto; background: var(--desk); }
+.pk { margin: 0px 0px 6px; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); }
+.later { position: absolute; right: 16px; top: 60px; width: 230px; padding: 12px 14px; border: 1.5px dashed var(--ctl); border-radius: 12px; background: var(--surface); font-size: 12.5px; line-height: 1.5; color: var(--ink2); }
+.later b { display: block; margin-bottom: 4px; color: var(--ink); }
+.empty { margin: auto; max-width: 440px; text-align: center; }
+.empty p { color: var(--muted); font-size: 14px; line-height: 1.6; }
+.set { flex: 1 1 0%; min-width: 0px; display: flex; }
+.side { flex: 0 0 272px; display: flex; flex-direction: column; gap: 12px; padding: 24px 14px 14px; border-right: 1px solid var(--line); background: var(--bg2); overflow: auto; }
+.side .h1 { margin: 0px 8px; font-size: 30px; }
+.sbox { position: relative; display: block; }
+.sbox .ico { position: absolute; left: 11px; top: 10px; width: 18px; height: 18px; color: var(--muted); }
+.inp { width: 100%; height: 38px; padding: 0px 12px 0px 36px; border: 1.5px solid var(--ctl); border-radius: 10px; background: var(--surface); color: var(--ink); font-size: 13.5px; }
+.inp:focus { border-color: var(--accent); outline: 0px; }
+.grps { display: flex; flex-direction: column; gap: 2px; }
+.grp { width: 100%; display: flex; align-items: center; gap: 10px; min-height: 50px; padding: 6px 10px; border: 0px; border-radius: 10px; background: transparent; text-align: left; }
+.grp:hover { background: var(--line2); }
+.grp[aria-current="page"] { background: var(--surface); box-shadow: inset 3px 0 0 var(--accent); }
+.gt { flex: 1 1 0%; min-width: 0px; display: flex; flex-direction: column; }
+.gt b { font-size: 13.5px; font-weight: 600; }
+.gt small { font-size: 12px; color: var(--muted); }
+.cnt { flex: 0 0 auto; min-width: 20px; height: 20px; padding: 0px 6px; border-radius: 99px; background: var(--accent); color: var(--onaccent); font-size: 11px; font-weight: 700; display: grid; place-items: center; }
+.side .back { margin-top: auto; justify-content: flex-start; }
+.main { flex: 1 1 0%; min-width: 0px; overflow: auto; padding: 28px 40px 90px; }
+.mh { display: flex; align-items: flex-start; gap: 16px; max-width: 1000px; }
+.mh > div { flex: 1 1 0%; }
+.tabs { display: flex; gap: 4px; max-width: 1000px; margin-top: 18px; border-bottom: 1px solid var(--line); }
+.tab { height: 38px; margin-bottom: -1px; padding: 0px 12px; border-width: 0px 0px 2.5px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; background: transparent; font-size: 13.5px; }
+.tab[aria-selected="true"] { border-bottom-color: var(--accent); }
+.blk { max-width: 1000px; margin-top: 26px; }
+.blk h3 { margin: 0px 0px 4px; font-size: 12px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.row { position: relative; display: flex; align-items: center; gap: 18px; padding: 13px 0px 13px 14px; border-bottom: 1px solid var(--line2); }
+.row[data-changed="true"]::before { content: ""; position: absolute; left: 0px; top: 15px; bottom: 15px; width: 3px; border-radius: 2px; background: var(--accent); }
+.rl { flex: 1 1 0%; min-width: 0px; }
+.rlh { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.lab { font-size: 14px; font-weight: 600; }
+.scope { display: inline-flex; align-items: center; height: 20px; padding: 0px 7px; border-radius: 99px; background: var(--sel); color: var(--ink2); font-size: 11px; font-weight: 600; }
+.scope[data-k="new"] { background: var(--accentBg); color: var(--accent); }
+.ms { display: inline-flex; align-items: center; height: 20px; padding: 0px 7px; border-radius: 99px; background: var(--warnBg); color: var(--warn); font-size: 11px; font-weight: 600; }
+.desc { margin: 3px 0px 0px; max-width: 520px; font-size: 12.5px; line-height: 1.5; color: var(--muted); }
+.rc { flex: 0 0 auto; max-width: 580px; display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 8px; }
+.rr { flex: 0 0 32px; display: flex; justify-content: center; }
+.rst { width: 30px; height: 30px; border: 0px; border-radius: 8px; background: transparent; color: var(--muted); font-size: 16px; }
+.rst:hover { background: var(--line2); color: var(--ink); }
+.seg { display: inline-flex; flex-wrap: wrap; max-width: 100%; vertical-align: middle; gap: 0px; padding: 0px; border: 1px solid var(--ctl); border-radius: 9px; background: var(--surface); overflow: hidden; }
+.seg button { height: 30px; padding: 0px 12px; border-top: 0px; border-right: 0px; border-bottom: 0px; border-image: none; border-left: 1px solid var(--line); border-radius: 0px; background: transparent; font-size: 12.5px; color: var(--ink2); }
+.seg button:first-child { border-left: 0px; }
+.seg button:hover { background: var(--line2); }
+.seg button[aria-checked="true"] { background: var(--accent); color: var(--onaccent); }
+.seg button[aria-checked="true"] .ico { color: inherit; }
+.seg button[aria-disabled="true"] { opacity: 0.45; cursor: default; }
+.sw { display: inline-flex; align-items: center; gap: 8px; height: 30px; padding: 0px 4px; border: 0px; background: transparent; font-size: 12.5px; }
+.trk { position: relative; flex: 0 0 auto; width: 38px; height: 22px; border-radius: 11px; border: 1.5px solid var(--ctl); background: var(--surface); }
+.knb { position: absolute; top: 2px; left: 2px; width: 15px; height: 15px; border-radius: 50%; background: var(--ctl); transition: left 0.15s; }
+.app[data-motion="none"] .knb { transition: none; }
+.sw[aria-checked="true"] .trk { border-color: var(--accent); background: var(--accent); }
+.sw[aria-checked="true"] .knb { left: 18px; background: var(--onaccent); }
+.sw[aria-disabled="true"] { opacity: 0.5; cursor: default; }
+.step { display: flex; align-items: center; border: 1px solid var(--ctl); border-radius: 10px; background: var(--surface); }
+.step button { width: 34px; height: 32px; border: 0px; background: transparent; font-size: 16px; }
+.step button[aria-disabled="true"] { opacity: 0.4; cursor: default; }
+.step output { min-width: 96px; text-align: center; font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.chk { display: inline-flex; align-items: center; gap: 7px; height: 30px; padding: 0px 10px; border: 1px solid var(--ctl); border-radius: 8px; background: var(--surface); font-size: 12.5px; }
+.box { flex: 0 0 auto; width: 16px; height: 16px; border-radius: 4px; border: 1.5px solid var(--ctl); background: var(--surface); color: var(--onaccent); font-size: 11px; line-height: 13px; text-align: center; }
+.chk[aria-checked="true"] { border-color: var(--accent); }
+[aria-checked="true"] > .box { border-color: var(--accent); background: var(--accent); }
+[aria-disabled="true"] > .box { color: var(--muted); }
+.info { font-size: 13px; font-weight: 600; }
+.note { margin: 10px 0px 0px; font-size: 12.5px; color: var(--muted); }
+.noq { margin-top: 30px; font-size: 14px; color: var(--muted); }
+.pv { margin-top: 10px; padding: 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--desk); }
+.pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0px 12px; }
+.pill { height: 28px; padding: 0px 11px; border: 1px solid var(--ctl); border-radius: 99px; background: var(--surface); font-size: 12px; }
+.pill[aria-pressed="true"] { border-color: var(--accent); background: var(--sel); }
+.krow { display: grid; grid-template-columns: minmax(0px, 1fr) 190px 200px 90px; gap: 12px; align-items: center; padding: 9px 4px; border-bottom: 1px solid var(--line2); font-size: 13px; }
+.krow[data-cap="true"] { background: var(--sel); border-bottom: 0px; }
+.khead { padding-bottom: 8px; border-bottom: 1px solid var(--line); font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.krow b { display: block; font-weight: 600; }
+.krow small { font-size: 12px; color: var(--muted); }
+.kbd { display: inline-flex; align-items: center; height: 26px; padding: 0px 9px; border-top-color: ; border-top-style: ; border-top-width: ; border-right-color: ; border-right-style: ; border-right-width: ; border-bottom-color: ; border-bottom-style: ; border-left-color: ; border-left-style: ; border-left-width: ; border-image-source: ; border-image-slice: ; border-image-width: ; border-image-outset: ; border-image-repeat: ; border-bottom-width: 2px; border-radius: 6px; background: var(--surface); font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; }
+.kbd.none { border: 0px; background: transparent; color: var(--muted); font-family: inherit; }
+.kst { font-size: 12px; }
+.capbar { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; padding: 8px 10px 12px; background: var(--sel); border-bottom: 1px solid var(--line2); font-size: 12.5px; }
+.presets { display: grid; grid-template-columns: repeat(3, minmax(0px, 1fr)); gap: 12px; margin-top: 8px; }
+.preset { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-height: 118px; padding: 14px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--surface); text-align: left; }
+.preset[aria-checked="true"] { border-color: var(--accent); background: var(--sel); }
+.preset > span { font-size: 12.5px; line-height: 1.5; color: var(--muted); }
+.preset small { margin-top: auto; font-size: 12px; font-weight: 600; color: var(--accent); }
+.bk { display: flex; align-items: center; gap: 14px; margin-top: 8px; padding: 14px 16px; border: 1.5px solid var(--accent); border-radius: 12px; background: var(--surface); }
+.bk[data-tone="err"] { border-color: var(--err); background: var(--errBg); }
+.bki { flex: 0 0 auto; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: var(--onaccent); font-weight: 700; }
+.bk[data-tone="err"] .bki { border-radius: 6px; background: var(--err); }
+.bk > div { flex: 1 1 0%; }
+.bk b { display: block; font-size: 14px; color: var(--ink); }
+.bk > div > span { font-size: 12.5px; color: var(--ink2); }
+.brow { display: grid; grid-template-columns: minmax(0px, 1fr) 220px 180px; gap: 12px; align-items: center; padding: 9px 4px; border-bottom: 1px solid var(--line2); font-size: 13px; }
+.bst { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 600; }
+.scrim { position: absolute; inset: 0px; z-index: 40; display: grid; place-items: center; background: rgba(15, 25, 20, 0.42); }
+.dlg { width: 540px; max-width: calc(100% - 40px); padding: 20px 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); box-shadow: rgba(15, 25, 20, 0.35) 0px 24px 60px; }
+.dlg h2 { margin: 0px 0px 8px; font-size: 17px; }
+.dlg p { margin: 0px 0px 14px; font-size: 13.5px; line-height: 1.6; color: var(--ink2); }
+.dlg .acts { justify-content: flex-end; margin-top: 16px; }
+.ditem { width: 100%; display: flex; align-items: flex-start; gap: 10px; padding: 8px 6px; border: 0px; border-radius: 8px; background: transparent; text-align: left; }
+.ditem:hover { background: var(--line2); }
+.ditem b { display: block; font-size: 13.5px; }
+.ditem small { font-size: 12.5px; color: var(--muted); }
+.dock { position: absolute; right: 16px; bottom: 46px; z-index: 20; width: 240px; border: 1px solid var(--ctl); border-radius: 12px; background: var(--surface); box-shadow: 0 10px 28px var(--shadow); }
+.app[data-st="top"] .dock, .app[data-st="hide"] .dock { bottom: 16px; }
+.dockh { width: 100%; display: flex; align-items: center; justify-content: space-between; height: 34px; padding: 0px 12px; border: 0px; background: transparent; font-size: 12.5px; font-weight: 600; }
+.dockb { display: flex; flex-direction: column; gap: 5px; padding: 0px 12px 12px; }
+.dockb p { margin: 4px 0px 0px; font-size: 11.5px; color: var(--muted); }
+.dk { width: 100%; min-height: 28px; padding: 4px 10px; border: 1px solid var(--ctl); border-radius: 8px; background: var(--surface); font-size: 12px; text-align: left; }
+.dk[aria-pressed="true"] { border-color: var(--accent); background: var(--sel); }
+.toast { position: absolute; left: 50%; bottom: 46px; z-index: 30; transform: translateX(-50%); display: flex; align-items: center; gap: 12px; padding: 10px 16px; border-radius: 12px; background: var(--btn); color: var(--onbtn); font-size: 13px; white-space: nowrap; box-shadow: rgba(15, 25, 20, 0.3) 0px 12px 32px; }
+.app[data-st="top"] .toast, .app[data-st="hide"] .toast { bottom: 16px; }
+.toast button { height: 26px; padding: 0px 8px; border: 1px solid; border-radius: 7px; background: transparent; font-size: 12px; opacity: 0.85; }
+.topbar { order: -2; flex: 0 0 48px; display: flex; align-items: center; gap: 16px; padding: 0px 24px; border-bottom: 1px solid var(--line); background: var(--bg); }
+.wm { font-family: "Source Serif 4", Georgia, serif; font-size: 18px; letter-spacing: 0.32em; color: var(--ink); }
+.tcrumb { display: flex; align-items: center; gap: 8px; padding-left: 16px; border-left: 1px solid var(--line); font-size: 13px; color: var(--muted); min-width: 0px; }
+.tcrumb b { color: var(--ink); font-weight: 600; }
+.crl { border: 0px; background: transparent; padding: 2px 4px; border-radius: 6px; font-size: 13px; color: var(--muted); }
+.crl:hover { background: var(--line2); color: var(--ink); }
+.lib { flex: 1 1 0%; min-width: 0px; display: flex; flex-direction: column; padding: 26px 36px 0px; }
+.lh { display: flex; align-items: flex-end; gap: 20px; }
+.lht { flex: 1 1 0%; min-width: 0px; }
+.meta { margin: 4px 0px 0px; font-size: 13px; color: var(--muted); }
+.hero { margin: 0px; font-family: "Source Serif 4", Georgia, serif; font-weight: 500; font-size: 40px; line-height: 1.15; }
+.lha { flex: 0 0 auto; align-items: center; }
+.btn.lg { height: 46px; padding: 0px 18px; font-size: 15px; border-radius: 10px; }
+.btn .ico { width: 17px; height: 17px; }
+.kbd.sm { height: 20px; padding: 0px 6px; font-size: 11px; border-bottom-width: 1px; color: var(--muted); }
+.popw { position: relative; display: inline-flex; }
+.pop { position: absolute; top: calc(100% + 6px); left: 0px; z-index: 25; min-width: 220px; padding: 6px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); box-shadow: 0 14px 36px var(--shadow); }
+.pop.r { left: auto; right: 0px; }
+.mi { width: 100%; display: flex; align-items: center; gap: 8px; min-height: 34px; padding: 6px 10px; border: 0px; border-radius: 8px; background: transparent; font-size: 13px; text-align: left; }
+.mi:hover { background: var(--line2); }
+.mi[aria-selected="true"] { background: var(--sel); }
+.mi .mk { width: 14px; color: var(--accent); }
+.mi > span:first-child:not(.mk):not(.glyph) { flex: 1 1 0%; }
+.sbar2 { display: flex; align-items: center; gap: 12px; margin-top: 16px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.sbar2 b { display: block; font-size: 15px; }
+.sbar2 small { font-size: 12.5px; color: var(--muted); }
+.ltabs { display: flex; align-items: flex-end; gap: 16px; margin-top: 18px; border-bottom: 1px solid var(--line); }
+.tablist { flex: 1 1 0%; display: flex; gap: 2px; min-width: 0px; }
+.ltabs .seg { margin-bottom: 8px; }
+.tabL { display: inline-flex; align-items: center; gap: 7px; height: 42px; margin-bottom: -1px; padding: 0px 13px; border-width: 0px 0px 2.5px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; background: transparent; font-size: 14px; }
+.tabL:hover { color: var(--accent); }
+.tabL[aria-selected="true"] { border-bottom-color: var(--accent); }
+.tcount { font-size: 12px; color: var(--muted); font-weight: 400; }
+.crow { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.clab { font-size: 12.5px; color: var(--muted); margin-right: 2px; }
+.chipS { height: 28px; padding: 0px 11px; border: 1px solid var(--ctl); border-radius: 99px; background: var(--surface); font-size: 12.5px; }
+.chipS:hover { background: var(--line2); }
+.chipS[aria-checked="true"], .chipS[aria-pressed="true"] { border-color: var(--accent); background: var(--sel); }
+.ltool { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.ltool .inp { height: 36px; }
+.ltool .sbox .ico { top: 9px; }
+.ltool .btn { height: 36px; }
+.muted2 { color: var(--muted); }
+.btn[data-on="true"] { border-color: var(--accent); background: var(--sel); }
+.vt { display: flex; gap: 2px; padding: 2px; border: 1px solid var(--ctl); border-radius: 10px; background: var(--surface); }
+.ibtn { width: 34px; height: 30px; display: grid; place-items: center; padding: 0px; border: 0px; border-radius: 8px; background: transparent; font-size: 16px; }
+.ibtn:hover { background: var(--line2); }
+.ibtn[aria-pressed="true"] { background: var(--accent); color: var(--onaccent); }
+.ibtn[aria-disabled="true"] { opacity: 0.4; cursor: default; }
+.ibtn.bd { border: 1px solid var(--ctl); background: var(--surface); }
+.advp { display: flex; align-items: flex-start; gap: 22px; flex-wrap: wrap; margin-top: 12px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.fct { display: flex; flex-direction: column; gap: 6px; }
+.lbody { flex: 1 1 0%; min-height: 0px; display: flex; gap: 24px; margin-top: 14px; }
+.lcol { flex: 1 1 0%; min-width: 0px; overflow: auto; padding-bottom: 16px; }
+.lrow { width: 100%; display: grid; gap: 16px; align-items: center; padding: 8px 12px; border-top: 0px; border-right: 0px; border-left: 0px; border-image: none; border-bottom: 1px solid var(--line2); background: transparent; text-align: left; }
+.lrow:hover { background: var(--line2); }
+button.lrow[aria-current="true"] { background: var(--sel); box-shadow: inset 3px 0 0 var(--accent); }
+.lhead { position: sticky; top: 0px; z-index: 1; padding: 8px 12px; border-bottom: 1px solid var(--line); background: var(--bg); font-size: 12px; color: var(--muted); }
+.lhead:hover { background: var(--bg); }
+.lname { display: flex; align-items: center; gap: 12px; min-width: 0px; }
+.lt2 { min-width: 0px; display: flex; flex-direction: column; }
+.lt2 b, .lt2 small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lt2 b { font-size: 14px; font-weight: 600; }
+.lt2 small { font-size: 12px; color: var(--muted); }
+.lc { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cards { display: grid; gap: 16px; }
+.cards.band { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.cards.spine { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 22px; }
+.card { display: flex; flex-direction: column; align-items: stretch; padding: 0px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); text-align: left; overflow: hidden; }
+.card:hover { border-color: var(--ctl); }
+.card[aria-current="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.bandc { display: grid; place-items: center; width: 100%; padding: 0px 10px; color: rgb(255, 255, 255); font-family: "Source Serif 4", Georgia, serif; font-size: 22px; text-align: center; text-shadow: rgba(0, 0, 0, 0.3) 0px 1px 3px; }
+.cbody { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px 14px; }
+.cbody b { font-size: 14px; font-weight: 600; }
+.cbody small { font-size: 12px; color: var(--muted); }
+.cards.spine .card { border: 0px; background: transparent; overflow: visible; }
+.cards.spine .card[aria-current="true"] { box-shadow: none; }
+.cards.spine .card[aria-current="true"] .spinec { outline: 3px solid var(--accent); outline-offset: 3px; }
+.cards.spine .cbody { padding: 12px 2px 0px; }
+.spinec { position: relative; display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 3 / 4; padding: 18px 18px 16px 26px; border-radius: 10px; color: rgb(255, 255, 255); box-shadow: inset 9px 0 0 rgba(0,0,0,.16),0 10px 24px var(--shadow); }
+.spinec b { font-family: "Source Serif 4", Georgia, serif; font-weight: 400; font-size: 25px; line-height: 1.2; text-shadow: rgba(0, 0, 0, 0.3) 0px 1px 3px; }
+.spinec small { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; text-shadow: rgba(0, 0, 0, 0.45) 0px 1px 2px; }
+.laside { flex: 0 0 330px; overflow: auto; padding: 4px 0px 20px 24px; border-left: 1px solid var(--line); }
+.ex { margin: 0px 0px 16px; font-family: "Source Serif 4", Georgia, serif; font-size: 15px; line-height: 1.7; color: var(--ink2); }
+.dl { display: grid; grid-template-columns: 110px 1fr; gap: 8px 12px; margin: 0px 0px 18px; font-size: 13px; }
+.dl dt { color: var(--muted); }
+.dl dd { margin: 0px; }
+.h3s { margin: 0px 0px 6px; font-size: 12px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.lempty { max-width: 460px; margin: 60px auto; text-align: center; }
+.lempty p { color: var(--muted); font-size: 14px; line-height: 1.6; }
+.pg { flex: 0 0 58px; display: flex; align-items: center; gap: 10px; border-top: 1px solid var(--line); }
+.pgn { min-width: 32px; height: 32px; border: 1.5px solid transparent; border-radius: 8px; background: transparent; font-size: 13px; }
+.pgn:hover { background: var(--line2); }
+.pgn[aria-current="page"] { border-color: var(--accent); background: var(--sel); }
+.brw { display: flex; align-items: center; gap: 4px; padding: 2px; border: 1px solid var(--ctl); border-radius: 10px; background: var(--surface); }
+.bpos { display: flex; flex-direction: column; align-items: center; min-width: 132px; font-size: 11.5px; line-height: 1.25; }
+.bpos b { font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.bpos small { max-width: 180px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mtx { flex: 1 1 0%; min-width: 0px; display: flex; flex-direction: column; }
+.mtx small { font-size: 12px; color: var(--muted); font-weight: 400; }
+.fbar { flex: 0 0 auto; display: flex; align-items: center; gap: 2px; min-height: 48px; padding: 6px 14px; border-bottom: 1px solid var(--line); background: var(--bg); }
+.tb { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 34px; height: 34px; padding: 0px 8px; border: 0px; border-radius: 8px; background: transparent; font-size: 13px; white-space: nowrap; }
+.tb:hover { background: var(--line2); }
+.tb[aria-pressed="true"] { background: var(--accent); color: var(--onaccent); }
+.tb[aria-expanded="true"] { background: var(--sel); }
+.tb[aria-disabled="true"] { opacity: 0.42; cursor: default; }
+.tb.bd2 { border: 1px solid var(--ctl); height: 32px; background: var(--surface); }
+.tb.para { min-width: 130px; justify-content: space-between; }
+.tb .ico { width: 18px; height: 18px; }
+.caret { font-size: 10px; color: var(--muted); }
+.tsep { flex: 0 0 auto; width: 1px; height: 22px; margin: 0px 6px; background: var(--line); }
+.pop.wide { min-width: 300px; }
+.mgrp { padding: 4px 0px; }
+.mgrp + .mgrp { border-top: 1px solid var(--line2); }
+.mgh { margin: 6px 10px 4px; font-size: 11.5px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.mline { display: flex; align-items: center; gap: 2px; }
+.mline .mi { flex: 1 1 0%; }
+.pin { flex: 0 0 auto; width: 32px; height: 32px; display: grid; place-items: center; border: 0px; border-radius: 8px; background: transparent; color: var(--muted); }
+.pin:hover { background: var(--line2); }
+.pin[aria-pressed="true"] { background: var(--sel); color: var(--accent); }
+.pin svg { width: 16px; height: 16px; fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linejoin: round; }
+.pin[aria-pressed="true"] svg { fill: currentcolor; }
+.glyph { flex: 0 0 auto; width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; background: var(--sel); font-family: "Source Serif 4", Georgia, serif; font-size: 16px; }
+.syms { display: flex; gap: 4px; flex-wrap: wrap; padding: 6px 10px 8px; }
+.syms button { width: 32px; height: 32px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); font-family: "Source Serif 4", Georgia, serif; font-size: 16px; }
+.syms button:hover { border-color: var(--ctl); }
+.findbar { flex: 0 0 auto; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 8px 14px; border-bottom: 1px solid var(--line); background: var(--surface); }
+.findbar .inp { height: 34px; }
+.findbar .sbox .ico { top: 8px; }
+.hit { background: var(--hi); color: rgb(38, 56, 44); border-radius: 2px; }
+.hitcur { background: var(--hiCur); color: rgb(38, 56, 44); border-radius: 2px; box-shadow: 0 0 0 1.5px var(--warn); }
+.selhl { background: var(--accentBg); box-shadow: 0 0 0 1px var(--accent); border-radius: 2px; }
+.selbar { position: absolute; z-index: 6; display: flex; align-items: center; gap: 2px; padding: 4px; border-radius: 10px; background: rgb(31, 46, 39); color: rgb(241, 245, 239); box-shadow: rgba(15, 25, 20, 0.3) 0px 10px 26px; font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+.selbar .tsep { background: rgba(241, 245, 239, 0.25); }
+.sbtn { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; height: 30px; padding: 0px 9px; border: 0px; border-radius: 7px; background: transparent; color: inherit; font-size: 12.5px; text-indent: 0px; }
+.sbtn:hover { background: rgba(241, 245, 239, 0.12); }
+.sbtn svg { width: 15px; height: 15px; fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.wbody { flex: 1 1 0%; min-height: 0px; display: flex; }
+.wbody .desk { flex: 1 1 0%; min-width: 0px; }
+.wbody[data-side="left"] .tcol { order: -1; flex-direction: row-reverse; }
+.wbody[data-side="left"] .tpanel { border-left: 0px; border-right: 1px solid var(--line); }
+.wbody[data-side="left"] .tray { border-left: 0px; border-right: 1px solid var(--line); }
+.tcol { flex: 0 0 auto; display: flex; min-height: 0px; }
+.tpanel { display: flex; flex-direction: column; min-height: 0px; border-left: 1px solid var(--line); background: var(--bg); }
+.tph { flex: 0 0 auto; display: flex; align-items: flex-start; gap: 8px; padding: 16px 16px 10px; }
+.tph > div { flex: 1 1 0%; min-width: 0px; }
+.tph h2 { margin: 0px; font-family: "Source Serif 4", Georgia, serif; font-weight: 500; font-size: 22px; line-height: 1.2; }
+.tpb { flex: 1 1 0%; min-height: 0px; overflow: auto; padding: 0px 16px 20px; display: flex; flex-direction: column; gap: 14px; }
+.tray { flex: 0 0 64px; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 10px 0px; border-left: 1px solid var(--line); background: var(--bg2); }
+.rb { position: relative; width: 52px; min-height: 50px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 4px 0px; border: 0px; border-radius: 10px; background: transparent; color: var(--ink2); }
+.rb:hover { background: var(--line2); }
+.rb[aria-pressed="true"] { background: var(--accent); color: var(--onaccent); }
+.rb svg { width: 19px; height: 19px; fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.rbt { font-size: 10.5px; line-height: 1.1; }
+.rbadge { position: absolute; top: 2px; right: 6px; min-width: 17px; height: 17px; padding: 0px 4px; border-radius: 99px; background: var(--warn); color: var(--surface); font-size: 10.5px; font-weight: 700; display: grid; place-items: center; }
+.rsep { width: 32px; height: 1px; margin: 4px 0px; background: var(--line); }
+.trow { display: flex; align-items: center; gap: 2px; border-bottom: 1px solid var(--line2); }
+.trow[data-cur="true"] { background: var(--sel); box-shadow: inset 3px 0 0 var(--accent); }
+.trb { flex: 1 1 0%; min-width: 0px; display: flex; align-items: center; gap: 8px; min-height: 36px; padding: 4px 8px; border: 0px; background: transparent; text-align: left; font-size: 13px; }
+.trb:hover { background: var(--line2); }
+.trb .crt { flex: 1 1 0%; min-width: 0px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.trb small { flex: 0 0 auto; font-size: 11.5px; color: var(--muted); }
+.trow[data-cur="true"] .crt { font-weight: 700; }
+.sdot { flex: 0 0 auto; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.sdot[data-s="writing"] { border-radius: 2px; background: var(--warn); }
+.sdot[data-s="plan"] { background: transparent; border: 1.5px solid var(--muted); }
+.sdot[data-s="draft"] { background: transparent; border: 1.5px dashed var(--muted); }
+.vrow { width: 100%; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); text-align: left; }
+.vrow:hover { border-color: var(--ctl); }
+.vrow[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 3px 0 0 var(--accent); background: var(--sel); }
+.vrow b { font-size: 14px; }
+.vrow small { font-size: 12px; color: var(--muted); }
+.vrow .warnt { color: var(--warn); font-weight: 600; }
+.mrow { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; }
+.mctl { width: 100%; display: flex; align-items: center; gap: 4px; margin: -2px 0px 8px 22px; }
+.mbtn { flex: 1 1 0%; min-width: 0px; display: flex; align-items: flex-start; gap: 10px; padding: 10px 4px; border-top: 0px; border-right: 0px; border-left: 0px; border-image: none; border-bottom: 1px solid var(--line2); background: transparent; text-align: left; }
+.mbtn:hover { background: var(--line2); }
+.mbtn b { font-size: 15px; font-weight: 600; }
+.sev { flex: 0 0 auto; width: 10px; height: 10px; margin-top: 4px; border-radius: 50%; background: var(--accent); }
+.sev[data-sev="1"] { background: transparent; border: 2px solid var(--warn); }
+.sev[data-sev="2"] { border-radius: 2px; background: var(--err); }
+.bar { display: block; height: 5px; margin-top: 6px; border-radius: 3px; background: var(--line2); overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--accent); }
+.nrow { display: flex; align-items: flex-start; gap: 8px; padding: 8px 0px; border-bottom: 1px solid var(--line2); }
+.nrow .mtx b { font-size: 13.5px; font-weight: 600; }
+.nrow[data-done="true"] .mtx b { text-decoration: line-through; color: var(--muted); font-weight: 400; }
+.todo { padding: 14px; border: 1.5px dashed var(--ctl); border-radius: 12px; background: var(--surface); font-size: 13px; line-height: 1.55; color: var(--ink2); }
+.todo ul { margin: 6px 0px 0px; padding-left: 18px; }
+.exitf { position: absolute; top: 14px; right: 16px; z-index: 12; }
+.app[data-mode="focus1"] .exitf { top: 62px; }
+.app[data-mode="focus1"] .nav, .app[data-mode="focus2"] .nav, .app[data-mode="focus1"] .topbar, .app[data-mode="focus2"] .topbar { display: none; }
+.app[data-mode="focus1"] .wh, .app[data-mode="focus2"] .wh, .app[data-mode="focus2"] .fbar, .app[data-mode="focus2"] .findbar { display: none; }
+.app[data-mode="focus1"] .tcol, .app[data-mode="focus2"] .tcol { display: none; }
+.app[data-size="wide"] .nb { width: calc(100% - 20px); flex-direction: row; justify-content: flex-start; gap: 12px; padding: 0px 14px; }
+.app[data-size="wide"] .nbt { display: block; font-size: 13.5px; text-align: left; }
+.app[data-size="wide"][data-nav="top"] .nb, .app[data-size="wide"][data-nav="bottom"] .nb { width: auto; }
+.sb { flex-basis: var(--sbH); font-size: var(--sbF); }
+.tabsx { flex: 0 0 44px; display: flex; align-items: flex-end; gap: 2px; padding: 0px 12px; border-bottom: 1px solid var(--line); background: var(--bg2); }
+.wtab { display: flex; align-items: center; border-width: 1px 1px 0px; border-style: solid solid none; border-color: transparent transparent currentcolor; border-image: none; border-radius: 9px 9px 0px 0px; margin-bottom: -1px; }
+.wtab[data-sel="true"] { background: var(--bg); border-color: var(--line); }
+.wtb { display: flex; align-items: center; gap: 7px; height: 36px; padding: 0px 6px 0px 12px; border: 0px; background: transparent; font-size: 13px; white-space: nowrap; }
+.wtab[data-sel="true"] .wtb { }
+.star { color: var(--warn); font-size: 12px; }
+.edot { flex: 0 0 auto; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+.wtx { width: 24px; height: 24px; margin-right: 4px; border: 0px; border-radius: 6px; background: transparent; color: var(--muted); font-size: 14px; }
+.wtx:hover { background: var(--line2); color: var(--ink); }
+.tabsx .ibtn { align-self: center; }
+.tabsx .meta { align-self: center; margin: 0px 10px 0px 0px; white-space: nowrap; }
+.lays { display: flex; gap: 4px; align-self: center; }
+.lay { width: 38px; height: 30px; display: grid; place-items: center; padding: 0px; border: 1px solid var(--ctl); border-radius: 8px; background: var(--surface); }
+.lay:hover { border-color: var(--accent); }
+.lay[aria-checked="true"] { border-color: var(--accent); background: var(--sel); }
+.lg { display: grid; width: 24px; height: 16px; gap: 2px; }
+.lg i { border-radius: 1.5px; background: var(--muted); }
+.lay[aria-checked="true"] .lg i { background: var(--accent); }
+.frames { flex: 1 1 0%; min-width: 0px; min-height: 0px; display: grid; gap: 18px; padding: 18px; background: var(--desk); }
+.frame { position: relative; min-width: 0px; min-height: 0px; display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--pborder); overflow: hidden; }
+.frame[data-kind="doc"], .frame[data-kind="wiki"] { background: var(--surface); }
+.wkp { display: flex; flex-direction: column; gap: 12px; font-size: 13px; }
+.wkp-split { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); border-bottom: 1px solid var(--line2); padding-bottom: 8px; }
+.wkp-split .spring { flex: 1 1 0%; }
+.wkp-here { margin: 0px; font-size: 12.5px; line-height: 1.5; color: var(--ink2); padding-left: 10px; border-left: 3px solid var(--accent); }
+.wkp-stats { display: flex; flex-wrap: wrap; gap: 0px; border-top: 1px solid var(--line2); border-bottom: 1px solid var(--line2); }
+.wkp-stats > span { flex: 1 1 30%; min-width: 110px; padding: 7px 10px 7px 0px; display: flex; flex-direction: column; gap: 1px; }
+.wkp-stats span + span { border-left: 1px solid var(--line2); padding-left: 10px; }
+.wkp-stats small { font-size: 11px; color: var(--muted); }
+.wkp-stats b { font-size: 14px; font-weight: 600; }
+.wkp-stats i { font-style: normal; font-size: 10.5px; color: rgb(60, 138, 90); }
+.wkp-sec h3 { display: flex; align-items: center; gap: 6px; margin: 0px 0px 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; }
+.wkp-sec h3 svg { width: 15px; height: 15px; fill: none; stroke: currentcolor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.wkp-sec h3 small { margin-left: auto; font-size: 11px; font-weight: 400; text-transform: none; letter-spacing: 0px; color: var(--muted); }
+.wkp-row { display: grid; grid-template-columns: minmax(0px, 0.8fr) minmax(0px, 1.4fr); gap: 8px; padding: 5px 0px; border-bottom: 1px dashed var(--line2); }
+.wkp-row:last-child { border-bottom: 0px; }
+.wkp-row .k { color: var(--muted); font-size: 12.5px; }
+.wkp-row .v { color: var(--ink); }
+.wkp-row em { font-style: normal; font-size: 11px; font-weight: 600; margin-left: 6px; }
+.wkp-row small { display: block; font-size: 10.5px; color: rgb(60, 138, 90); }
+.wkp-row small:empty { display: none; }
+.wkp-bar { display: block; height: 4px; border-radius: 9px; background: var(--line2); margin-top: 4px; max-width: 160px; }
+.wkp-bar i { display: block; height: 100%; border-radius: 9px; background: var(--accent); }
+.wkg-hero { display: flex; gap: 18px; align-items: center; padding: 18px 20px; border-radius: 16px; border: 1px solid var(--line); background: linear-gradient(135deg,color-mix(in srgb,var(--accent) 11%,var(--surface)),var(--surface) 60%); }
+.wkg-av { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; flex: 0 0 auto; }
+.wkg-av svg, .wkg-ic svg { fill: none; stroke: currentcolor; stroke-linecap: round; stroke-linejoin: round; }
+.wkg-hero h1 { margin: 0px; font-family: "Source Serif 4", Georgia, serif; font-weight: 500; font-size: 32px; line-height: 1.1; }
+.wkg-hero p { margin: 6px 0px 0px; font-size: 13.5px; color: var(--ink2); max-width: 640px; line-height: 1.5; }
+.wkg-meta { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+.wkg-meta > span { font-size: 12px; padding: 2px 9px; border-radius: 999px; background: var(--bg2); color: var(--ink2); }
+.wkg-bar { position: sticky; top: -18px; z-index: 4; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 0px; background: var(--bg); border-bottom: 1px solid var(--line2); }
+.wkg-bar .nm { font-weight: 600; font-size: 13px; padding: 3px 10px; border-radius: 999px; }
+.wkg-bar .hint { font-size: 12px; color: var(--muted); }
+.wkg-grid { display: grid; grid-template-columns: repeat(3, minmax(0px, 1fr)); gap: 14px; align-items: stretch; }
+.wkg-card { border-right-color: ; border-right-style: ; border-right-width: ; border-bottom-color: ; border-bottom-style: ; border-bottom-width: ; border-left-color: ; border-left-style: ; border-left-width: ; border-image-source: ; border-image-slice: ; border-image-width: ; border-image-outset: ; border-image-repeat: ; border-top: 3px solid var(--cc); border-radius: 14px; background: var(--surface); padding: 0px 14px 12px; min-width: 0px; }
+.wkg-ch { display: flex; align-items: center; gap: 8px; margin: 0px -14px 8px; padding: 9px 14px; background: color-mix(in srgb,var(--cc) 9%,transparent); border-radius: 11px 11px 0px 0px; }
+.wkg-ch b { flex: 1 1 0%; font-size: 14px; }
+.wkg-ch small { font-size: 11.5px; color: var(--muted); }
+.wkg-ic { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; flex: 0 0 auto; color: var(--cc); background: color-mix(in srgb,var(--cc) 16%,var(--surface)); }
+.wkg-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.wkg-tile { border-radius: 12px; background: var(--bg2); padding: 9px 12px; }
+.wkg-tile small { display: block; font-size: 11.5px; color: var(--muted); }
+.wkg-tile b { display: block; font-size: 16px; font-weight: 600; }
+.wkg-tile i { font-style: normal; font-size: 11px; color: rgb(60, 138, 90); font-weight: 600; }
+.wkg-row { display: grid; grid-template-columns: minmax(0px, 0.9fr) minmax(0px, 1.3fr); gap: 8px; padding: 6px 0px; border-bottom: 1px solid var(--line2); font-size: 13px; }
+.wkg-row:last-child { border-bottom: 0px; }
+.wkg-row .k { color: var(--muted); font-size: 12.5px; }
+.wkg-row em { font-style: normal; font-size: 11px; font-weight: 600; margin-left: 6px; }
+.wkg-row small { display: block; font-size: 11px; color: rgb(60, 138, 90); font-weight: 600; }
+.wkg-row small:empty { display: none; }
+.wkg-ok { width: 26px; height: 26px; border-radius: 8px; border: 1px solid var(--accent); background: transparent; color: var(--accent); font-weight: 700; }
+.frame[data-edit="true"] { outline: 2px solid var(--accent); outline-offset: -2px; }
+.fh { flex: 0 0 auto; display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; min-height: 42px; padding: 6px 8px 6px 14px; border-bottom: 1px solid var(--line2); }
+.role { flex: 0 0 auto; height: 20px; padding: 0px 8px; border-radius: 99px; font-size: 11px; font-weight: 700; display: inline-flex; align-items: center; border: 1px solid transparent; }
+.role[data-r="main"] { background: var(--btn); color: var(--onbtn); }
+.role[data-r="side"] { border-color: var(--ink); }
+.role[data-r="doc"] { background: var(--sel); }
+.fl { flex: 1 1 80px; min-width: 80px; font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fst { flex: 0 1 auto; min-width: 0px; overflow: hidden; text-overflow: ellipsis; font-size: 12px; color: var(--muted); white-space: nowrap; }
+.fwarn { margin: -6px 0px 12px; font-size: 12.5px; font-weight: 600; color: var(--warn); }
+.facts { flex: 0 1 auto; display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end; gap: 2px; margin-left: auto; }
+.selbar[data-c="true"] .sbtn span { display: none; }
+.app[data-facts="hover"] .frame:not(:hover):not(:focus-within) .facts { opacity: 0; }
+.fa { height: 28px; min-width: 28px; padding: 0px 7px; border: 0px; border-radius: 7px; background: transparent; font-size: 12px; color: var(--muted); white-space: nowrap; }
+.fa:hover { background: var(--line2); color: var(--ink); }
+.fa.lnk { text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-underline-offset: 3px; text-decoration-color: var(--ctl); }
+.fa[aria-pressed="true"] { background: rgb(47, 109, 181); color: rgb(255, 255, 255); }
+.fb { flex: 1 1 0%; min-height: 0px; overflow: auto; }
+.ff { flex: 0 0 auto; display: flex; justify-content: space-between; gap: 12px; margin: 0px 22px; padding: 10px 0px 12px; border-top: 1px solid var(--line2); font-family: Georgia, serif; font-style: italic; font-size: 11.5px; color: var(--muted); }
+.fempty { min-width: 0px; min-height: 0px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 16px; border: 1.5px dashed var(--ctl); border-radius: 8px; color: var(--muted); font-size: 13px; text-align: center; }
+.app[data-mode="focus1"] .tabsx, .app[data-mode="focus2"] .tabsx { display: none; }
+.dlist { display: flex; flex-direction: column; }
+.drow { display: flex; align-items: center; gap: 8px; padding: 8px 0px; border-bottom: 1px solid var(--line2); }
+.drow .mtx b { font-size: 13.5px; font-weight: 600; }
+.drow .warnt { color: var(--warn); font-weight: 600; }
+.tltool { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.chipW { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0px 12px; border: 1.5px solid var(--warn); border-radius: 8px; background: var(--warnBg); color: var(--warn); font-size: 12.5px; font-weight: 600; }
+.chipW u { text-underline-offset: 3px; }
+.ttree { display: flex; flex-direction: column; }
+.tbk, .tch, .tsc, .tun, .thd { width: 100%; display: flex; align-items: center; gap: 10px; border: 0px; background: transparent; text-align: left; }
+.tbk { min-height: 42px; padding: 0px 10px; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+.tbk b { font-weight: 600; }
+.tch { min-height: 38px; padding: 0px 10px 0px 28px; font-size: 14px; }
+.tch b { font-weight: 600; }
+.tch .tn { width: 26px; color: var(--muted); font-size: 13px; }
+.tsc { min-height: 50px; padding: 4px 10px 4px 58px; border-radius: 8px; }
+.tbk:hover, .tch:hover, .tsc:hover, .tun:hover { background: var(--line2); }
+.tch[aria-current="true"], .tsc[aria-current="true"] { background: var(--sel); }
+.ttree [data-dim="true"] { opacity: 0.35; }
+.chev { width: 14px; color: var(--muted); font-size: 11px; }
+.tbk small, .tch small, .thd small { margin-left: auto; font-size: 12px; color: var(--muted); }
+.tbars { display: flex; gap: 3px; align-self: stretch; padding: 6px 0px; }
+.tbars i { width: 3px; border-radius: 2px; }
+.tsc .mtx > span { font-size: 13.5px; }
+.thd { margin-top: 18px; padding: 10px; border-top: 1px solid var(--line); font-size: 14px; }
+.thd b { font-weight: 600; }
+.thd .lnk2 { margin-left: auto; font-size: 12.5px; font-weight: 600; color: var(--accent); }
+.tun { min-height: 50px; padding: 4px 10px 4px 30px; border-radius: 8px; }
+.pillD { margin-left: auto; height: 26px; padding: 0px 10px; border-radius: 99px; background: var(--sel); font-size: 12px; color: var(--ink2); display: inline-flex; align-items: center; }
+.tmapw { border: 1px solid var(--line); border-radius: 12px; background: var(--paper); overflow-x: auto; }
+.tmapbar { display: flex; align-items: center; gap: 14px; margin: 0px 0px 8px; font-size: 12.5px; color: var(--muted); }
+.tmapbar .lnk3 { border: 0px; background: transparent; padding: 0px; font-size: 12.5px; font-weight: 600; color: var(--accent); cursor: pointer; }
+.lgd { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.lgi { display: inline-flex; align-items: center; gap: 7px; height: 30px; padding: 0px 11px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); font-size: 12.5px; }
+.lgi[aria-pressed="true"] { border-color: var(--accent); background: var(--sel); }
+.lgi small { color: var(--muted); }
+.tgridw { border: 1px solid var(--line); border-radius: 12px; background: var(--paper); padding: 14px; overflow-x: auto; }
+.tgr { display: grid; gap: 6px; align-items: center; min-width: 520px; }
+.tgr .gh { font-size: 11.5px; text-align: center; color: var(--muted); }
+.tgr .gh[data-cur="true"] { color: var(--ink); font-weight: 700; }
+.tgr .gn { font-size: 13px; font-weight: 600; }
+.tdrow { display: grid; grid-template-columns: 120px 1fr; gap: 6px 12px; margin: 0px 0px 16px; font-size: 13px; }
+.tdrow dt { color: var(--muted); }
+.tdrow dd { margin: 0px; }
+.tdli { width: 100%; display: flex; align-items: flex-start; gap: 10px; padding: 8px 0px; border-top: 0px; border-right: 0px; border-left: 0px; border-image: none; border-bottom: 1px solid var(--line2); background: transparent; text-align: left; }
+.tdli:hover { background: var(--line2); }
+.tdli .mtx > span { font-size: 13.5px; }
+.tdp { display: flex; gap: 10px; padding: 7px 0px; border-bottom: 1px solid var(--line2); font-size: 13px; }
+.tdp small { display: block; font-size: 12px; color: var(--muted); }
+.tdp[data-tone="warn"] small { color: var(--warn); font-weight: 600; }
+.fullsp { flex: 1 1 0%; min-height: 0px; display: flex; flex-direction: column; padding: 4px 28px 0px; background: var(--bg); }
+.fullsp .tltool:first-child { margin-top: 12px; }
+.sh-wrap { flex: 1 1 0%; min-height: 0px; overflow: auto; display: flex; flex-direction: column; gap: 30px; margin: 0px -36px; padding: 18px 36px 48px; }
+.sh-box { display: flex; flex-direction: column; gap: 30px; }
+.sh-box.sh-tabbed { gap: 16px; }
+.sh-tabs { position: sticky; top: -18px; z-index: 3; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--line); background: var(--bg); margin-top: -6px; padding-top: 6px; }
+.sh-tab { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0px 14px; border-width: 0px 0px 2px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; margin-bottom: -1px; background: transparent; color: var(--ink2); font-size: 14px; white-space: nowrap; cursor: pointer; border-radius: 8px 8px 0px 0px; }
+.sh-tab:hover { background: var(--line2); color: var(--ink); }
+.sh-tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.sh-tab .ico { width: 17px; height: 17px; color: var(--muted); }
+.sh-tab[aria-selected="true"] .ico { color: var(--accent); }
+.sh-tab small { font-size: 12px; font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sh-tabbed .sh-head { min-height: 32px; margin-bottom: 10px; }
+.sh-tabbed .sh-head .sh-sub { font-size: 13px; }
+.sh-gen { display: inline-flex; align-items: center; height: 26px; padding: 0px 10px; border: 1px solid var(--line); border-radius: 99px; background: var(--surface); font-size: 12.5px; color: var(--ink2); }
+.sh-backl { display: inline-flex; align-items: center; gap: 6px; border: 0px; background: transparent; padding: 0px; margin: 0px 0px 10px; color: var(--muted); font-size: 13px; cursor: pointer; }
+.sh-backl:hover { color: var(--ink); }
+.sh-head { display: flex; align-items: center; gap: 10px; margin: 0px 0px 12px; min-height: 36px; flex-wrap: wrap; }
+.sh-head h2 { margin: 0px; font-size: 17px; font-weight: 600; }
+.sh-fold { display: inline-flex; align-items: center; gap: 8px; border: 0px; background: transparent; padding: 4px 8px; margin-left: -8px; border-radius: 8px; color: var(--ink); }
+button.sh-fold:hover { background: var(--line2); }
+.sh-fold .ico { width: 18px; height: 18px; color: var(--muted); }
+.sh-fold .chev { width: 12px; color: var(--muted); font-size: 11px; }
+.sh-cnt { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sh-sub { font-size: 12.5px; color: var(--muted); }
+.sh-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(188px, 1fr)); gap: 16px; }
+.sh-card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); overflow: hidden; text-align: left; padding: 0px; }
+.sh-card:hover { border-color: var(--ctl); box-shadow: rgba(15, 25, 20, 0.1) 0px 8px 20px; }
+.sh-cover { height: 118px; display: flex; align-items: flex-end; padding: 10px 12px; color: rgb(255, 255, 255); font-family: "Source Serif 4", Georgia, serif; font-size: 19px; line-height: 1.2; text-shadow: rgba(0, 0, 0, 0.35) 0px 1px 8px; }
+.sh-cb { display: flex; flex-direction: column; gap: 3px; padding: 10px 12px 12px; }
+.sh-cb small { font-size: 12px; color: var(--muted); }
+.sh-cb small:first-child { color: var(--ink2); }
+.sh-prog { display: block; height: 4px; border-radius: 2px; background: var(--line2); overflow: hidden; margin: 4px 0px 2px; }
+.sh-prog i { display: block; height: 100%; background: var(--accent); border-radius: 2px; }
+.sh-rows { display: flex; flex-direction: column; }
+.sh-flat { border-top: 1px solid var(--line2); }
+.sh-rw { display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--line2); padding-right: 6px; }
+.sh-row { flex: 1 1 0%; min-width: 0px; display: grid; grid-template-columns: 34px minmax(0px, 1fr) 120px 100px; align-items: center; gap: 12px; min-height: 44px; padding: 5px 8px; border: 0px; background: transparent; text-align: left; font-size: 13.5px; color: var(--ink); }
+.sh-row:hover { background: var(--bg2); }
+.sh-row .g { width: 30px; height: 30px; border-radius: 8px; display: grid; place-items: center; background: var(--sel); font-size: 12.5px; font-weight: 700; color: var(--ink2); font-variant-numeric: tabular-nums; }
+.sh-row .tt { min-width: 0px; display: flex; flex-direction: column; }
+.sh-row .tt b { font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sh-row .tt small { font-size: 12px; color: var(--muted); }
+.sh-row .st { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--ink2); }
+.sh-row .st i { width: 8px; height: 8px; border-radius: 50%; flex: 0 0 auto; }
+.sh-row .m { font-size: 12px; color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sh-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+.sh-tile { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); text-align: left; min-width: 0px; }
+.sh-tile:hover { border-color: var(--ctl); }
+.sh-tile .av.ic .ico, .wk-av.ic .ico { width: 18px; height: 18px; }
+.sh-tile .av { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 14px; color: rgb(255, 255, 255); flex: 0 0 auto; }
+.sh-tile .tt { min-width: 0px; }
+.sh-tile b { display: block; font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sh-tile small { display: block; font-size: 11.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sh-thumbs { display: flex; gap: 12px; overflow: hidden; }
+.sh-thumb { flex: 0 0 136px; border: 0px; padding: 0px; background: transparent; text-align: left; }
+.sh-thumb small { display: block; font-size: 11.5px; color: var(--muted); margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sh-note { margin: 0px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 10px; font-size: 13px; color: var(--ink2); }
+.sh-chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 0px 0px 12px; }
+.sh-tl { padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.sh-dots { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.sh-back { display: flex; align-items: center; gap: 12px; margin: 0px 0px 6px; }
+.sh-hero { display: grid; grid-template-columns: 184px minmax(0px, 1fr); gap: 30px; align-items: start; padding-top: 6px; }
+.sh-bigcover { height: 256px; border-radius: 10px; display: flex; flex-direction: column; justify-content: flex-end; padding: 16px; color: rgb(255, 255, 255); font-family: "Source Serif 4", Georgia, serif; box-shadow: rgba(15, 25, 20, 0.22) 0px 16px 34px; text-shadow: rgba(0, 0, 0, 0.3) 0px 1px 8px; }
+.sh-bigcover b { font-size: 23px; line-height: 1.2; font-weight: 500; }
+.sh-bigcover small { font-size: 12px; opacity: 0.9; margin-top: 6px; }
+.sh-hinfo { min-width: 0px; }
+.sh-title { margin: 4px 0px 10px; font-family: "Source Serif 4", Georgia, serif; font-weight: 500; font-size: 38px; line-height: 1.12; letter-spacing: -0.01em; }
+.sh-stats { display: flex; gap: 28px; flex-wrap: wrap; margin: 2px 0px 14px; }
+.sh-stats div { display: flex; flex-direction: column-reverse; }
+.sh-stats dt { font-size: 12px; color: var(--muted); }
+.sh-stats dd { margin: 0px; font-size: 21px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.sh-desc { margin: 0px 0px 6px; font-size: 15px; font-weight: 500; color: var(--ink); }
+.sh-intro { max-width: 780px; font-family: "Source Serif 4", Georgia, serif; font-size: 15.5px; line-height: 1.65; color: var(--ink2); }
+.sh-intro p { margin: 0px; }
+.sh-intro[data-open="false"] p { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.sh-book { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); margin-bottom: 12px; overflow: hidden; }
+.sh-bh { display: grid; grid-template-columns: 16px minmax(0px, 1fr) auto 130px; align-items: center; gap: 12px; width: 100%; padding: 12px 16px; border: 0px; background: transparent; text-align: left; color: var(--ink); }
+.sh-bh:hover { background: var(--bg2); }
+.sh-bh .chev { color: var(--muted); font-size: 11px; }
+.sh-bh b { display: block; font-size: 15px; font-weight: 600; }
+.sh-bh small { font-size: 12px; color: var(--muted); }
+.sh-bh .sh-prog { margin: 0px; }
+.sh-book .sh-rows { border-top: 1px solid var(--line2); }
+.sh-book .sh-rw:last-child { border-bottom: 0px; }
+.sh-book .sh-row { padding-left: 14px; }
+.sh-more { width: 100%; border-right: 0px; border-bottom: 0px; border-left: 0px; border-image: none; border-top: 1px solid var(--line2); background: transparent; padding: 10px; color: var(--accent); font-size: 12.5px; font-weight: 600; cursor: pointer; }
+.cc-w { display: flex; flex-direction: column; gap: 12px; }
+.cc-nav { display: flex; align-items: center; gap: 8px; }
+.cc-nav .mtx { flex: 1 1 0%; min-width: 0px; text-align: center; }
+.cc-nav .mtx b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cc-col { display: flex; flex-direction: column; }
+.cc-gap { display: flex; align-items: center; justify-content: center; width: 100%; height: 14px; border: 0px; background: transparent; padding: 0px; color: var(--muted); cursor: pointer; position: relative; }
+.cc-gap > span { width: 18px; height: 18px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); font-size: 13px; line-height: 16px; opacity: 0.35; z-index: 1; }
+.cc-gap::before { content: ""; position: absolute; left: 8px; right: 8px; top: 50%; border-top: 1px dashed transparent; }
+.cc-gap:hover > span, .cc-gap:focus-visible > span { opacity: 1; border-color: var(--accent); color: var(--accent); }
+.cc-gap:hover::before { border-top-color: var(--accent); }
+.cc-b { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 2px; width: 100%; padding: 7px 10px; border-top-color: ; border-top-style: ; border-top-width: ; border-right-color: ; border-right-style: ; border-right-width: ; border-bottom-color: ; border-bottom-style: ; border-bottom-width: ; border-image-source: ; border-image-slice: ; border-image-width: ; border-image-outset: ; border-image-repeat: ; border-left: 4px solid var(--ctl); border-radius: 8px; text-align: left; color: var(--ink); cursor: pointer; }
+.cc-b b { font-size: 12.5px; font-weight: 600; }
+.cc-bt { display: flex; align-items: center; gap: 6px; }
+.cc-bt .ico { width: 15px; height: 15px; stroke-width: 1.75; }
+.tic { flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; margin-right: 2px; }
+.tic .ico { width: 15px; height: 15px; stroke-width: 1.75; }
+.cc-b small { font-size: 11.5px; color: var(--ink2); }
+.cc-b[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--focus); }
+.cc-un { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 9px 10px; border: 1.5px dashed var(--warn); border-radius: 8px; background: color-mix(in srgb,var(--warnBg) 60%,transparent); }
+.cc-un b { font-size: 12.5px; }
+.cc-un small { font-size: 11.5px; color: var(--ink2); }
+.cc-form { display: flex; flex-direction: column; gap: 6px; padding: 8px; border: 1px solid var(--accent); border-radius: 8px; background: var(--surface); margin: 2px 0px; }
+.cc-hi { display: flex; align-items: center; gap: 8px; padding: 6px 8px; border-radius: 8px; background: var(--sel); font-size: 12px; }
+.cc-hi span { flex: 1 1 0%; }
+.cc-leg { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 11.5px; color: var(--muted); }
+.cc-leg span { display: inline-flex; align-items: center; gap: 5px; }
+.wk-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.wk-man { display: flex; flex-direction: column; gap: 2px; padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg2); }
+.wk-mr { display: flex; align-items: center; gap: 10px; min-height: 36px; }
+.wk-mr .mtx { flex: 1 1 0%; }
+.wk-mr[data-hid="true"] .mtx { opacity: 0.5; }
+.wk-sw { width: 20px; height: 20px; border-radius: 50%; border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--line); padding: 0px; cursor: pointer; flex: 0 0 auto; }
+.wk-list { display: flex; flex-direction: column; }
+.wk-r { display: flex; align-items: flex-start; gap: 10px; width: 100%; padding: 8px 6px; border-top: 0px; border-right: 0px; border-left: 0px; border-image: none; border-bottom: 1px solid var(--line2); background: transparent; text-align: left; color: var(--ink); cursor: pointer; }
+.wk-r:hover { background: var(--bg2); }
+.wk-av { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; color: rgb(255, 255, 255); font-weight: 700; font-size: 13px; flex: 0 0 auto; }
+.wk-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 3px; }
+.wk-t { display: inline-flex; align-items: center; height: 18px; padding: 0px 6px; border: 1px solid; border-radius: 99px; font-size: 10.5px; font-weight: 600; background: var(--surface); }
+.mo-adv { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 12px; border: 1px solid var(--accent); border-radius: 10px; background: var(--accentBg); text-align: left; color: var(--ink); cursor: pointer; }
+.mo-adv .mtx { flex: 1 1 0%; }
+.mo-ic { width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center; background: var(--surface); color: var(--accent); flex: 0 0 auto; }
+.mo-row { display: flex; align-items: center; gap: 6px; min-height: 38px; border-bottom: 1px solid var(--line2); }
+.mo-ctl { display: flex; align-items: center; gap: 4px; flex: 0 0 auto; }
+.mo-row .ibtn { width: 28px; height: 28px; }
+.mo-row .chk { padding: 0px 4px; }
+.wk-cands { display: flex; flex-direction: column; }
+.wk-cand { display: flex; flex-direction: column; gap: 6px; padding: 8px 0px; border-bottom: 1px solid var(--line2); }
+.wk-cand .acts { gap: 6px; }
+.mo-l { flex: 1 1 0%; display: flex; align-items: center; gap: 8px; font-size: 13px; min-width: 0px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mo-l .ico { width: 16px; height: 16px; color: var(--muted); }
+.mo-later { display: flex; flex-direction: column; padding: 6px 0px; border-bottom: 1px solid var(--line2); font-size: 12.5px; color: var(--muted); }
+.mo-later b { font-weight: 600; color: var(--ink2); }
+.ax-dlg { width: 980px; max-height: calc(100% - 60px); overflow: auto; padding: 26px 28px 20px; }
+.ax-hd { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 16px; }
+.ax-hd h2 { margin: 4px 0px 2px; font-family: "Source Serif 4", Georgia, serif; font-weight: 500; font-size: 30px; }
+.ax-grid { display: grid; grid-template-columns: repeat(3, minmax(0px, 1fr)); gap: 12px; }
+.ax-c { display: flex; flex-direction: column; align-items: flex-start; gap: 7px; min-height: 168px; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); text-align: left; color: var(--ink); cursor: pointer; }
+.ax-c:hover { border-color: var(--ctl); }
+.ax-c[aria-disabled="true"] { background: var(--bg2); cursor: default; opacity: 0.8; }
+.ax-t { display: flex; align-items: center; gap: 10px; }
+.ax-t b { font-size: 14.5px; }
+.ax-i { width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center; background: var(--sel); color: var(--accent); }
+.ax-l { font-size: 12.5px; line-height: 1.45; color: var(--ink2); }
+.ax-l i { font-style: normal; font-weight: 600; color: var(--ink); }
+.ax-f { margin-top: auto; display: flex; align-items: center; gap: 10px; width: 100%; }
+.ax-s { display: inline-flex; align-items: center; height: 22px; padding: 0px 9px; border-radius: 99px; font-size: 11.5px; font-weight: 600; }
+.ax-s[data-k="on"] { background: var(--btn); color: var(--onbtn); }
+.ax-s[data-k="base"] { background: var(--accentBg); color: var(--accent); }
+.ax-s[data-k="muted"] { border: 1px dashed var(--ctl); color: var(--muted); }
+.ax-a { margin-left: auto; font-size: 12.5px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.ax-ft { display: flex; align-items: center; gap: 8px; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line2); }
+:where(.hsx) button { font: inherit; color: inherit; cursor: pointer; }
+.hsx { font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; color: var(--ink); background: var(--bg); min-height: 100%; }
+.hsx * { box-sizing: border-box; }
+.hsx .seg { margin: 0px; }
+.hsx .hs-pg { max-width: 1380px; margin: 0px auto; padding: 48px 30px 90px; display: flex; flex-direction: column; gap: 36px; }
+.hsx h1 { margin: 0px; font-family: "Source Serif 4", Georgia, serif; font-weight: 500; font-size: 38px; line-height: 1.15; }
+.hsx h2 { margin: 0px 0px 6px; font-size: 21px; font-weight: 600; }
+.hs-kick { margin: 0px 0px 8px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.hs-lead { margin: 12px 0px 0px; font-size: 15px; line-height: 1.65; color: var(--ink2); max-width: 1080px; }
+.hs-sub { margin: 0px 0px 14px; font-size: 13.5px; line-height: 1.6; color: var(--muted); max-width: 1100px; }
+.hs-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.hs-lbl { font-size: 12.5px; color: var(--muted); }
+.hs-box { border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.hs-frame { display: grid; grid-template-columns: 230px minmax(0px, 1fr); min-height: 760px; overflow: hidden; }
+.hs-nav { background: var(--bg2); border-right: 1px solid var(--line); padding: 14px 10px; display: flex; flex-direction: column; gap: 3px; }
+.hs-nav .ttl { font-size: 11.5px; color: var(--muted); padding: 2px 10px 8px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; }
+.hs-nb { display: flex; align-items: center; gap: 8px; width: 100%; padding: 8px 10px; border: 0px; border-radius: 8px; background: transparent; text-align: left; font-size: 13.5px; }
+.hs-nb span { flex: 1 1 0%; }
+.hs-nb small { font-size: 11.5px; color: var(--muted); }
+.hs-nb[data-on="true"] { background: var(--surface); box-shadow: 0 1px 3px var(--shadow); }
+.hs-nb[data-na="true"] { color: var(--muted); opacity: 0.6; }
+.hs-body { padding: 22px 26px 26px; display: flex; flex-direction: column; gap: 18px; min-width: 0px; }
+.hs-head { display: flex; gap: 16px; align-items: flex-start; }
+.hs-av { width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; flex: 0 0 auto; }
+.hs-head h3 { margin: 0px; font-family: "Source Serif 4", Georgia, serif; font-weight: 500; font-size: 30px; line-height: 1.1; }
+.hs-head p { margin: 6px 0px 0px; font-size: 13.5px; color: var(--ink2); line-height: 1.55; max-width: 640px; }
+.hs-meta { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.hs-meta > span { font-size: 12px; padding: 2px 9px; border-radius: 999px; background: var(--bg2); color: var(--ink2); }
+.hs-meta span.al { background: transparent; border: 1px dashed var(--line); }
+.hs-ctl { margin-left: auto; display: flex; flex-direction: column; gap: 8px; align-items: flex-end; flex: 0 0 auto; }
+.hs-sec { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.hs-sh { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: var(--bg2); border-bottom: 1px solid var(--line); }
+.hs-sh b { font-size: 14.5px; }
+.hs-sh small { font-size: 12px; color: var(--muted); }
+.hs-sh .sp { flex: 1 1 0%; }
+.hs-g { padding: 4px 0px; }
+.hs-gh { display: flex; align-items: center; gap: 8px; padding: 8px 14px 4px; font-size: 12px; font-weight: 600; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
+.hs-gh i { font-style: normal; text-transform: none; letter-spacing: 0px; font-weight: 500; font-size: 11px; padding: 1px 7px; border-radius: 999px; background: color-mix(in srgb,var(--accent) 14%,var(--surface)); color: var(--accent); }
+.hs-it { display: grid; grid-template-columns: 200px minmax(0px, 1fr) 28px; gap: 12px; align-items: center; padding: 8px 14px; border-top: 1px solid var(--line2); }
+.hs-it .k { font-size: 13px; color: var(--ink2); }
+.hs-it .v { font-size: 14px; min-width: 0px; }
+.hs-it .v small { display: block; font-size: 11.5px; color: var(--muted); margin-top: 1px; }
+.hs-chips { display: inline-flex; gap: 5px; flex-wrap: wrap; margin-left: 6px; vertical-align: middle; }
+.hs-chips > span { font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 6px; }
+.hs-bar { height: 6px; border-radius: 999px; background: var(--line2); margin-top: 5px; overflow: hidden; max-width: 360px; }
+.hs-bar i { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
+.hs-pin { border: 0px; background: transparent; font-size: 16px; color: var(--ctl); padding: 0px; line-height: 1; }
+.hs-pin[aria-pressed="true"] { color: rgb(183, 121, 31); }
+.hs-empty { padding: 8px 14px 10px; border-top: 1px dashed var(--line); font-size: 12.5px; color: var(--muted); display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.hs-empty button { height: 24px; padding: 0px 9px; border-radius: 999px; border: 1px dashed var(--line); background: transparent; font-size: 12px; color: var(--ink2); }
+.hs-na { font-size: 12.5px; color: var(--muted); padding: 2px 2px 0px; }
+.hs-dock { display: grid; grid-template-columns: minmax(0px, 1fr) auto; gap: 0px; min-height: 560px; overflow: hidden; }
+.hs-ed { padding: 30px 40px; background: var(--paper); font-family: "Source Serif 4", Georgia, serif; font-size: 18px; line-height: 1.9; color: var(--ink); }
+.hs-ed .crumb { font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+.hs-kw { border-top: 0px; border-right: 0px; border-left: 0px; border-image: none; background: color-mix(in srgb,var(--accent) 12%,transparent); border-bottom: 2px solid color-mix(in srgb,var(--accent) 55%,transparent); padding: 0px 2px; font: inherit; border-radius: 3px; }
+.hs-kw[data-on="true"] { background: color-mix(in srgb,var(--accent) 26%,transparent); }
+.hs-cur { display: inline-block; width: 2px; height: 22px; background: var(--accent); vertical-align: -4px; margin-left: 2px; }
+.hs-side { border-left: 1px solid var(--line); background: var(--surface); display: flex; flex-direction: column; }
+.hs-side .top { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.hs-side .top b { font-size: 15px; display: block; }
+.hs-side .top small { font-size: 11.5px; color: var(--muted); }
+.hs-side .top .sp { flex: 1 1 0%; }
+.hs-ib { width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--line); background: transparent; display: grid; place-items: center; font-size: 13px; }
+.hs-ib[aria-pressed="true"] { background: var(--accentBg); border-color: var(--accent); }
+.hs-mocbar { padding: 8px 14px; font-size: 12px; color: var(--muted); border-bottom: 1px solid var(--line2); display: flex; justify-content: space-between; gap: 8px; }
+.hs-mocbar b { color: var(--ink); }
+.hs-here { margin: 10px 12px 0px; border-radius: 10px; background: color-mix(in srgb,var(--accent) 9%,var(--surface)); padding: 8px 10px; }
+.hs-here div { font-size: 12.5px; line-height: 1.45; padding: 3px 0px; }
+.hs-here div b { font-weight: 600; }
+.hs-pins { padding: 8px 12px 2px; }
+.hs-pins .h { font-size: 11.5px; color: var(--muted); margin-bottom: 4px; letter-spacing: 0.05em; text-transform: uppercase; font-weight: 600; }
+.hs-pr { display: flex; justify-content: space-between; gap: 10px; font-size: 12.5px; padding: 4px 0px; border-bottom: 1px solid var(--line2); }
+.hs-pr span { color: var(--muted); }
+.hs-pr b { font-weight: 600; text-align: right; }
+.hs-acc { border-top: 1px solid var(--line2); }
+.hs-ah { display: flex; width: 100%; align-items: center; gap: 8px; border: 0px; background: transparent; padding: 9px 14px; font-size: 13px; text-align: left; }
+.hs-ah span { flex: 1 1 0%; }
+.hs-ah small { color: var(--muted); font-size: 11.5px; }
+.hs-ai { padding: 0px 14px 8px; }
+.hs-ai div { display: flex; justify-content: space-between; gap: 10px; font-size: 12.5px; padding: 3px 0px; }
+.hs-ai div span { color: var(--muted); }
+.hs-ai div b { font-weight: 500; text-align: right; }
+.hs-tb { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.hs-tb th, .hs-tb td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line2); vertical-align: top; }
+.hs-tb th { font-size: 12px; color: var(--muted); font-weight: 600; background: var(--bg2); }
+.hs-tb td.c { text-align: center; font-size: 14px; }
+.hs-tb td.c[data-on="true"] { background: color-mix(in srgb,var(--accent) 9%,transparent); }
+.hs-tb th[data-on="true"] { color: var(--accent); }
+.hs-tb td small { display: block; color: var(--muted); font-size: 11.5px; margin-top: 2px; }
+.hs-build { display: grid; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1fr); gap: 20px; padding: 18px; }
+.hs-fg { margin: 0px 0px 12px; }
+.hs-fg .hs-lbl { display: block; margin-bottom: 5px; }
+.hs-chipsb { display: flex; gap: 5px; flex-wrap: wrap; }
+.hs-chipsb button { height: 27px; padding: 0px 10px; border-radius: 999px; border: 1px solid var(--line); background: transparent; font-size: 12.5px; }
+.hs-chipsb button[aria-pressed="true"] { background: var(--accentBg); border-color: var(--accent); }
+.hs-fl { display: grid; grid-template-columns: minmax(0px, 1fr) 120px 22px; gap: 8px; align-items: center; padding: 6px 0px; border-top: 1px solid var(--line2); font-size: 13px; }
+.hs-fl small { color: var(--muted); }
+.hs-x { border: 0px; background: transparent; color: var(--muted); font-size: 16px; padding: 0px; }
+.hs-cards { display: grid; grid-template-columns: repeat(4, minmax(0px, 1fr)); gap: 12px; }
+.hs-card { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 14px 16px; font-size: 13px; line-height: 1.55; color: var(--ink2); }
+.hs-card h3 { margin: 0px 0px 6px; font-size: 14px; color: var(--ink); display: flex; gap: 8px; align-items: center; }
+.hs-card ul { margin: 0px; padding-left: 18px; }
+.hm { display: flex; flex-direction: column; gap: 14px; }
+.hm-hero { display: flex; gap: 18px; align-items: center; padding: 20px 22px; border-radius: 18px; background: linear-gradient(135deg,color-mix(in srgb,var(--accent) 12%,var(--surface)),var(--surface) 60%); border: 1px solid var(--line); }
+.hm-hero .hs-av { width: 72px; height: 72px; }
+.hm-hero h3 { margin: 0px; font-family: "Source Serif 4", Georgia, serif; font-weight: 500; font-size: 34px; line-height: 1.05; }
+.hm-hero p { margin: 6px 0px 0px; font-size: 13.5px; color: var(--ink2); max-width: 620px; line-height: 1.5; }
+.hm-hero .ctl { margin-left: auto; display: flex; gap: 8px; align-items: center; flex: 0 0 auto; }
+.hm-scrub { display: flex; align-items: center; gap: 6px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.hm-arr { width: 30px; height: 30px; border-radius: 9px; border: 1px solid var(--line); background: transparent; font-size: 16px; }
+.hm-stops { flex: 1 1 0%; display: flex; align-items: center; position: relative; }
+.hm-stops::before { content: ""; position: absolute; left: 14px; right: 14px; top: 13px; height: 2px; background: var(--line); }
+.hm-stop { flex: 1 1 0%; position: relative; border: 0px; background: transparent; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 4px 2px; font-size: 12px; color: var(--muted); }
+.hm-stop i { width: 14px; height: 14px; border-radius: 50%; background: var(--surface); border: 2px solid var(--ctl); z-index: 1; }
+.hm-stop b { font-weight: 600; color: var(--ink2); }
+.hm-stop small { font-size: 10.5px; }
+.hm-stop[data-on="true"] i { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb,var(--accent) 22%,transparent); }
+.hm-stop[data-on="true"] b { color: var(--ink); }
+.hm-stop[data-ch="true"] small { color: rgb(183, 121, 31); font-weight: 600; }
+.hm-quick { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 9px 12px; border-radius: 12px; border: 1px dashed var(--line); background: var(--bg2); font-size: 12.5px; color: var(--muted); }
+.hm-quick kbd { font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-size: 11px; padding: 1px 6px; border-radius: 5px; border: 1px solid var(--line); background: var(--surface); color: var(--ink2); }
+.hm-quick button.q { height: 26px; padding: 0px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); font-size: 12.5px; color: var(--ink); font-family: ui-monospace, Consolas, monospace; }
+.hm-qprev { flex-basis: 100%; display: flex; align-items: center; gap: 10px; padding-top: 6px; color: var(--ink); }
+.hm-grid { display: grid; grid-template-columns: repeat(3, minmax(0px, 1fr)); gap: 14px; align-items: stretch; }
+.hm-grid[data-mode="masonry"] { display: block; columns: 3; column-gap: 14px; }
+.hm-grid[data-mode="masonry"] .hm-card { break-inside: avoid; margin: 0px 0px 14px; width: 100%; }
+.hm-grid[data-mode="masonry"] .hm-card[data-w="3"] { column-span: all; }
+.hm-sticky { position: sticky; top: 0px; z-index: 6; display: flex; flex-direction: column; gap: 8px; margin: 0px -10px; padding: 8px 10px 10px; background: color-mix(in srgb,var(--bg) 94%,transparent); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line2); }
+.hm-mini { flex: 0 0 auto; font-size: 12.5px; font-weight: 600; padding: 4px 10px; border-radius: 999px; }
+.hm-stnote { font-size: 11.5px; color: var(--muted); }
+.hm-grid[data-mode="list"] { grid-template-columns: minmax(0px, 1fr); }
+.hm-grid[data-mode="list"] .hm-card { grid-column: auto !important; }
+.hm-set, .hm-cust, .hm-hid { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.hm-cust { padding: 10px 12px; border-radius: 12px; background: color-mix(in srgb,var(--accent) 8%,var(--surface)); border: 1px solid color-mix(in srgb,var(--accent) 30%,var(--line)); }
+.hm-hid button { height: 26px; padding: 0px 10px; border-radius: 999px; border: 1px dashed var(--line); background: transparent; font-size: 12px; color: var(--ink2); }
+.hm-set .btn[data-on="true"] { background: var(--accentBg); border-color: var(--accent); }
+.hm-card { display: flex; flex-direction: column; border-top-width: 1px; }
+.hm-card[data-col="true"] { border-top: 3px solid var(--cc); }
+.hm-card[data-col="true"] .hm-ch { background: color-mix(in srgb,var(--cc) 9%,transparent); margin: -12px -14px 8px; padding: 10px 14px 8px; border-radius: 13px 13px 0px 0px; }
+.hm-dot { width: 9px; height: 9px; border-radius: 50%; flex: 0 0 auto; align-self: center; }
+.hm-ico { width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center; flex: 0 0 auto; align-self: center; }
+.hm-ico svg, .hs-nic svg { width: 15px; height: 15px; fill: none; stroke: currentcolor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.hs-nic { font-style: normal; display: grid; place-items: center; width: 18px; color: var(--muted); }
+.hs-nb[data-on="true"] .hs-nic { color: var(--accent); }
+.hm-ch b { flex: 1 1 0%; }
+.hm-ctl { display: flex; gap: 4px; align-items: center; margin: -2px 0px 8px; padding: 4px; border-radius: 9px; background: var(--bg2); }
+.hm-ctl button { min-width: 26px; height: 24px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); font-size: 12px; padding: 0px 6px; }
+.hm-ctl button[aria-pressed="true"] { background: var(--accentBg); border-color: var(--accent); }
+.hm-ctl button.sw { width: 24px; min-width: 24px; border-radius: 50%; margin-left: auto; }
+.hm-more { margin-top: auto; align-self: flex-start; border: 0px; background: transparent; color: var(--accent); font-size: 12.5px; font-weight: 600; padding: 6px 0px 0px; }
+.hm-card { border: 1px solid var(--line); border-radius: 16px; background: var(--surface); padding: 12px 14px; min-width: 0px; box-shadow: 0 1px 2px var(--shadow); }
+.hm-ch { display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+.hm-ch b { font-size: 14px; }
+.hm-ch small { font-size: 11.5px; color: var(--muted); }
+.hm-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.hm-tile { border: 0px; text-align: left; border-radius: 12px; background: var(--bg2); padding: 10px 12px; display: flex; flex-direction: column; gap: 2px; min-width: 0px; }
+.hm-tile small { font-size: 11.5px; color: var(--muted); }
+.hm-tile b { font-size: 19px; font-weight: 600; line-height: 1.2; }
+.hm-tile .d { font-size: 11px; color: rgb(60, 138, 90); font-weight: 600; }
+.hm-gt { font-size: 11px; font-weight: 600; color: var(--muted); letter-spacing: 0.05em; text-transform: uppercase; margin: 8px 0px 2px; display: flex; gap: 6px; align-items: center; }
+.hm-gt i { font-style: normal; text-transform: none; letter-spacing: 0px; font-weight: 500; padding: 0px 6px; border-radius: 999px; background: color-mix(in srgb,var(--accent) 14%,var(--surface)); color: var(--accent); }
+.hm-row { border-radius: 9px; margin: 0px -6px; padding: 0px 6px; }
+.hm-row[data-ed="true"] { background: color-mix(in srgb,var(--accent) 8%,var(--surface)); padding-bottom: 8px; }
+.hm-rv { width: 100%; border: 0px; background: transparent; display: grid; grid-template-columns: minmax(0px, 0.9fr) minmax(0px, 1.3fr); gap: 8px; align-items: baseline; text-align: left; padding: 6px 0px; border-radius: 8px; }
+.hm-rv:hover .v { text-decoration: underline dotted; text-underline-offset: 3px; }
+.hm-rv .k { font-size: 12.5px; color: var(--muted); }
+.hm-rv .v { font-size: 13.5px; }
+.hm-rv .v[data-blur="true"] { filter: blur(4px); user-select: none; }
+.hm-rv .d { grid-column: 2; font-size: 11px; color: rgb(60, 138, 90); font-weight: 600; margin-top: -2px; }
+.hm-row .hs-chips { margin: 0px 0px 4px; }
+.hm-row .hs-chips:empty, .hm-rv .d:empty { display: none; }
+.hm-tile b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 16.5px !important; }
+.hm-ed { display: flex; flex-direction: column; gap: 7px; padding: 4px 0px 0px; }
+.hm-ed .hs-chipsb button { height: 25px; font-size: 12px; }
+.hm-ea { display: flex; align-items: center; gap: 8px; }
+.hm-ea .btn { height: 28px; }
+.hm-ea small { font-size: 11.5px; color: var(--muted); }
+.hm-sug { display: flex; gap: 8px; align-items: flex-start; padding: 7px 0px; border-top: 1px solid var(--line2); font-size: 12.5px; }
+.hm-sug:first-of-type { border-top: 0px; }
+.hm-sug div { flex: 1 1 0%; }
+.hm-sug small { display: block; color: var(--muted); font-size: 11.5px; }
+.hm-ok { width: 26px; height: 26px; border-radius: 8px; border: 1px solid var(--accent); background: transparent; color: var(--accent); font-weight: 700; }
+.hm-feed { display: flex; gap: 8px; align-items: baseline; padding: 6px 0px; border-top: 1px solid var(--line2); font-size: 12.5px; }
+.hm-feed:first-of-type { border-top: 0px; }
+.hm-feed button.w { flex: 0 0 auto; border: 0px; background: var(--bg2); border-radius: 6px; padding: 1px 7px; font-size: 11.5px; font-weight: 600; color: var(--ink2); }
+.hm-feed[data-on="true"] button.w { background: var(--accent); color: var(--onaccent); }
+.hm-feed[data-fut="true"] { opacity: 0.45; }
+.hm-feed span { flex: 1 1 0%; }
+.hm-feed .u { border: 0px; background: transparent; color: var(--muted); font-size: 13px; padding: 0px; }
+.hm-spark { display: flex; align-items: flex-end; gap: 3px; height: 56px; margin-top: 6px; }
+.hm-spark i { flex: 1 1 0%; border-radius: 3px 3px 0px 0px; background: color-mix(in srgb,var(--accent) 35%,var(--surface)); min-height: 2px; }
+.hm-spark i[data-on="true"] { background: var(--accent); }
+.hm-spark i[data-z="true"] { background: var(--line2); }
+.hm-add { display: flex; gap: 6px; flex-wrap: wrap; }
+.hm-add button { height: 30px; padding: 0px 12px; border-radius: 10px; border: 1px dashed var(--line); background: transparent; font-size: 12.5px; }
+.hs-toast { position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-size: 13px; }
+body:not([data-dc-editor-overlay-hidden]) [data-dc-editor-hover][data-dc-editor-hover-stroke]:not([data-dc-editor-selected]) { filter: drop-shadow(0 0 calc(1*var(--dc-chrome-unit,1px)) color-mix(in srgb,#2a78d6 90%,transparent)) drop-shadow(0 0 calc(2*var(--dc-chrome-unit,1px)) color-mix(in srgb,#2a78d6 55%,transparent)) !important; }
+body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy="copy"]) [data-dc-editor-dragging], body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy]) [data-dc-dragging], body[data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower] { opacity: 0.55 !important; }
+:is(body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy="copy"]) [data-dc-editor-dragging], body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy]) [data-dc-dragging], body[data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]):where(:not([style*="outline-offset"])) { outline: calc(2*var(--dc-chrome-unit,1px)) solid #2a78d6 !important; outline-offset: calc(-1*var(--dc-chrome-unit,1px)) !important; }
+body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging], body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging], body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging] > *, body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging] > * { opacity: 0 !important; outline: none !important; }
+[data-dc-editor-drag-proxy], [data-dc-editor-drag-proxy] * { pointer-events: none !important; }
+body[data-dc-editor-no-anchor], body[data-dc-editor-no-anchor] * { overflow-anchor: none !important; }
+body[data-dc-editor-on]:not([data-dc-editor-tool="interact"]) * { cursor: default !important; user-select: none !important; }
+body[data-dc-editor-on]:not([data-dc-editor-tool="interact"]) :not([data-dc-editor-overlay-root]):not([data-dc-editor-overlay-root] *) { pointer-events: auto !important; transition: none !important; animation: auto ease 0s 1 normal none running none !important; }
+body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]) { pointer-events: none !important; }
+body[data-dc-editor-move] :not([data-dc-editor-overlay-root]):not([data-dc-editor-overlay-root] *) { pointer-events: auto !important; transition: none !important; animation-duration: 0s !important; animation-delay: 0s !important; }
+body[data-dc-editor-on][data-dc-editor-tool="rect"] *, body[data-dc-editor-on][data-dc-editor-tool="frame"] *, body[data-dc-editor-on][data-dc-editor-tool="grid"] *, body[data-dc-editor-on][data-dc-editor-tool="oval"] *, body[data-dc-editor-on][data-dc-editor-tool="arrow"] *, body[data-dc-editor-on][data-dc-editor-tool="line"] * { cursor: crosshair !important; }
+body[data-dc-editor-on][data-dc-editor-tool="text"] * { cursor: text !important; }
+body[data-dc-editor-on][data-dc-editor-tool="draw"] * { cursor: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2216%22%20height=%2216%22%20viewBox=%220%200%2016%2016%22%3E%3Cpath%20d=%22M2%2014l1-4%208-8a2.1%202.1%200%200%201%203%203l-8%208-4%201z%22%20fill=%22%23333%22%20stroke=%22%23fff%22%20stroke-width=%221%22/%3E%3C/svg%3E") 1 15, crosshair !important; }
+body[data-dc-editor-on] [data-dc-editor-editing][contenteditable], body[data-dc-editor-on] [data-dc-editor-editing][contenteditable] *, body[data-dc-editor-on] [data-dc-editor-svg-editing] { cursor: text !important; }
+body[data-dc-editor-on] [data-dc-editor-editing="import"] { outline: none !important; }
+html:not([data-dc-canvas]):has(body[data-dc-editor-on]:not([data-dc-capturing]) .sc-host) { background: var(--dc-editor-backdrop,#ededeb); }
+html:not([data-dc-canvas]) body[data-dc-editor-on]:not([data-dc-capturing]):has(.sc-host) { background: var(--dc-editor-backdrop,#ededeb); }
+html:not([data-dc-canvas]) body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host) { min-height: calc(100vh - var(--dc-editor-host-vpad,0px)); }
+html:not([data-dc-canvas]) body[data-dc-editor-on]:not([data-dc-capturing]) .sc-host:not(.sc-host .sc-host) { background: var(--dc-editor-host-bg,#fff); }
+html[data-dc-frameless], html[data-dc-frameless] body[data-dc-editor-on], html[data-dc-frameless] body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host) { background: transparent !important; min-height: 0px !important; }
+html:has(body[data-dc-capturing]), body[data-dc-capturing] { transition: none !important; }
+html[data-dc-canvas] { overflow: hidden; }
+html[data-dc-canvas] body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host)::before { content: ""; position: absolute; left: -100000px; top: -100000px; width: 200000px; height: 200000px; pointer-events: none; background: repeating-linear-gradient(45deg,var(--dc-editor-hatch-ink,rgba(0,0,0,.05)) 0 8px,transparent 8px 16px); clip-path: polygon(0px 0px, 100% 0px, 100% 50%, 50% 50%, 50% 100%, 0px 100%); }</style></head>
+<body>
+<div id="dc-root"><div class="sc-host"><div class="hsx" style="--bg: #F3F5F2; --bg2: #E9EEE9; --surface: #FFFFFF; --paper: #FFFFFF; --desk: #EEF1EC; --ink: #20302A; --ink2: #3A4A42; --muted: #58655E; --line: rgba(32,48,42,.16); --line2: rgba(32,48,42,.09); --ctl: #77857D; --accent: #325F4B; --onaccent: #FFFFFF; --sel: #E3EAE4; --accentBg: #DCE8DF; --btn: #233D32; --onbtn: #FFFFFF; --rail: #233D32; --railInk: rgba(235,242,230,.82); --railHover: rgba(235,242,230,.1); --railOn: rgba(210,231,201,.22); --railOnInk: #FFFFFF; --logoBg: rgba(255,255,255,.09); --logoLine: rgba(255,255,255,.2); --warn: #8F5409; --warnBg: #FBF1DC; --err: #A83A2A; --errText: #8A2A1D; --errBg: #FBE9E3; --focus: #1D5FD0; --halo: #FFFFFF; --pborder: rgba(32,48,42,.14); --shadow: rgba(30,45,38,.12); --hiCur: #E2BE5E; --hi: #F4E6B8; --marginLine: rgba(168,58,42,.3);"><div class="hs-pg"><header><p class="hs-kick">Wiki · hồ sơ chi tiết</p><h1>Hồ sơ Wiki: tám mục lớn, mục nhỏ tự tạo, đọc tại đúng mốc.</h1><p class="hs-lead">Một hồ sơ hiện ở hai nơi: trang đầy đủ để đọc và sửa, và khung tài liệu cạnh bản văn khi đang viết. Mục lớn dùng chung cho mọi loại hồ sơ, tự phân loại từ tài liệu thuộc tính và đặc tả; bên trong, tác giả tự tạo mục nhỏ như chỉ số, kỹ năng, túi đồ. Ba hồ sơ mẫu: Dũng (nhân vật), Fabrisse (nhân vật LitRPG có bảng chỉ số), Chậu cây (vật phẩm).</p><div class="hs-row" style="margin-top: 16px;"><span class="hs-lbl">Chủ đề</span><div class="dd"><button type="button" class="dd-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Chủ đề"><span><span class="sc-interp">Sáng</span></span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div></div></header><section><h2>1 · Trang hồ sơ đầy đủ</h2><p class="hs-sub">Mở từ Thư viện › Wiki hoặc bấm “Mở đầy đủ” ở khung tài liệu. Kiểu Hiện đại (mặc định): thanh công cụ (mốc, gõ nhanh, bố cục) dính trên cùng khi cuộn, thẻ ghim lớn, thanh mốc có dấu thay đổi, bấm thẳng vào giá trị để sửa tại mốc đang xem, gõ nhanh, duyệt đề xuất và hoàn tác ngay trong hồ sơ. Kiểu Cổ điển giữ ở Cài đặt: tám mục lớn bên trái; mục không áp dụng cho loại hồ sơ thì mờ, mục trống thì ẩn và gom thành dòng “+ Thêm”. Mọi giá trị đọc tại mốc đang chọn; góc nhìn Độc giả ẩn điều chưa tiết lộ. Sao vàng là mục ghim lên khung tài liệu.</p><div class="hs-row" style="margin-bottom: 12px;"><span class="hs-lbl">Hồ sơ mẫu</span><div class="seg" role="radiogroup" aria-label="Hồ sơ"><button role="radio" aria-checked="true"><span class="sc-interp">Dũng</span></button><button role="radio" aria-checked="false"><span class="sc-interp">Fabrisse</span></button><button role="radio" aria-checked="false"><span class="sc-interp">Chậu cây của ông lão</span></button></div></div><div class="hs-row" style="margin: -4px 0px 12px;"><span class="hs-lbl">Kiểu trình bày</span><div class="seg" role="radiogroup" aria-label="Kiểu trình bày"><button role="radio" aria-checked="true"><span class="sc-interp">Hiện đại</span></button><button role="radio" aria-checked="false"><span class="sc-interp">Cổ điển</span></button></div><span class="hs-lbl"><span class="sc-interp">mặc định · Cổ điển là tùy chọn ở Cài đặt › Wiki</span></span></div><div class="hm">
+  <div class="hm-hero"><span class="hs-av" style="color: rgb(47, 109, 181); background: color-mix(in srgb,#2F6DB5 14%,var(--surface));"><svg viewBox="0 0 24 24" style="width: 34px; height: 34px; fill: none; stroke: currentcolor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;"><path d="M16 7.5a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4.5 20.5c.8-4 3.8-6.5 7.5-6.5s6.7 2.5 7.5 6.5"></path></svg></span>
+    <div style="min-width: 0px;"><h3><span class="sc-interp">Dũng</span></h3><div class="hs-meta"><span><span class="sc-interp">Nhân vật · chính</span></span><span><span class="sc-interp">Đội bóng</span></span><span><span class="sc-interp">Lớp 6A</span></span><span class="al"><span class="sc-interp">còn gọi: “thằng nhỏ” (anh thợ gọi)</span></span><span class="al"><span class="sc-interp">còn gọi: Dũng con</span></span></div><p><span class="sc-interp">Cậu bé mê bóng đá, ít nói. Bị anh thợ đổ oan làm vỡ chậu cây của ông lão.</span></p></div>
+    <div class="ctl"><div class="seg" role="radiogroup" aria-label="Góc nhìn"><button role="radio" aria-checked="true"><span class="sc-interp">Tác giả</span></button><button role="radio" aria-checked="false"><span class="sc-interp">Độc giả</span></button></div></div></div>
+  <div class="hm-sticky"><div class="hm-scrub"><span class="hm-mini" style="color: rgb(47, 109, 181); background: color-mix(in srgb,#2F6DB5 14%,var(--surface));"><span class="sc-interp">Dũng</span></span><button class="hm-arr" aria-label="Mốc trước">‹</button><div class="hm-stops"><button class="hm-stop" data-on="false" data-ch="false" title="Ch.10"><i></i><b><span class="sc-interp">Ch.10</span></b><small><span class="sc-interp">mốc đầu</span></small></button><button class="hm-stop" data-on="false" data-ch="true" title="Ch.19 · 5 thay đổi so với mốc trước"><i></i><b><span class="sc-interp">Ch.19</span></b><small><span class="sc-interp">5 thay đổi</span></small></button><button class="hm-stop" data-on="false" data-ch="true" title="Ch.20 · cảnh 4 · 5 thay đổi so với mốc trước"><i></i><b><span class="sc-interp">Ch.20 · cảnh 4</span></b><small><span class="sc-interp">5 thay đổi</span></small></button><button class="hm-stop" data-on="true" data-ch="true" title="Ch.22 · 3 thay đổi so với mốc trước"><i></i><b><span class="sc-interp">Ch.22</span></b><small><span class="sc-interp">3 thay đổi</span></small></button></div><button class="hm-arr" aria-label="Mốc sau">›</button></div>
+  <div class="hm-quick"><kbd>/</kbd><span>Gõ nhanh “tên trường + giá trị”, ghi tại mốc đang xem. Thử:</span><button class="q"><span class="sc-interp">cân nặng 33</span></button><button class="q"><span class="sc-interp">tuổi 13</span></button><button class="q"><span class="sc-interp">vị trí sân trường</span></button>
+    </div>
+  <div class="hm-set">
+    <span class="hs-lbl">Bố cục</span><div class="seg" role="radiogroup" aria-label="Bố cục thẻ"><button role="radio" aria-checked="true"><span class="sc-interp">Lưới đều</span></button><button role="radio" aria-checked="false"><span class="sc-interp">Pinterest</span></button><button role="radio" aria-checked="false"><span class="sc-interp">Danh sách</span></button></div>
+    <span class="hs-lbl">Màu thẻ</span><div class="seg" role="radiogroup" aria-label="Màu thẻ"><button role="radio" aria-checked="true"><span class="sc-interp">Theo mục</span></button><button role="radio" aria-checked="false"><span class="sc-interp">Một màu</span></button><button role="radio" aria-checked="false"><span class="sc-interp">Tắt</span></button></div>
+    <span class="hs-lbl">Mỗi thẻ</span><div class="seg" role="radiogroup" aria-label="Số dòng mỗi thẻ"><button role="radio" aria-checked="true"><span class="sc-interp">5 dòng</span></button><button role="radio" aria-checked="false"><span class="sc-interp">8 dòng</span></button><button role="radio" aria-checked="false"><span class="sc-interp">Tất cả</span></button></div>
+    <span style="flex: 1 1 0%;"></span><button class="btn" data-on="false"><span class="sc-interp">Sắp xếp bố cục</span></button></div><div class="hm-stnote">Thanh này dính trên cùng khi cuộn: đổi mốc, gõ nhanh, bố cục luôn trong tầm tay · phím: / gõ nhanh · J K đổi mốc · E sửa · V góc nhìn · Esc thoát</div></div>
+  
+  
+  <div class="hm-grid" data-mode="even">
+    <div class="hm-card" data-col="true" data-w="3" style="grid-column: span 3; --cc: #B7791F;">
+      <div class="hm-ch"><span class="hm-ico" style="color: rgb(183, 121, 31); background: color-mix(in srgb,#B7791F 16%,var(--surface));"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5h6M10 3.5v5L7 12v2h10v-2l-3-3.5v-5M12 14v6.5"></path></svg></span><b><span class="sc-interp">Đã ghim</span></b><small><span class="sc-interp">4 mục · bấm ô để sửa</span></small>
+        </div>
+      
+      <div class="hm-tiles"><button class="hm-tile"><small><span class="sc-interp">Tinh thần</span></small><b><span class="sc-interp">Ấm ức vì bị đổ oan</span></b><span class="d"><span class="sc-interp">↻ từ Ch.20 · cảnh 5</span></span></button><button class="hm-tile"><small><span class="sc-interp">Tuổi</span></small><b><span class="sc-interp">12 tuổi</span></b><span class="d"><span class="sc-interp">↑ từ Ch.15</span></span></button><button class="hm-tile"><small><span class="sc-interp">Vị trí trong đội</span></small><b><span class="sc-interp">Tiền đạo</span></b><span class="d"><span class="sc-interp">từ Ch.5</span></span></button><button class="hm-tile"><small><span class="sc-interp">Ai làm vỡ chậu cây?</span></small><b><span class="sc-interp">Anh thợ · Biết (chứng kiến cảnh 3)</span></b><span class="d"><span class="sc-interp"> </span></span></button></div>
+      
+      
+      
+      
+      
+      
+    </div><div class="hm-card" data-col="true" data-w="1" style="grid-column: span 1; --cc: #3C8A5A;">
+      <div class="hm-ch"><span class="hm-ico" style="color: rgb(60, 138, 90); background: color-mix(in srgb,#3C8A5A 16%,var(--surface));"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 1 1-17 0 8.5 8.5 0 0 1 17 0ZM12 7v5l3 2"></path></svg></span><b><span class="sc-interp">Tình trạng tại mốc</span></b><small><span class="sc-interp">2 trường</span></small>
+        </div>
+      
+      
+      
+        <div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Tinh thần</span></span><span class="v" data-blur="false"><span class="sc-interp">Ấm ức vì bị đổ oan</span></span><span class="d"><span class="sc-interp">↻ từ Ch.20 · cảnh 5</span></span></button><span class="hs-chips"></span>
+          
+        </div><div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Vị trí</span></span><span class="v" data-blur="false"><span class="sc-interp">Hẻm nhà</span></span><span class="d"><span class="sc-interp">↻ từ Ch.22</span></span></button><span class="hs-chips"></span>
+          
+        </div>
+      
+      
+      
+      
+      
+    </div><div class="hm-card" data-col="true" data-w="1" style="grid-column: span 1; --cc: #2F6DB5;">
+      <div class="hm-ch"><span class="hm-ico" style="color: rgb(47, 109, 181); background: color-mix(in srgb,#2F6DB5 16%,var(--surface));"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 1 1-17 0 8.5 8.5 0 0 1 17 0ZM16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM12.5 12a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0Z"></path></svg></span><b><span class="sc-interp">Chỉ số và năng lực</span></b><small><span class="sc-interp">6 trường</span></small>
+        </div>
+      
+      
+      <div class="hm-gt"><span class="sc-interp">Chỉ số cơ thể</span><i><span class="sc-interp">tự tạo · mẫu cho mọi Nhân vật</span></i></div>
+        <div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Tuổi</span></span><span class="v" data-blur="false"><span class="sc-interp">12 tuổi</span></span><span class="d"><span class="sc-interp">↑ từ Ch.15</span></span></button><span class="hs-chips"></span>
+          
+        </div><div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Cân nặng</span></span><span class="v" data-blur="false"><span class="sc-interp">31 cân</span></span><span class="d"><span class="sc-interp">↑ từ Ch.13</span></span></button><span class="hs-chips"></span>
+          
+        </div><div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Chiều cao</span></span><span class="v" data-blur="false"><span class="sc-interp">1m45</span></span><span class="d"><span class="sc-interp">↑ từ Ch.13</span></span></button><span class="hs-chips"></span>
+          
+        </div><div class="hm-gt"><span class="sc-interp">Bóng đá</span><i><span class="sc-interp">tự tạo · riêng hồ sơ này</span></i></div>
+        <div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Vị trí trong đội</span></span><span class="v" data-blur="false"><span class="sc-interp">Tiền đạo</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"></span>
+          
+        </div><div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Số áo</span></span><span class="v" data-blur="false"><span class="sc-interp">9</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"></span>
+          
+        </div>
+      
+      
+      
+      
+      <button class="hm-more"><span class="sc-interp">Hiện thêm 1 trường</span></button>
+    </div><div class="hm-card" data-col="true" data-w="1" style="grid-column: span 1; --cc: #8C5A2B;">
+      <div class="hm-ch"><span class="hm-ico" style="color: rgb(140, 90, 43); background: color-mix(in srgb,#8C5A2B 16%,var(--surface));"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12ZM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"></path></svg></span><b><span class="sc-interp">Ai biết gì</span></b><small><span class="sc-interp">4 trường</span></small>
+        </div>
+      
+      
+      <div class="hm-gt"><span class="sc-interp">Điều giấu</span></div>
+        <div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Đạt giải bóng đá lúc 11 tuổi</span></span><span class="v" data-blur="false"><span class="sc-interp">Sự thật từ Ch.1</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"><span style="color: rgb(123, 90, 166); background: color-mix(in srgb,#7B5AA6 14%,var(--surface));"><span class="sc-interp">Chưa tiết lộ</span></span></span>
+          
+        </div><div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Yêu thầm Lan</span></span><span class="v" data-blur="false"><span class="sc-interp">Manh mối: Ch.3, 6, 10, 20</span></span><span class="d"><span class="sc-interp">↻ từ Ch.20 · cảnh 4</span></span></button><span class="hs-chips"><span style="color: rgb(123, 90, 166); background: color-mix(in srgb,#7B5AA6 14%,var(--surface));"><span class="sc-interp">Chưa tiết lộ</span></span></span>
+          
+        </div><div class="hm-gt"><span class="sc-interp">Mệnh đề đang hoạt động</span></div>
+        <div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Ai làm vỡ chậu cây?</span></span><span class="v" data-blur="false"><span class="sc-interp">Anh thợ · Biết (chứng kiến cảnh 3)</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"><span style="color: rgb(60, 138, 90); background: color-mix(in srgb,#3C8A5A 14%,var(--surface));"><span class="sc-interp">Biết</span></span></span>
+          
+        </div><div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Dũng có thích Lan không?</span></span><span class="v" data-blur="false"><span class="sc-interp">Có · riêng tư, chỉ Dũng là thành viên</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"><span style="color: rgb(107, 122, 114); background: color-mix(in srgb,#6B7A72 14%,var(--surface));"><span class="sc-interp">Riêng</span></span></span>
+          
+        </div>
+      
+      
+      
+      
+      
+    </div><div class="hm-card" data-col="true" data-w="1" style="grid-column: span 1; --cc: #A3473C;">
+      <div class="hm-ch"><span class="hm-ico" style="color: rgb(163, 71, 60); background: color-mix(in srgb,#A3473C 16%,var(--surface));"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.5 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0ZM2.5 20c.6-3.5 3-5.5 6.5-5.5s5.9 2 6.5 5.5M15.5 4.7a3.5 3.5 0 0 1 0 6.6M17.5 14.7c2.2.6 3.6 2.4 4 5.3"></path></svg></span><b><span class="sc-interp">Quan hệ</span></b><small><span class="sc-interp">3 trường</span></small>
+        </div>
+      
+      
+      
+        <div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Minh</span></span><span class="v" data-blur="false"><span class="sc-interp">Bạn thân · từ Ch.1</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"></span>
+          
+        </div><div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Lan</span></span><span class="v" data-blur="false"><span class="sc-interp">Bạn cùng lớp</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"></span>
+          
+        </div><div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Ông lão</span></span><span class="v" data-blur="false"><span class="sc-interp">Ông giận, đòi đền · từ Ch.20 cảnh 5</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"><span style="color: rgb(183, 121, 31); background: color-mix(in srgb,#B7791F 14%,var(--surface));"><span class="sc-interp">dựa trên P1 · cần đối chiếu nếu P1 đổi</span></span></span>
+          
+        </div>
+      
+      
+      
+      
+      
+    </div><div class="hm-card" data-col="true" data-w="1" style="grid-column: span 1; --cc: #7B5AA6;">
+      <div class="hm-ch"><span class="hm-ico" style="color: rgb(123, 90, 166); background: color-mix(in srgb,#7B5AA6 16%,var(--surface));"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-4.6-8-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 8 2.4C20 15.4 12 20 12 20Z"></path></svg></span><b><span class="sc-interp">Tính cách và động cơ</span></b><small><span class="sc-interp">2 trường</span></small>
+        </div>
+      
+      
+      
+        <div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Tính cách</span></span><span class="v" data-blur="false"><span class="sc-interp">Ít nói, dễ đỏ mặt</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"></span>
+          
+        </div><div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Mục tiêu</span></span><span class="v" data-blur="false"><span class="sc-interp">Vào đội tuyển trường</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"></span>
+          
+        </div>
+      
+      
+      
+      
+      
+    </div><div class="hm-card" data-col="true" data-w="1" style="grid-column: span 1; --cc: #2F6DB5;">
+      <div class="hm-ch"><span class="hm-ico" style="color: rgb(47, 109, 181); background: color-mix(in srgb,#2F6DB5 16%,var(--surface));"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 18h5M10 21h4M8.5 15c-1.6-1.2-2.5-3-2.5-5a6 6 0 0 1 12 0c0 2-.9 3.8-2.5 5l-.5 3h-6Z"></path></svg></span><b><span class="sc-interp">Chờ duyệt từ Duyệt Wiki</span></b><small><span class="sc-interp">3 đề xuất</span></small>
+        <button class="btn"><span class="sc-interp">Nhận cả 3</span></button></div>
+      
+      
+      
+      <div class="hm-sug"><div><span class="sc-interp">Vị trí → Hẻm nhà</span><small><span class="sc-interp">Ch.22 cảnh 1 · khớp tên địa điểm</span></small></div><button class="hm-ok" aria-label="Nhận">✓</button><button class="hs-x" aria-label="Bỏ qua">×</button></div><div class="hm-sug"><div><span class="sc-interp">Xuất hiện Ch.22 cảnh 2 · chỉ nhắc</span><small><span class="sc-interp">khớp bí danh “thằng nhỏ”</span></small></div><button class="hm-ok" aria-label="Nhận">✓</button><button class="hs-x" aria-label="Bỏ qua">×</button></div><div class="hm-sug"><div><span class="sc-interp">Manh mối “Yêu thầm Lan” ở Ch.22</span><small><span class="sc-interp">Lan cùng cảnh · tác giả quyết</span></small></div><button class="hm-ok" aria-label="Nhận">✓</button><button class="hs-x" aria-label="Bỏ qua">×</button></div>
+      
+      
+      
+      
+    </div><div class="hm-card" data-col="true" data-w="1" style="grid-column: span 1; --cc: #6B7A72;">
+      <div class="hm-ch"><span class="hm-ico" style="color: rgb(107, 122, 114); background: color-mix(in srgb,#6B7A72 16%,var(--surface));"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4ZM4 10h16M8 3.5V7M16 3.5V7M8 14h2M12 14h2M8 17h2"></path></svg></span><b><span class="sc-interp">Dòng thay đổi</span></b><small><span class="sc-interp">bấm mốc để nhảy · ↶ hoàn tác</span></small>
+        </div>
+      
+      
+      
+      
+      <div class="hm-feed" data-on="true" data-fut="false"><button class="w"><span class="sc-interp">Ch.20 · cảnh 5</span></button><span><span class="sc-interp">Tinh thần: Vui vẻ → Ấm ức vì bị đổ oan</span></span><button class="u" aria-label="Hoàn tác" title="Hoàn tác thay đổi này">↶</button></div><div class="hm-feed" data-on="true" data-fut="false"><button class="w"><span class="sc-interp">Ch.22</span></button><span><span class="sc-interp">Vị trí: Hẻm, trước hiên nhà ông lão → Hẻm nhà</span></span><button class="u" aria-label="Hoàn tác" title="Hoàn tác thay đổi này">↶</button></div><div class="hm-feed" data-on="true" data-fut="false"><button class="w"><span class="sc-interp">Ch.22</span></button><span><span class="sc-interp">Xuất hiện: 20 / 20 · Ch.20 cảnh 1–5 → 22 / 22 Chương</span></span><button class="u" aria-label="Hoàn tác" title="Hoàn tác thay đổi này">↶</button></div><div class="hm-feed" data-on="false" data-fut="false"><button class="w"><span class="sc-interp">Ch.20 · cảnh 4</span></button><span><span class="sc-interp">Vị trí: Trường → Hẻm, trước hiên nhà ông lão</span></span><button class="u" aria-label="Hoàn tác" title="Hoàn tác thay đổi này">↶</button></div><div class="hm-feed" data-on="false" data-fut="false"><button class="w"><span class="sc-interp">Ch.20 · cảnh 4</span></button><span><span class="sc-interp">Yêu thầm Lan: Manh mối: Ch.3, 6, 10 → Manh mối: Ch.3, 6, 10, 20</span></span><button class="u" aria-label="Hoàn tác" title="Hoàn tác thay đổi này">↶</button></div><div class="hm-feed" data-on="false" data-fut="false"><button class="w"><span class="sc-interp">Ch.20 · cảnh 4</span></button><span><span class="sc-interp">Xuất hiện: 19 / 19 Chương → 20 / 20 · Ch.20 cảnh 1–5</span></span><button class="u" aria-label="Hoàn tác" title="Hoàn tác thay đổi này">↶</button></div>
+      
+      
+      
+    </div><div class="hm-card" data-col="true" data-w="1" style="grid-column: span 1; --cc: #2F6A9A;">
+      <div class="hm-ch"><span class="hm-ico" style="color: rgb(47, 106, 154); background: color-mix(in srgb,#2F6A9A 16%,var(--surface));"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3c1.7 0 2.5 2 2.5 4.5S10.5 12 9 12 6.5 10 6.5 7.5 7.3 3 9 3ZM7 14h4v.5a2 2 0 0 1-4 0ZM15 7.5c1.7 0 2.5 2 2.5 4.5s-1 4.5-2.5 4.5-2.5-2-2.5-4.5 .8-4.5 2.5-4.5ZM13 18.5h4v.5a2 2 0 0 1-4 0Z"></path></svg></span><b><span class="sc-interp">Hành trình và dấu vết</span></b><small><span class="sc-interp">4 trường</span></small>
+        </div>
+      
+      
+      <div class="hm-gt"><span class="sc-interp">Dấu vết</span></div>
+        <div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Xuất hiện</span></span><span class="v" data-blur="false"><span class="sc-interp">22 / 22 Chương</span></span><span class="d"><span class="sc-interp">↑ từ Ch.22</span></span></button><span class="hs-chips"></span>
+          
+        </div><div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Lần đầu</span></span><span class="v" data-blur="false"><span class="sc-interp">Ch.1 · Người bạn mới đến</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"></span>
+          
+        </div><div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Sự kiện liên quan</span></span><span class="v" data-blur="false"><span class="sc-interp">Ch.5 vào đội · Ch.20 bị đổ oan</span></span><span class="d"><span class="sc-interp">↻ từ Ch.20 · cảnh 4</span></span></button><span class="hs-chips"></span>
+          
+        </div><div class="hm-gt"><span class="sc-interp">Hành trình</span></div>
+        <div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Hành trình</span></span><span class="v" data-blur="false"><span class="sc-interp">Nhút nhát → dám lên tiếng</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"><span style="color: rgb(107, 122, 114); background: color-mix(in srgb,#6B7A72 14%,var(--surface));"><span class="sc-interp">Bước ngoặt dự kiến Ch.25</span></span></span>
+          
+        </div>
+      
+      
+      
+      
+      
+    </div><div class="hm-card" data-col="true" data-w="1" style="grid-column: span 1; --cc: #3C8A5A;">
+      <div class="hm-ch"><span class="hm-ico" style="color: rgb(60, 138, 90); background: color-mix(in srgb,#3C8A5A 16%,var(--surface));"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v5H4ZM14 15h6v5h-6ZM14 4h6v5h-6ZM7 9v8.5h7M17 9v6"></path></svg></span><b><span class="sc-interp">Xuất hiện theo Chương</span></b><small><span class="sc-interp">22 / 22 Chương</span></small>
+        </div>
+      
+      
+      
+      
+      
+      <div class="hm-spark"><i data-on="false" data-z="false" title="Ch.1 · 3 cảnh" style="height: 37px;"></i><i data-on="false" data-z="false" title="Ch.2 · 2 cảnh" style="height: 27px;"></i><i data-on="false" data-z="false" title="Ch.3 · 4 cảnh" style="height: 46px;"></i><i data-on="false" data-z="false" title="Ch.4 · 2 cảnh" style="height: 27px;"></i><i data-on="false" data-z="false" title="Ch.5 · 3 cảnh" style="height: 37px;"></i><i data-on="false" data-z="false" title="Ch.6 · 2 cảnh" style="height: 27px;"></i><i data-on="false" data-z="false" title="Ch.7 · 2 cảnh" style="height: 27px;"></i><i data-on="false" data-z="false" title="Ch.8 · 3 cảnh" style="height: 37px;"></i><i data-on="false" data-z="false" title="Ch.9 · 2 cảnh" style="height: 27px;"></i><i data-on="false" data-z="false" title="Ch.10 · 4 cảnh" style="height: 46px;"></i><i data-on="false" data-z="false" title="Ch.11 · 2 cảnh" style="height: 27px;"></i><i data-on="false" data-z="false" title="Ch.12 · 3 cảnh" style="height: 37px;"></i><i data-on="false" data-z="false" title="Ch.13 · 3 cảnh" style="height: 37px;"></i><i data-on="false" data-z="false" title="Ch.14 · 2 cảnh" style="height: 27px;"></i><i data-on="false" data-z="false" title="Ch.15 · 3 cảnh" style="height: 37px;"></i><i data-on="false" data-z="false" title="Ch.16 · 2 cảnh" style="height: 27px;"></i><i data-on="false" data-z="false" title="Ch.17 · 2 cảnh" style="height: 27px;"></i><i data-on="false" data-z="false" title="Ch.18 · 3 cảnh" style="height: 37px;"></i><i data-on="false" data-z="false" title="Ch.19 · 2 cảnh" style="height: 27px;"></i><i data-on="false" data-z="false" title="Ch.20 · 5 cảnh" style="height: 56px;"></i><i data-on="false" data-z="false" title="Ch.21 · 2 cảnh" style="height: 27px;"></i><i data-on="true" data-z="false" title="Ch.22 · 3 cảnh" style="height: 37px;"></i></div>
+      
+      
+    </div><div class="hm-card" data-col="true" data-w="1" style="grid-column: span 1; --cc: #6B7A72;">
+      <div class="hm-ch"><span class="hm-ico" style="color: rgb(107, 122, 114); background: color-mix(in srgb,#6B7A72 16%,var(--surface));"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4.5L16 4.5 19.5 8 8.5 19ZM13.5 7l3.5 3.5"></path></svg></span><b><span class="sc-interp">Nguồn và ghi chú</span></b><small><span class="sc-interp">4 trường</span></small>
+        </div>
+      
+      
+      
+        <div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Ý tưởng nguồn</span></span><span class="v" data-blur="false"><span class="sc-interp">Ý tưởng #12 · cậu bé bị đổ oan</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"></span>
+          
+        </div><div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Ghi chú</span></span><span class="v" data-blur="false"><span class="sc-interp">Ch.22 cần cảnh ông lão xin lỗi</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"></span>
+          
+        </div><div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Vấn đề mở</span></span><span class="v" data-blur="false"><span class="sc-interp">Ch.3 viết “12 tuổi”, hồ sơ ghi 11</span></span><span class="d"><span class="sc-interp"></span></span></button><span class="hs-chips"><span style="color: rgb(194, 69, 45); background: color-mix(in srgb,#C2452D 14%,var(--surface));"><span class="sc-interp">Cần xử lý</span></span></span>
+          
+        </div><div class="hm-row" data-ed="false"><button class="hm-rv" title="Bấm để sửa tại Ch.22"><span class="k"><span class="sc-interp">Lịch sử</span></span><span class="v" data-blur="false"><span class="sc-interp">9 thay đổi · lần cuối: Duyệt Wiki Ch.20</span></span><span class="d"><span class="sc-interp">↑ từ Ch.20 · cảnh 4</span></span></button><span class="hs-chips"></span>
+          
+        </div>
+      
+      
+      
+      
+      
+    </div><div class="hm-card" data-col="true" data-w="1" style="grid-column: span 1; --cc: #6B7A72;">
+      <div class="hm-ch"><span class="hm-ico" style="color: rgb(107, 122, 114); background: color-mix(in srgb,#6B7A72 16%,var(--surface));"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg></span><b><span class="sc-interp">Thêm mục nhỏ</span></b><small><span class="sc-interp">1 bấm từ mẫu</span></small>
+        </div>
+      
+      
+      
+      
+      
+      
+      <div class="hm-add"><button>+ <span class="sc-interp">Chỉ số cơ thể</span></button><button>+ <span class="sc-interp">Kỹ năng</span></button><button>+ <span class="sc-interp">Túi đồ</span></button><button>+ <span class="sc-interp">Ghi chú</span></button></div><p class="hs-na" style="margin-top: 8px;"><span class="sc-interp"></span></p>
+      
+    </div>
+  </div></div></section><section><h2>6 · Số thao tác: Cổ điển và Hiện đại</h2><p class="hs-sub">Ước tính theo mô hình thao tác chuẩn; một bấm đã biết chỗ ~1,2 giây, một ô gõ ngắn ~5–6 giây.</p><div class="hs-box" style="overflow: hidden;"><table class="hs-tb"><thead><tr><th>Việc</th><th>Cổ điển</th><th>Hiện đại</th><th>Vì sao giảm</th></tr></thead><tbody><tr><td><b>Sửa một giá trị tại mốc đang xem</b></td><td>Mở sửa, chọn trường, gõ, chọn mốc, lưu · 5 thao tác, 1 ô gõ · ~12 giây</td><td>Bấm giá trị, chọn gợi ý, Ghi · 3 bấm, 0 ô gõ · ~4 giây</td><td>Gợi ý lấy từ lịch sử và mẫu; mốc mặc định là mốc đang xem</td></tr><tr><td><b>Ghi bằng bàn phím</b></td><td>Như trên</td><td>“/” + “cân nặng 33” + Enter · 1 ô gõ · ~5 giây</td><td>Khớp tên trường và đơn vị bằng luật, không cần AI</td></tr><tr><td><b>Biết giá trị đổi ở Chương nào</b></td><td>Đổi mốc từng bước, so lại · 2–4 bấm</td><td>Đọc dòng thay đổi hoặc nhãn “↑ từ Ch.13” · 0 bấm</td><td>Thay đổi hiện sẵn theo thời gian</td></tr><tr><td><b>Nhảy tới mốc có thay đổi</b></td><td>Chọn trong danh sách mốc · 1–2 bấm</td><td>Bấm điểm có dấu cam trên thanh mốc, hoặc mốc trong dòng thay đổi · 1 bấm</td><td>Mốc có thay đổi được đánh dấu</td></tr><tr><td><b>Duyệt 3 đề xuất sau Chương cho hồ sơ này</b></td><td>Mở Duyệt Wiki, đi 6 bước · ~12 bấm</td><td>“Nhận cả 3” trong hồ sơ · 1 bấm</td><td>Đề xuất của hồ sơ hiện ngay trong hồ sơ; A7 vẫn dùng cho cả Chương</td></tr><tr><td><b>Thêm nhóm chỉ số cơ thể</b></td><td>Mở trình tạo, chọn mẫu, chọn mục lớn, lưu · 4 bấm</td><td>“+ Chỉ số cơ thể” · 1 bấm</td><td>Mẫu theo loại hồ sơ đặt sẵn mục lớn</td></tr><tr><td><b>Hoàn tác một thay đổi sai</b></td><td>Mở lịch sử, tìm, hoàn tác · 3 bấm</td><td>↶ trên dòng thay đổi · 1 bấm</td><td>Mỗi thay đổi có nút hoàn tác riêng</td></tr><tr><td><b>Xem hồ sơ như độc giả</b></td><td>Đổi góc nhìn, điều giấu biến mất · 1 bấm</td><td>Đổi góc nhìn, điều giấu mờ đi tại chỗ · 1 bấm</td><td>Giữ bố cục, thấy rõ chỗ nào đang ẩn</td></tr></tbody></table></div></section><section><h2>2 · Hồ sơ trong khung tài liệu</h2><p class="hs-sub">Bấm từ khóa Wiki trong bản văn (kể cả bí danh như “thằng nhỏ”) để mở hồ sơ ở khung tài liệu bên phải. Khung đọc mốc theo con trỏ; bấm khóa để giữ hồ sơ và mốc đứng yên khi viết tiếp (khung tham chiếu mở ở trạng thái khóa, tài liệu 16). Trên cùng là “Ở cảnh này”, rồi các mục đã ghim, rồi mục lớn gập lại.</p><div class="hs-box hs-dock">
+  <div class="hs-ed"><div class="crumb"><span class="sc-interp">Truyện Chậu cây vỡ · Ch.20 · cảnh 4 · con trỏ ở cuối đoạn</span></div><span class="sc-interp">Ông lão về tới, thấy </span><button class="hs-kw" data-on="false" title="Mở hồ sơ Chậu cây của ông lão ở khung tài liệu"><span class="sc-interp">chậu cây</span></button><span class="sc-interp"> nằm vỡ. </span><span class="sc-interp">Anh thợ</span><span class="sc-interp"> nói vọng xuống: “</span><button class="hs-kw" data-on="true" title="Mở hồ sơ Dũng ở khung tài liệu"><span class="sc-interp">Thằng nhỏ</span></button><span class="sc-interp"> đá bóng làm bể đó bác.” </span><button class="hs-kw" data-on="true" title="Mở hồ sơ Dũng ở khung tài liệu"><span class="sc-interp">Dũng</span></button><span class="sc-interp"> đứng chết lặng.</span><span class="hs-cur"></span></div>
+  <aside class="hs-side" aria-label="Khung tài liệu" style="width: 340px;">
+    <div class="top"><span class="hs-av" style="color: rgb(47, 109, 181); background: color-mix(in srgb,#2F6DB5 14%,var(--surface));"><svg viewBox="0 0 24 24" style="width: 18px; height: 18px; fill: none; stroke: currentcolor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round;"><path d="M16 7.5a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4.5 20.5c.8-4 3.8-6.5 7.5-6.5s6.7 2.5 7.5 6.5"></path></svg></span><div><b><span class="sc-interp">Dũng</span></b><small><span class="sc-interp">Nhân vật · chính</span></small></div><span class="sp"></span>
+      <button class="hs-ib" aria-pressed="false" aria-label="Khóa khung" title="Khóa hồ sơ và mốc"><span class="sc-interp">🔓</span></button><button class="hs-ib" aria-pressed="false" aria-label="Đổi độ rộng" title="Đổi độ rộng khung">⇔</button><button class="hs-ib" aria-pressed="false" aria-label="Mở đầy đủ" title="Mở trang hồ sơ đầy đủ">⤢</button></div>
+    <div class="hs-mocbar"><span><span class="sc-interp">Theo con trỏ</span></span><b><span class="sc-interp">Ch.20 · cảnh 4</span></b></div>
+    <div class="hs-here"><div><b><span class="sc-interp">Ở cảnh này</span></b> · <span class="sc-interp">Tham gia · được gọi là “thằng nhỏ” (bí danh)</span></div><div><b><span class="sc-interp">P1 · Ai làm vỡ?</span></b> · <span class="sc-interp">Anh thợ vừa nói với ông lão là Dũng · app gắn nói dối</span></div><div><b><span class="sc-interp">Tình trạng</span></b> · <span class="sc-interp">Vị trí: hẻm, trước hiên nhà ông lão</span></div></div>
+    <div class="hs-pins"><div class="h">Đã ghim · <span class="sc-interp">4 mục</span></div><div class="hs-pr"><span><span class="sc-interp">Tinh thần</span></span><b><span class="sc-interp">Vui vẻ</span></b></div><div class="hs-pr"><span><span class="sc-interp">Tuổi</span></span><b><span class="sc-interp">12 tuổi</span></b></div><div class="hs-pr"><span><span class="sc-interp">Vị trí trong đội</span></span><b><span class="sc-interp">Tiền đạo</span></b></div><div class="hs-pr"><span><span class="sc-interp">Ai làm vỡ chậu cây?</span></span><b><span class="sc-interp">Anh thợ · Biết (chứng kiến cảnh 3)</span></b></div></div>
+    <div class="hs-acc"><button class="hs-ah" aria-expanded="false"><i class="hs-nic" style="color: rgb(107, 122, 114);"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 7.5a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4.5 20.5c.8-4 3.8-6.5 7.5-6.5s6.7 2.5 7.5 6.5"></path></svg></i><span><span class="sc-interp">Tổng quan</span></span><small><span class="sc-interp">3</span></small><small><span class="sc-interp">▸</span></small></button>
+      </div><div class="hs-acc"><button class="hs-ah" aria-expanded="false"><i class="hs-nic" style="color: rgb(60, 138, 90);"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 1 1-17 0 8.5 8.5 0 0 1 17 0ZM12 7v5l3 2"></path></svg></i><span><span class="sc-interp">Tình trạng tại mốc</span></span><small><span class="sc-interp">2</span></small><small><span class="sc-interp">▸</span></small></button>
+      </div><div class="hs-acc"><button class="hs-ah" aria-expanded="true"><i class="hs-nic" style="color: rgb(47, 109, 181);"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 1 1-17 0 8.5 8.5 0 0 1 17 0ZM16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM12.5 12a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0Z"></path></svg></i><span><span class="sc-interp">Chỉ số và năng lực</span></span><small><span class="sc-interp">6</span></small><small><span class="sc-interp">▾</span></small></button>
+      <div class="hs-ai"><div><span><span class="sc-interp">Tuổi</span></span><b><span class="sc-interp">12 tuổi</span></b></div><div><span><span class="sc-interp">Cân nặng</span></span><b><span class="sc-interp">31 cân</span></b></div><div><span><span class="sc-interp">Chiều cao</span></span><b><span class="sc-interp">1m45</span></b></div><div><span><span class="sc-interp">Vị trí trong đội</span></span><b><span class="sc-interp">Tiền đạo</span></b></div><div><span><span class="sc-interp">Số áo</span></span><b><span class="sc-interp">9</span></b></div><div><span><span class="sc-interp">Bàn thắng mùa này</span></span><b><span class="sc-interp">7 / 10</span></b></div></div></div><div class="hs-acc"><button class="hs-ah" aria-expanded="false"><i class="hs-nic" style="color: rgb(123, 90, 166);"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-4.6-8-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 8 2.4C20 15.4 12 20 12 20Z"></path></svg></i><span><span class="sc-interp">Tính cách và động cơ</span></span><small><span class="sc-interp">2</span></small><small><span class="sc-interp">▸</span></small></button>
+      </div><div class="hs-acc"><button class="hs-ah" aria-expanded="false"><i class="hs-nic" style="color: rgb(163, 71, 60);"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.5 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0ZM2.5 20c.6-3.5 3-5.5 6.5-5.5s5.9 2 6.5 5.5M15.5 4.7a3.5 3.5 0 0 1 0 6.6M17.5 14.7c2.2.6 3.6 2.4 4 5.3"></path></svg></i><span><span class="sc-interp">Quan hệ</span></span><small><span class="sc-interp">2</span></small><small><span class="sc-interp">▸</span></small></button>
+      </div><div class="hs-acc"><button class="hs-ah" aria-expanded="false"><i class="hs-nic" style="color: rgb(140, 90, 43);"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12ZM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"></path></svg></i><span><span class="sc-interp">Ai biết gì</span></span><small><span class="sc-interp">4</span></small><small><span class="sc-interp">▸</span></small></button>
+      </div><div class="hs-acc"><button class="hs-ah" aria-expanded="false"><i class="hs-nic" style="color: rgb(47, 106, 154);"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3c1.7 0 2.5 2 2.5 4.5S10.5 12 9 12 6.5 10 6.5 7.5 7.3 3 9 3ZM7 14h4v.5a2 2 0 0 1-4 0ZM15 7.5c1.7 0 2.5 2 2.5 4.5s-1 4.5-2.5 4.5-2.5-2-2.5-4.5 .8-4.5 2.5-4.5ZM13 18.5h4v.5a2 2 0 0 1-4 0Z"></path></svg></i><span><span class="sc-interp">Hành trình và dấu vết</span></span><small><span class="sc-interp">4</span></small><small><span class="sc-interp">▸</span></small></button>
+      </div><div class="hs-acc"><button class="hs-ah" aria-expanded="false"><i class="hs-nic" style="color: rgb(107, 122, 114);"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4.5L16 4.5 19.5 8 8.5 19ZM13.5 7l3.5 3.5"></path></svg></i><span><span class="sc-interp">Nguồn và ghi chú</span></span><small><span class="sc-interp">4</span></small><small><span class="sc-interp">▸</span></small></button>
+      </div>
+  </aside></div></section><section><h2>3 · Mục lớn theo loại hồ sơ</h2><p class="hs-sub">Tự phân loại từ tài liệu 02 (12 nhóm thuộc tính), 09 (WIKI-01–09) và 10 (DLK-07) thành 8 mục lớn dùng chung cho mọi loại hồ sơ. ● hiện mặc định · ○ bật khi cần · – không áp dụng. Thứ tự kéo thả được và lưu theo loại.</p><div class="hs-row" style="margin-bottom: 10px;"><span class="hs-lbl">Tô cột</span><div class="dd"><button type="button" class="dd-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Loại hồ sơ"><span><span class="sc-interp">Nhân vật</span></span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div><span class="hs-lbl"><span class="sc-interp">Nhân vật: 8 mục mặc định, 0 mục bật khi cần</span></span></div><div class="hs-box" style="overflow: hidden;"><table class="hs-tb"><thead><tr><th style="width: 180px;">Mục lớn</th><th>Gồm</th><th style="width: 220px;">Nguồn tài liệu · mức</th><th data-on="true" style="text-align: center; width: 78px;">Nhân vật</th><th data-on="false" style="text-align: center; width: 78px;">Sinh vật</th><th data-on="false" style="text-align: center; width: 78px;">Vật phẩm</th><th data-on="false" style="text-align: center; width: 78px;">Địa điểm</th><th data-on="false" style="text-align: center; width: 78px;">Tổ chức</th><th data-on="false" style="text-align: center; width: 78px;">Thuật ngữ</th><th data-on="false" style="text-align: center; width: 78px;">Hệ thống, quy tắc</th></tr></thead><tbody><tr><td><b>Tổng quan</b></td><td>Tên, bí danh và cách gọi, loại (một hoặc nhiều), tag, mô tả, ảnh, phạm vi (truyện hoặc dùng chung), vai trong dàn</td><td>02 §5 Danh tính · §12 Tên gọi · 10 DLK-07 · WIKI-01–03<small>Cơ bản</small></td><td class="c" data-on="true">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td></tr><tr><td><b>Tình trạng tại mốc</b></td><td>Ngoại hình, thể chất, tinh thần, vị trí, tồn tại; với vật: nguyên vẹn, hư hỏng; với nơi: bị chiếm, bị phá</td><td>02 §5 Tình trạng theo thời điểm · §6 · §7 · WIKI-07<small>Nâng cao (Cơ bản: một giá trị)</small></td><td class="c" data-on="true">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">○</td><td class="c" data-on="false">○</td></tr><tr><td><b>Chỉ số và năng lực</b></td><td>Năng lực, giới hạn, chi phí; chỉ số, kỹ năng, trang bị, túi đồ; với vật: công dụng, điều kiện, số lượng. Phần lớn là mục nhỏ tự tạo</td><td>02 §5 Năng lực và giới hạn · §6 Hệ thống, Vật phẩm · 10 DLK-07<small>Cơ bản + mục tự tạo</small></td><td class="c" data-on="true">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">○</td><td class="c" data-on="false">○</td><td class="c" data-on="false">○</td><td class="c" data-on="false">●</td></tr><tr><td><b>Tính cách và động cơ</b></td><td>Tính cách, giá trị, nỗi sợ, giọng nói, ham muốn và mục tiêu, xuất thân; với tổ chức: mục tiêu công khai và thật</td><td>02 §5 Tính cách, Giọng nói, Ham muốn, Xuất thân · §6 Tổ chức<small>Cơ bản</small></td><td class="c" data-on="true">●</td><td class="c" data-on="false">○</td><td class="c" data-on="false">–</td><td class="c" data-on="false">–</td><td class="c" data-on="false">●</td><td class="c" data-on="false">–</td><td class="c" data-on="false">–</td></tr><tr><td><b>Quan hệ</b></td><td>Xã hội, tình cảm, sở hữu, thành viên, vị trí, nguồn gốc; có chiều, mức độ, khoảng hiệu lực và người nhận thức</td><td>02 §9 Quan hệ · WIKI-04 · WIKI-07<small>Cơ bản (Nâng cao: theo mốc)</small></td><td class="c" data-on="true">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">○</td><td class="c" data-on="false">●</td></tr><tr><td><b>Ai biết gì</b></td><td>Điều giấu và manh mối, bản chất và vỏ bọc, mệnh đề đang hoạt động (A8), mốc tiết lộ cho độc giả</td><td>02 §8 Sự thật, vỏ bọc, tiết lộ · WIKI-09<small>Nâng cao</small></td><td class="c" data-on="true">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">○</td><td class="c" data-on="false">○</td></tr><tr><td><b>Hành trình và dấu vết</b></td><td>Xuất hiện theo Chương, cảnh; lần đầu, lần cuối; sự kiện liên quan; hành trình nhân vật (xuất phát, bước ngoặt, kết)</td><td>02 §5 Hành trình, Dấu vết · §7 · TL-04 · WIKI-06<small>Cơ bản (Nâng cao: theo cảnh)</small></td><td class="c" data-on="true">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td></tr><tr><td><b>Nguồn và ghi chú</b></td><td>Căn cứ, ý tưởng nguồn, ghi chú tác giả, vấn đề mở, quyết định, lịch sử thay đổi</td><td>02 §11 · WIKI-04, 05, 08<small>Cơ bản</small></td><td class="c" data-on="true">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td><td class="c" data-on="false">●</td></tr></tbody></table></div></section><section><h2>4 · Mục nhỏ tự tạo</h2><p class="hs-sub">Tác giả tự tạo nhóm trường bên trong một mục lớn: chỉ số cơ thể, chỉ số hệ thống, bảng kỹ năng, túi đồ, hay bất cứ thứ gì truyện cần. Mỗi trường có kiểu, có thể đổi theo mốc, ghim lên khung tài liệu, và áp làm mẫu cho mọi hồ sơ cùng loại.</p><div class="hs-box hs-build">
+  <div>
+    <div class="hs-fg"><span class="hs-lbl">Bắt đầu từ mẫu</span><div class="dd"><button type="button" class="dd-btn" aria-haspopup="listbox" aria-expanded="false"><span><span class="sc-interp">Chỉ số cơ thể</span></span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div></div>
+    <div class="hs-fg"><span class="hs-lbl">Đặt trong mục lớn</span><div class="dd"><button type="button" class="dd-btn" aria-haspopup="listbox" aria-expanded="false"><span><span class="sc-interp">Chỉ số và năng lực</span></span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></div></div>
+    <div class="hs-fg"><span class="hs-lbl">Thêm trường · bấm kiểu</span><div class="hs-chipsb"><button aria-pressed="false">+ <span class="sc-interp">Số + đơn vị</span></button><button aria-pressed="false">+ <span class="sc-interp">Thanh tiến độ</span></button><button aria-pressed="false">+ <span class="sc-interp">Chữ ngắn</span></button><button aria-pressed="false">+ <span class="sc-interp">Lựa chọn</span></button><button aria-pressed="false">+ <span class="sc-interp">Tham chiếu hồ sơ</span></button><button aria-pressed="false">+ <span class="sc-interp">Danh sách có số lượng</span></button><button aria-pressed="false">+ <span class="sc-interp">Điều giấu</span></button><button aria-pressed="false">+ <span class="sc-interp">Ngày trong truyện</span></button></div></div>
+    <div class="hs-fg"><span class="hs-lbl">Tùy chọn</span><div class="hs-chipsb"><button aria-pressed="true"><span class="sc-interp">Theo mốc</span></button><button aria-pressed="true"><span class="sc-interp">Hiện trong khung tài liệu</span></button><button aria-pressed="false"><span class="sc-interp">Độc giả thấy từ khi tiết lộ</span></button></div></div>
+    <div class="hs-fg"><span class="hs-lbl">Áp cho</span><div class="hs-chipsb"><button aria-pressed="false"><span class="sc-interp">Hồ sơ này</span></button><button aria-pressed="true"><span class="sc-interp">Mọi Nhân vật trong truyện</span></button><button aria-pressed="false"><span class="sc-interp">Lưu làm mẫu cho truyện khác</span></button></div></div>
+    <div class="hs-fl"><span><span class="sc-interp">Tuổi</span></span><small><span class="sc-interp">Số + đơn vị</span></small><button class="hs-x" aria-label="Xóa trường">×</button></div><div class="hs-fl"><span><span class="sc-interp">Cân nặng</span></span><small><span class="sc-interp">Số + đơn vị</span></small><button class="hs-x" aria-label="Xóa trường">×</button></div><div class="hs-fl"><span><span class="sc-interp">Chiều cao</span></span><small><span class="sc-interp">Số + đơn vị</span></small><button class="hs-x" aria-label="Xóa trường">×</button></div>
+  </div>
+  <div><span class="hs-lbl">Xem trước trong hồ sơ · <span class="sc-interp">Dũng</span></span>
+    <div class="hs-sec" style="margin-top: 8px;"><div class="hs-sh"><b><span class="sc-interp">Chỉ số và năng lực</span></b><span class="sp"></span><small><span class="sc-interp">Áp cho 5 hồ sơ Nhân vật</span></small></div>
+      <div class="hs-g"><div class="hs-gh"><span class="sc-interp">Chỉ số cơ thể</span><i>tự tạo</i></div><div class="hs-it"><span class="k"><span class="sc-interp">Tuổi</span></span><div class="v"><span class="sc-interp">12 tuổi</span><span class="hs-chips"></span><small><span class="sc-interp">Số + đơn vị · theo mốc</span></small></div><button class="hs-pin" aria-pressed="true" aria-label="Ghim lên khung tài liệu" title="Ghim lên khung tài liệu">★</button></div><div class="hs-it"><span class="k"><span class="sc-interp">Cân nặng</span></span><div class="v"><span class="sc-interp">31 cân</span><span class="hs-chips"></span><small><span class="sc-interp">Số + đơn vị · theo mốc</span></small></div><button class="hs-pin" aria-pressed="true" aria-label="Ghim lên khung tài liệu" title="Ghim lên khung tài liệu">★</button></div><div class="hs-it"><span class="k"><span class="sc-interp">Chiều cao</span></span><div class="v"><span class="sc-interp">1m45</span><span class="hs-chips"></span><small><span class="sc-interp">Số + đơn vị · theo mốc</span></small></div><button class="hs-pin" aria-pressed="false" aria-label="Ghim lên khung tài liệu" title="Ghim lên khung tài liệu">★</button></div>
+      </div></div>
+    <p class="hs-sub" style="margin: 10px 0px 0px;"><span class="sc-interp">Kiểu trường quyết định cách nhập và cách hiện: Số có đơn vị và lịch sử theo mốc; Thanh tiến độ vẽ thanh; Tham chiếu hồ sơ nối sang hồ sơ khác và hiện ở mục Quan hệ của bên kia; Danh sách có số lượng dùng cho túi đồ; Điều giấu theo luật tiết lộ.</span></p></div></div></section><section><h2>5 · Quy tắc của trang hồ sơ</h2><div class="hs-cards"><div class="hs-card"><h3><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; flex: 0 0 auto; fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round;"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg>Giá trị theo mốc</h3><ul><li>Mỗi trường có thể đổi theo Chương hoặc cảnh; trang hiện giá trị tại mốc đang chọn và ghi “từ Ch.13 · trước: 29 cân”.</li><li>Không có Timeline thì mốc là thứ tự Chương.</li></ul></div><div class="hs-card"><h3><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; flex: 0 0 auto; fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round;"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg>Ẩn mục trống</h3><ul><li>Trường không có giá trị tại mốc thì ẩn; nhóm rỗng ẩn; mục lớn rỗng gom vào dòng “+ Thêm”.</li><li>Mục không áp dụng cho loại hồ sơ (Tính cách của Vật phẩm) mờ ở thanh bên.</li></ul></div><div class="hs-card"><h3><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; flex: 0 0 auto; fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round;"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg>Góc nhìn</h3><ul><li>Tác giả thấy hết, điều giấu có nhãn Chưa tiết lộ.</li><li>Độc giả: ẩn điều giấu chưa tiết lộ tới mốc, chỉ ghi số mục bị ẩn. Góc nhìn nhân vật đọc mệnh đề của người đó (A8).</li></ul></div><div class="hs-card"><h3><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; flex: 0 0 auto; fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round;"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg>Mục nhỏ tự tạo</h3><ul><li>Áp cho một hồ sơ, mọi hồ sơ cùng loại trong truyện, hoặc lưu làm mẫu dùng ở truyện khác.</li><li>Đổi mẫu thì hồ sơ đang dùng nhận trường mới; trường bị bỏ được giữ trong lịch sử.</li></ul></div><div class="hs-card"><h3><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; flex: 0 0 auto; fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round;"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg>Khung tài liệu</h3><ul><li>Thứ tự: Ở cảnh này → Đã ghim → mục lớn gập.</li><li>Mốc theo con trỏ; khóa để giữ. Hai độ rộng 340 và 440; “Mở đầy đủ” chuyển sang trang hồ sơ, giữ đường quay lại.</li></ul></div><div class="hs-card"><h3><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; flex: 0 0 auto; fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round;"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg>Bảng hệ thống và luật</h3><ul><li>Chỉ số, kỹ năng, nhiệm vụ đọc từ bảng hệ thống bằng luật, không cần AI.</li><li>EXP tự kiểm cộng trừ với Chương trước; kỹ năng mở khóa tách khỏi đủ điều kiện; lựa chọn treo được nhắc.</li></ul></div><div class="hs-card"><h3><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; flex: 0 0 auto; fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round;"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg>Thanh công cụ cố định</h3><ul><li>Thanh mốc, gõ nhanh, góc nhìn và cài đặt bố cục dính trên cùng khi cuộn, để đổi mốc hay ghi giá trị không phải cuộn lên đầu trang.</li><li>Khi cuộn xuống, thanh thu còn một dòng (tên hồ sơ, mốc, ô gõ nhanh); cuộn lên lại hiện đủ.</li></ul></div><div class="hs-card"><h3><svg viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; flex: 0 0 auto; fill: none; stroke: var(--accent); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round;"><path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg>Phím tắt</h3><ul><li>/ gõ nhanh · J, K đổi mốc · E sửa trường đang chọn · P ghim · V đổi góc nhìn · Esc thoát sửa.</li><li>Phím chỉ chạy khi con trỏ không ở ô nhập; ghi trong Cài đặt › Phím tắt.</li></ul></div></div></section></div></div></div></div>
+
+
+
+</body></html>

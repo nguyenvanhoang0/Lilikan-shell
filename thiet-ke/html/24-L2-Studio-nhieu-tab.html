@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="vi" data-keeps-drags="" style="touch-action: pan-x pan-y; overscroll-behavior: none;"><head>
+
+
+<meta charset="utf-8">
+<title>Lilikan · Soạn thảo nhiều tab</title>
+
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&amp;display=swap"><style>.sc-placeholder { background: color-mix(in srgb, currentcolor 8%, transparent 92%); border: 1px solid color-mix(in srgb, currentcolor, transparent); border-radius: 2px; box-sizing: border-box; overflow: hidden; }
+@keyframes sc-shine { 
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+html.sc-dc-streaming .sc-placeholder, html.sc-dc-streaming .sc-interp.sc-missing { position: relative; background: color-mix(in srgb, currentcolor 5%, transparent 95%); border-color: transparent; }
+html.sc-dc-streaming .sc-placeholder::before, html.sc-dc-streaming .sc-interp.sc-missing::before { content: ""; position: absolute; inset: 0px; pointer-events: none; background: linear-gradient(90deg, rgba(217, 119, 87, 0) 25%, rgba(247, 225, 211, 0.95) 37%, rgba(217, 119, 87, 0) 63%) 0% 0% / 400% 100%; animation: 1.4s ease 0s infinite normal none running sc-shine; }
+html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before, html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before { animation: auto ease 0s 1 normal none running none; background: color-mix(in srgb, currentcolor 8%, transparent 92%); }
+.sc-placeholder-error { padding: 4px 8px; font: 11px / 1.4 ui-monospace, monospace; color: color-mix(in srgb, currentcolor 70%, transparent 30%); word-break: break-word; }
+.sc-interp.sc-missing { display: inline-block; width: 2em; height: 1em; overflow: hidden; vertical-align: text-bottom; background: rgba(255, 255, 255, 0.3); border: 1px solid rgba(0, 0, 0, 0.5); border-radius: 2px; box-sizing: border-box; color: transparent; user-select: none; }
+.sc-interp.sc-unresolved { font-family: ui-monospace, monospace; font-size: 0.85em; color: color-mix(in srgb, currentcolor, transparent); background: color-mix(in srgb, currentcolor 10%, transparent 90%); border-radius: 3px; padding: 0px 3px; }
+.sc-host.sc-has-error { position: relative; }
+.sc-logic-error { position: absolute; top: 8px; left: 8px; z-index: 2147483647; max-width: 60ch; padding: 6px 10px; background: rgb(176, 0, 32); color: rgb(255, 255, 255); font: 12px / 1.4 ui-monospace, monospace; border-radius: 4px; white-space: pre-wrap; pointer-events: none; }
+@media print {
+  @page { margin: 0.5cm; }
+  figure, table { break-inside: avoid; }
+  #dc-root, #dc-root > .sc-host { height: auto; }
+  *, ::before, ::after { print-color-adjust: exact; backdrop-filter: none !important; animation-delay: -99s !important; animation-duration: 0.001s !important; animation-iteration-count: 1 !important; animation-fill-mode: both !important; animation-play-state: running !important; transition-duration: 0s !important; }
+}
+x-dc { display: none !important; }
+body { margin: 0px; }
+button, select { font-family: inherit; cursor: pointer; }
+button:focus-visible, select:focus-visible { outline: rgb(29, 95, 208) solid 2px; outline-offset: 2px; box-shadow: rgb(255, 255, 255) 0px 0px 0px 2px; }
+body:not([data-dc-editor-overlay-hidden]) [data-dc-editor-hover][data-dc-editor-hover-stroke]:not([data-dc-editor-selected]) { filter: drop-shadow(0 0 calc(1*var(--dc-chrome-unit,1px)) color-mix(in srgb,#2a78d6 90%,transparent)) drop-shadow(0 0 calc(2*var(--dc-chrome-unit,1px)) color-mix(in srgb,#2a78d6 55%,transparent)) !important; }
+body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy="copy"]) [data-dc-editor-dragging], body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy]) [data-dc-dragging], body[data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower] { opacity: 0.55 !important; }
+:is(body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy="copy"]) [data-dc-editor-dragging], body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy]) [data-dc-dragging], body[data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]):where(:not([style*="outline-offset"])) { outline: calc(2*var(--dc-chrome-unit,1px)) solid #2a78d6 !important; outline-offset: calc(-1*var(--dc-chrome-unit,1px)) !important; }
+body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging], body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging], body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging] > *, body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging] > * { opacity: 0 !important; outline: none !important; }
+[data-dc-editor-drag-proxy], [data-dc-editor-drag-proxy] * { pointer-events: none !important; }
+body[data-dc-editor-no-anchor], body[data-dc-editor-no-anchor] * { overflow-anchor: none !important; }
+body[data-dc-editor-on]:not([data-dc-editor-tool="interact"]) * { cursor: default !important; user-select: none !important; }
+body[data-dc-editor-on]:not([data-dc-editor-tool="interact"]) :not([data-dc-editor-overlay-root]):not([data-dc-editor-overlay-root] *) { pointer-events: auto !important; transition: none !important; animation: auto ease 0s 1 normal none running none !important; }
+body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]) { pointer-events: none !important; }
+body[data-dc-editor-move] :not([data-dc-editor-overlay-root]):not([data-dc-editor-overlay-root] *) { pointer-events: auto !important; transition: none !important; animation-duration: 0s !important; animation-delay: 0s !important; }
+body[data-dc-editor-on][data-dc-editor-tool="rect"] *, body[data-dc-editor-on][data-dc-editor-tool="frame"] *, body[data-dc-editor-on][data-dc-editor-tool="grid"] *, body[data-dc-editor-on][data-dc-editor-tool="oval"] *, body[data-dc-editor-on][data-dc-editor-tool="arrow"] *, body[data-dc-editor-on][data-dc-editor-tool="line"] * { cursor: crosshair !important; }
+body[data-dc-editor-on][data-dc-editor-tool="text"] * { cursor: text !important; }
+body[data-dc-editor-on][data-dc-editor-tool="draw"] * { cursor: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2216%22%20height=%2216%22%20viewBox=%220%200%2016%2016%22%3E%3Cpath%20d=%22M2%2014l1-4%208-8a2.1%202.1%200%200%201%203%203l-8%208-4%201z%22%20fill=%22%23333%22%20stroke=%22%23fff%22%20stroke-width=%221%22/%3E%3C/svg%3E") 1 15, crosshair !important; }
+body[data-dc-editor-on] [data-dc-editor-editing][contenteditable], body[data-dc-editor-on] [data-dc-editor-editing][contenteditable] *, body[data-dc-editor-on] [data-dc-editor-svg-editing] { cursor: text !important; }
+body[data-dc-editor-on] [data-dc-editor-editing="import"] { outline: none !important; }
+html:not([data-dc-canvas]):has(body[data-dc-editor-on]:not([data-dc-capturing]) .sc-host) { background: var(--dc-editor-backdrop,#ededeb); }
+html:not([data-dc-canvas]) body[data-dc-editor-on]:not([data-dc-capturing]):has(.sc-host) { background: var(--dc-editor-backdrop,#ededeb); }
+html:not([data-dc-canvas]) body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host) { min-height: calc(100vh - var(--dc-editor-host-vpad,0px)); }
+html:not([data-dc-canvas]) body[data-dc-editor-on]:not([data-dc-capturing]) .sc-host:not(.sc-host .sc-host) { background: var(--dc-editor-host-bg,#fff); }
+html[data-dc-frameless], html[data-dc-frameless] body[data-dc-editor-on], html[data-dc-frameless] body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host) { background: transparent !important; min-height: 0px !important; }
+html:has(body[data-dc-capturing]), body[data-dc-capturing] { transition: none !important; }
+html[data-dc-canvas] { overflow: hidden; }
+html[data-dc-canvas] body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host)::before { content: ""; position: absolute; left: -100000px; top: -100000px; width: 200000px; height: 200000px; pointer-events: none; background: repeating-linear-gradient(45deg,var(--dc-editor-hatch-ink,rgba(0,0,0,.05)) 0 8px,transparent 8px 16px); clip-path: polygon(0px 0px, 100% 0px, 100% 50%, 50% 50%, 50% 100%, 0px 100%); }</style></head>
+<body>
+<div id="dc-root"><div class="sc-host"><div style="position: relative; display: flex; height: 900px; font-family: &quot;Segoe UI Variable Text&quot;, &quot;Segoe UI&quot;, system-ui, sans-serif; color: var(--ink); background: rgb(250, 248, 240); --desk: #faf8f0; --chrome: #fffcf4; --tabbar: #f2f4ec; --paper: #fffcf4; --ink: #26382c; --title: #233d32; --muted: #5f6f62; --line: rgba(50,74,57,.12); --ctl: #7a887d; --accent: #3E6B56; --btn: #233d32; --warm: #cc875e; --warmtext: #9a5a36; --sel: #e9eee5; --marginline: rgba(191,160,135,.32); --rule: rgba(165,179,161,.38); --rail: #233d32; --railInk: rgba(236,242,229,.7); --railOn: rgba(210,231,201,.19); --railOnInk: #fff; --logo: rgba(255,255,255,.09); --shadow: 0 22px 66px rgba(46,60,44,.085),0 2px 12px rgba(46,60,44,.045); --paperBorder: rgba(159,180,152,.32);">
+
+  <nav aria-label="Điều hướng chính" style="flex: 0 0 72px; background: var(--rail); display: flex; flex-direction: column; align-items: center; padding: 16px 0px; gap: 6px;">
+    <div role="img" aria-label="Lilikan" style="position: relative; width: 40px; height: 40px; border-radius: 11px; background: rgba(255, 255, 255, 0.09); border: 1px solid rgba(255, 255, 255, 0.2); display: grid; place-items: center; margin-bottom: 12px;"><span style="font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-weight: 500; font-size: 28px; line-height: 1; color: rgb(243, 239, 227); margin-top: -2px;">L</span><span aria-hidden="true" style="position: absolute; left: 25px; bottom: 9px; width: 5px; height: 5px; border-radius: 50%; background: rgb(224, 174, 138);"></span></div>
+    
+      <button aria-label="Thư viện" title="Thư viện" aria-current="false" style="width: 48px; height: 48px; border: 0px; border-radius: 14px; display: grid; place-items: center; color: rgba(236, 242, 229, 0.7); background: transparent;"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="M4 4v16M8 4v16M12 4v16M17 5l4 14M2 20h20"></path></svg></button>
+    
+      <button aria-label="Tìm kiếm" title="Tìm kiếm" aria-current="false" style="width: 48px; height: 48px; border: 0px; border-radius: 14px; display: grid; place-items: center; color: rgba(236, 242, 229, 0.7); background: transparent;"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="M15.6 15.6 21 21M17.6 10.8a6.8 6.8 0 1 1-13.6 0 6.8 6.8 0 0 1 13.6 0Z"></path></svg></button>
+    
+      <button aria-label="Trở lại vùng viết" title="Trở lại vùng viết" aria-current="page" style="width: 48px; height: 48px; border: 0px; border-radius: 14px; display: grid; place-items: center; color: rgb(255, 255, 255); background: rgba(210, 231, 201, 0.19);"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="m4 20 5-1 11-11-4-4L5 15l-1 5ZM14 6l4 4"></path></svg></button>
+    
+      <button aria-label="Timeline" title="Timeline" aria-current="false" style="width: 48px; height: 48px; border: 0px; border-radius: 14px; display: grid; place-items: center; color: rgba(236, 242, 229, 0.7); background: transparent;"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="M4 6h9M4 12h16M4 18h7M17 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM15 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path></svg></button>
+    
+  </nav>
+
+  <div style="flex: 1 1 0px; min-width: 0px; display: flex; flex-direction: column; position: relative;">
+    <header style="flex: 0 0 52px; display: flex; align-items: center; justify-content: space-between; padding: 0px 24px; border-bottom: 1px solid var(--line); background: var(--chrome);">
+      <div style="display: flex; align-items: center; gap: 18px; min-width: 0px;"><span style="font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-size: 20px; letter-spacing: 0.2em; font-weight: 500; color: var(--title);">LILIKAN</span><span aria-hidden="true" style="width: 1px; height: 22px; background: var(--line);"></span><span style="font-size: 13px; color: var(--muted); white-space: nowrap;">Thư viện › <strong style="color: var(--ink);">Mùa gió chướng</strong> · không gian sáng tác</span></div>
+      <span style="margin-left: auto; margin-right: 16px; display: inline-flex; align-items: center; height: 24px; padding: 0px 10px; border-radius: 99px; border: 1px dashed var(--ctl); font-size: 12px; color: var(--muted);">Mẫu cho Bước 8–10 · nền V1 dùng một khung</span>
+      <span role="status" style="display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: var(--accent);"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: var(--accent);"></span>Đã lưu trên máy · 11:42</span>
+    </header>
+
+    
+    <div style="flex: 0 0 auto; display: flex; flex-direction: column;">
+      <div role="tablist" aria-label="Tab soạn thảo" style="flex: 0 0 42px; display: flex; align-items: flex-end; gap: 2px; padding: 0px 12px; border-bottom: 1px solid var(--line); background: var(--tabbar);">
+        
+          <div style="display: flex; align-items: center; border-radius: 9px 9px 0px 0px; border-top-color: ; border-top-style: ; border-top-width: ; border-right-color: ; border-right-style: ; border-right-width: ; border-left-color: ; border-left-style: ; border-left-width: ; border-image-source: ; border-image-slice: ; border-image-width: ; border-image-outset: ; border-image-repeat: ; border-bottom: 0px; background: rgb(255, 252, 244); margin-bottom: -1px;">
+            <button role="tab" aria-selected="true" style="display: flex; align-items: center; gap: 7px; height: 36px; padding: 0px 6px 0px 12px; border: 0px; background: transparent; color: var(--ink); font-size: 13px; font-weight: 600;">
+              <span title="Có bản thảo chính" aria-label="có bản thảo chính" style="color: var(--warmtext); font-size: 13px;">★</span>
+              <span><span class="sc-interp">Viết · Ch.12</span></span>
+              <span title="Đang giữ quyền sửa" aria-label="đang giữ quyền sửa" style="width: 7px; height: 7px; border-radius: 50%; background: var(--accent);"></span>
+            </button>
+            <button aria-label="Đóng tab Viết · Ch.12" title="Đóng tab (Ctrl+W)" style="width: 26px; height: 26px; margin-right: 4px; border: 0px; border-radius: 6px; background: transparent; color: var(--muted); font-size: 15px; line-height: 1;">×</button>
+          </div>
+        
+          <div style="display: flex; align-items: center; border-radius: 9px 9px 0px 0px; border-width: 1px 1px 0px; border-style: solid solid none; border-color: transparent transparent currentcolor; border-image: none; background: transparent; margin-bottom: -1px;">
+            <button role="tab" aria-selected="false" style="display: flex; align-items: center; gap: 7px; height: 36px; padding: 0px 6px 0px 12px; border: 0px; background: transparent; color: var(--ink); font-size: 13px; font-weight: 400;">
+              
+              <span><span class="sc-interp">Dịch · Ch.11</span></span>
+              
+            </button>
+            <button aria-label="Đóng tab Dịch · Ch.11" title="Đóng tab (Ctrl+W)" style="width: 26px; height: 26px; margin-right: 4px; border: 0px; border-radius: 6px; background: transparent; color: var(--muted); font-size: 15px; line-height: 1;">×</button>
+          </div>
+        
+          <div style="display: flex; align-items: center; border-radius: 9px 9px 0px 0px; border-width: 1px 1px 0px; border-style: solid solid none; border-color: transparent transparent currentcolor; border-image: none; background: transparent; margin-bottom: -1px;">
+            <button role="tab" aria-selected="false" style="display: flex; align-items: center; gap: 7px; height: 36px; padding: 0px 6px 0px 12px; border: 0px; background: transparent; color: var(--ink); font-size: 13px; font-weight: 400;">
+              
+              <span><span class="sc-interp">Tra cứu</span></span>
+              
+            </button>
+            <button aria-label="Đóng tab Tra cứu" title="Đóng tab (Ctrl+W)" style="width: 26px; height: 26px; margin-right: 4px; border: 0px; border-radius: 6px; background: transparent; color: var(--muted); font-size: 15px; line-height: 1;">×</button>
+          </div>
+        
+        <button aria-label="Tab mới" title="Tab mới (Ctrl+T)" style="align-self: center; width: 30px; height: 30px; margin-left: 4px; border: 0px; border-radius: 8px; background: transparent; color: var(--ink); font-size: 18px;">+</button>
+      </div>
+
+      <div style="flex: 0 0 48px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0px 18px; border-bottom: 1px solid var(--line); background: var(--chrome);">
+        <div role="radiogroup" aria-label="Bố cục của tab" style="display: flex; align-items: center; gap: 4px;">
+          <span style="font-size: 12.5px; color: var(--muted); margin-right: 6px;">Bố cục</span>
+          
+            <button role="radio" aria-checked="false" aria-label="Một khung" title="Một khung" style="width: 38px; height: 32px; border: 1px solid rgb(122, 136, 125); border-radius: 8px; background: rgb(255, 252, 244); display: grid; place-items: center;">
+              <span aria-hidden="true" style="display: grid; width: 26px; height: 18px; gap: 2px; grid-template: &quot;a&quot; 1fr / 1fr;"><span style="grid-area: a; background: rgba(95, 111, 98, 0.55); border-radius: 1.5px;"></span></span>
+            </button>
+          
+            <button role="radio" aria-checked="false" aria-label="Hai cột · 60:40" title="Hai cột · 60:40" style="width: 38px; height: 32px; border: 1px solid rgb(122, 136, 125); border-radius: 8px; background: rgb(255, 252, 244); display: grid; place-items: center;">
+              <span aria-hidden="true" style="display: grid; width: 26px; height: 18px; gap: 2px; grid-template: &quot;a b&quot; 1fr / 3fr 2fr;"><span style="grid-area: a; background: rgba(95, 111, 98, 0.55); border-radius: 1.5px;"></span><span style="grid-area: b; background: rgba(95, 111, 98, 0.55); border-radius: 1.5px;"></span></span>
+            </button>
+          
+            <button role="radio" aria-checked="false" aria-label="Ba cột · 2:1:1" title="Ba cột · 2:1:1" style="width: 38px; height: 32px; border: 1px solid rgb(122, 136, 125); border-radius: 8px; background: rgb(255, 252, 244); display: grid; place-items: center;">
+              <span aria-hidden="true" style="display: grid; width: 26px; height: 18px; gap: 2px; grid-template: &quot;a b c&quot; 1fr / 2fr 1fr 1fr;"><span style="grid-area: a; background: rgba(95, 111, 98, 0.55); border-radius: 1.5px;"></span><span style="grid-area: b; background: rgba(95, 111, 98, 0.55); border-radius: 1.5px;"></span><span style="grid-area: c; background: rgba(95, 111, 98, 0.55); border-radius: 1.5px;"></span></span>
+            </button>
+          
+            <button role="radio" aria-checked="true" aria-label="Một lớn, hai chồng" title="Một lớn, hai chồng" style="width: 38px; height: 32px; border: 1px solid rgb(62, 107, 86); border-radius: 8px; background: rgb(233, 238, 229); display: grid; place-items: center;">
+              <span aria-hidden="true" style="display: grid; width: 26px; height: 18px; gap: 2px; grid-template: &quot;a b&quot; 1fr &quot;a c&quot; 1fr / 3fr 2fr;"><span style="grid-area: a; background: rgb(62, 107, 86); border-radius: 1.5px;"></span><span style="grid-area: b; background: rgb(62, 107, 86); border-radius: 1.5px;"></span><span style="grid-area: c; background: rgb(62, 107, 86); border-radius: 1.5px;"></span></span>
+            </button>
+          
+            <button role="radio" aria-checked="false" aria-label="Hai trên, một dưới" title="Hai trên, một dưới" style="width: 38px; height: 32px; border: 1px solid rgb(122, 136, 125); border-radius: 8px; background: rgb(255, 252, 244); display: grid; place-items: center;">
+              <span aria-hidden="true" style="display: grid; width: 26px; height: 18px; gap: 2px; grid-template: &quot;a b&quot; 3fr &quot;c c&quot; 2fr / 1fr 1fr;"><span style="grid-area: a; background: rgba(95, 111, 98, 0.55); border-radius: 1.5px;"></span><span style="grid-area: b; background: rgba(95, 111, 98, 0.55); border-radius: 1.5px;"></span><span style="grid-area: c; background: rgba(95, 111, 98, 0.55); border-radius: 1.5px;"></span></span>
+            </button>
+          
+        </div>
+        <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+          <div role="radiogroup" aria-label="Kiểu trình bày" style="display: flex; gap: 2px; padding: 3px; border: 1px solid var(--ctl); border-radius: 10px; background: var(--paper);">
+            <button role="radio" aria-checked="false" title="Khung phẳng có đường viền, đầu khung dạng thanh" style="height: 28px; padding: 0px 11px; border: 1.5px solid transparent; border-radius: 8px; font-size: 12.5px; color: var(--ink); background: transparent; font-weight: 400;"><span class="sc-interp">Phẳng</span></button><button role="radio" aria-checked="true" title="Mỗi khung là một tờ giấy trên bàn, có lề sổ và chân trang (Altair 2.4)" style="height: 28px; padding: 0px 11px; border: 1.5px solid rgb(62, 107, 86); border-radius: 8px; font-size: 12.5px; color: var(--ink); background: rgb(233, 238, 229); font-weight: 600;"><span class="sc-interp">Trang giấy</span></button><button role="radio" aria-checked="false" title="Thanh công cụ nổi bo góc trên nền trời, chân trang dạng viên (Altair Soạn thảo)" style="height: 28px; padding: 0px 11px; border: 1.5px solid transparent; border-radius: 8px; font-size: 12.5px; color: var(--ink); background: transparent; font-weight: 400;"><span class="sc-interp">Bàn nổi</span></button>
+          </div>
+          <label style="display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted);">Chủ đề
+            <select style="height: 32px; padding: 0px 8px; border: 1px solid var(--ctl); border-radius: 8px; background: var(--paper); color: var(--ink); font-size: 12.5px;">
+              <option value="nga" selected="">Ngà · Altair 2.4</option><option value="dongco">Đồng cỏ · Altair Soạn thảo</option><option value="giay">Giấy ấm · Lilikan</option>
+            </select></label>
+          <div role="group" aria-label="Tùy chọn giấy" style="display: flex; gap: 4px;">
+            <button aria-pressed="false" style="height: 30px; padding: 0px 10px; border-radius: 99px; font-size: 12px; color: var(--ink); border: 1px solid rgb(122, 136, 125); background: rgb(255, 252, 244); font-weight: 400;"><span class="sc-interp">Giấy kẻ · thử</span></button><button aria-pressed="true" style="height: 30px; padding: 0px 10px; border-radius: 99px; font-size: 12px; color: var(--ink); border: 1px solid rgb(62, 107, 86); background: rgb(233, 238, 229); font-weight: 600;"><span class="sc-interp">Lề sổ</span></button><button aria-pressed="true" style="height: 30px; padding: 0px 10px; border-radius: 99px; font-size: 12px; color: var(--ink); border: 1px solid rgb(62, 107, 86); background: rgb(233, 238, 229); font-weight: 600;"><span class="sc-interp">Vị trí chương</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div style="flex: 1 1 0px; min-height: 0px; position: relative; display: grid; gap: 22px; padding: 22px; grid-template: &quot;a b&quot; 1fr &quot;a c&quot; 1fr / 3fr 2fr;">
+      
+        <section aria-label="Chính: Chương 12" style="grid-area: a; position: relative; min-width: 0px; min-height: 0px; display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--paperBorder); border-radius: 3px; box-shadow: rgba(46, 60, 44, 0.086) 0px 22px 66px, rgba(46, 60, 44, 0.043) 0px 2px 12px; overflow: hidden; outline: rgb(62, 107, 86) solid 2px; outline-offset: -2px;">
+          
+          
+            <span aria-hidden="true" style="position: absolute; left: 28px; top: 24px; bottom: 24px; width: 1px; background: var(--marginline);"></span>
+            
+            
+            
+            
+              <div style="position: absolute; top: 12px; right: 12px; display: flex; align-items: center; gap: 2px; z-index: 2;">
+                
+                
+                <button aria-label="Nhận mở nhanh" title="Nhận mở nhanh" aria-pressed="false" style="width: 28px; height: 28px; border: 0px; border-radius: 7px; font-size: 13px; color: rgb(95, 111, 98); background: transparent;">⇥</button>
+                <button aria-label="Đổi chỗ" title="Đổi chỗ" style="width: 28px; height: 28px; border: 0px; border-radius: 7px; background: transparent; color: var(--muted); font-size: 14px;">⇆</button>
+                <button aria-label="Đóng khung" title="Đóng khung" style="width: 28px; height: 28px; border: 0px; border-radius: 7px; background: transparent; color: var(--muted); font-size: 14px;">×</button>
+              </div>
+              <div style="flex: 0 0 auto; display: flex; flex-direction: column; gap: 8px; padding: 46px 52px 18px;">
+                <div style="display: flex; align-items: center; gap: 10px; font-size: 10.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); font-weight: 600;"><span aria-hidden="true" style="width: 22px; height: 1px; background: var(--warm);"></span><span style="padding: 2px 7px; border-radius: 99px; letter-spacing: 0.08em; background: rgb(35, 61, 50); color: rgb(255, 255, 255);"><span class="sc-interp">Chính</span></span><span><span class="sc-interp">Chương 12 · VI v2</span></span></div>
+                <h2 style="margin: 0px; font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-weight: 400; letter-spacing: -0.02em; line-height: 1.2; color: var(--title); font-size: 32px;"><span class="sc-interp">Cầu Bến Gió</span></h2>
+                <span style="font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-style: italic; font-size: 14px; color: rgb(62, 107, 86);"><span class="sc-interp">✎ Đang sửa</span></span>
+              </div>
+            
+            <div lang="vi" style="flex: 1 1 0%; overflow: auto; white-space: pre-line; padding: 6px 52px 24px; font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-size: 17.5px; line-height: 31.5px; color: var(--ink);"><span class="sc-interp">Gió chướng về sớm hơn mọi năm. Từ hiên nhà, Hạnh nghe tiếng tre gõ vào nhau, khô khốc như người đang đếm điều gì đó mà không muốn nói thành lời.
+Cô gấp lá thư làm tư rồi nhét vào túi áo. Con đò cuối ngày vẫn chưa cập bến.
+Ông Sáu đứng đợi ở đầu cầu từ lúc nào, không ai biết. Hạnh định hỏi, nhưng ông đã giơ tay ra hiệu im lặng.</span></div>
+            
+              <div style="flex: 0 0 auto; display: flex; justify-content: space-between; gap: 12px; margin: 0px 52px; padding: 14px 0px 18px; border-top: 1px solid var(--line); font-family: Georgia, serif; font-style: italic; font-size: 11.5px; color: var(--muted);"><span>Lilikan · <span class="sc-interp">Chương 12</span></span><span><span class="sc-interp">12 / 31 chương</span></span></div>
+            
+          
+        </section>
+      
+        <section aria-label="Phụ: Chương 11" style="grid-area: b; position: relative; min-width: 0px; min-height: 0px; display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--paperBorder); border-radius: 3px; box-shadow: rgba(46, 60, 44, 0.086) 0px 22px 66px, rgba(46, 60, 44, 0.043) 0px 2px 12px; overflow: hidden;">
+          
+          
+            <span aria-hidden="true" style="position: absolute; left: 28px; top: 24px; bottom: 24px; width: 1px; background: var(--marginline);"></span>
+            
+            
+            
+            
+              <div style="position: absolute; top: 12px; right: 12px; display: flex; align-items: center; gap: 2px; z-index: 2;">
+                <button style="height: 28px; padding: 0px 8px; border: 0px; border-radius: 8px; background: transparent; color: var(--muted); font-size: 11.5px; white-space: nowrap; text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-underline-offset: 3px; text-decoration-color: var(--ctl);">Đặt làm chính</button>
+                <button style="height: 28px; padding: 0px 8px; border: 0px; border-radius: 8px; background: transparent; color: var(--muted); font-size: 11.5px; white-space: nowrap; text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-underline-offset: 3px; text-decoration-color: var(--ctl);">Sửa ở đây</button>
+                <button aria-label="Nhận mở nhanh" title="Nhận mở nhanh" aria-pressed="false" style="width: 28px; height: 28px; border: 0px; border-radius: 7px; font-size: 13px; color: rgb(95, 111, 98); background: transparent;">⇥</button>
+                <button aria-label="Đổi chỗ" title="Đổi chỗ" style="width: 28px; height: 28px; border: 0px; border-radius: 7px; background: transparent; color: var(--muted); font-size: 14px;">⇆</button>
+                <button aria-label="Đóng khung" title="Đóng khung" style="width: 28px; height: 28px; border: 0px; border-radius: 7px; background: transparent; color: var(--muted); font-size: 14px;">×</button>
+              </div>
+              <div style="flex: 0 0 auto; display: flex; flex-direction: column; gap: 8px; padding: 46px 36px 18px;">
+                <div style="display: flex; align-items: center; gap: 10px; font-size: 10.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); font-weight: 600;"><span aria-hidden="true" style="width: 22px; height: 1px; background: var(--warm);"></span><span style="padding: 2px 7px; border-radius: 99px; letter-spacing: 0.08em; background: transparent; color: var(--ink); border: 1px solid var(--ink);"><span class="sc-interp">Phụ</span></span><span><span class="sc-interp">Chương 11 · VI v1</span></span></div>
+                <h2 style="margin: 0px; font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-weight: 400; letter-spacing: -0.02em; line-height: 1.2; color: var(--title); font-size: 25px;"><span class="sc-interp">Lá thư gấp tư</span></h2>
+                <span style="font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-style: italic; font-size: 14px; color: rgb(95, 111, 98);"><span class="sc-interp">Chỉ đọc</span></span>
+              </div>
+            
+            <div lang="vi" style="flex: 1 1 0%; overflow: auto; white-space: pre-line; padding: 6px 36px 24px; font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-size: 15.5px; line-height: 27.9px; color: var(--ink);"><span class="sc-interp">Bà ngoại đặt lá thư lên bàn, vuốt phẳng những nếp gấp đã ngả màu.
+“Con đọc đi. Bà đọc không nổi nữa.”</span></div>
+            
+              <div style="flex: 0 0 auto; display: flex; justify-content: space-between; gap: 12px; margin: 0px 36px; padding: 14px 0px 18px; border-top: 1px solid var(--line); font-family: Georgia, serif; font-style: italic; font-size: 11.5px; color: var(--muted);"><span>Lilikan · <span class="sc-interp">Chương 11</span></span><span><span class="sc-interp">11 / 31 chương</span></span></div>
+            
+          
+        </section>
+      
+        <section aria-label="Tài liệu: Wiki · Ông Sáu" style="grid-area: c; position: relative; min-width: 0px; min-height: 0px; display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--paperBorder); border-radius: 3px; box-shadow: rgba(46, 60, 44, 0.086) 0px 22px 66px, rgba(46, 60, 44, 0.043) 0px 2px 12px; overflow: hidden;">
+          
+          
+            
+            
+            
+            
+            
+              <div style="position: absolute; top: 12px; right: 12px; display: flex; align-items: center; gap: 2px; z-index: 2;">
+                
+                
+                <button aria-label="Nhận mở nhanh" title="Nhận mở nhanh" aria-pressed="true" style="width: 28px; height: 28px; border: 0px; border-radius: 7px; font-size: 13px; color: rgb(255, 255, 255); background: rgb(47, 109, 181);">⇥</button>
+                <button aria-label="Đổi chỗ" title="Đổi chỗ" style="width: 28px; height: 28px; border: 0px; border-radius: 7px; background: transparent; color: var(--muted); font-size: 14px;">⇆</button>
+                <button aria-label="Đóng khung" title="Đóng khung" style="width: 28px; height: 28px; border: 0px; border-radius: 7px; background: transparent; color: var(--muted); font-size: 14px;">×</button>
+              </div>
+              <div style="flex: 0 0 auto; display: flex; flex-direction: column; gap: 8px; padding: 46px 36px 18px;">
+                <div style="display: flex; align-items: center; gap: 10px; font-size: 10.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); font-weight: 600;"><span aria-hidden="true" style="width: 22px; height: 1px; background: var(--warm);"></span><span style="padding: 2px 7px; border-radius: 99px; letter-spacing: 0.08em; background: var(--sel); color: var(--ink);"><span class="sc-interp">Tài liệu</span></span><span><span class="sc-interp">Wiki · Nhân vật</span></span></div>
+                <h2 style="margin: 0px; font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-weight: 400; letter-spacing: -0.02em; line-height: 1.2; color: var(--title); font-size: 22px;"><span class="sc-interp">Ông Sáu</span></h2>
+                <span style="font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-style: italic; font-size: 14px; color: rgb(95, 111, 98);"><span class="sc-interp">Chỉ đọc · sửa ở trang của mô-đun</span></span>
+              </div>
+            
+            <div lang="vi" style="flex: 1 1 0%; overflow: auto; white-space: pre-line; padding: 4px 36px 20px; font-size: 13.5px; line-height: 1.85; color: var(--ink);"><span class="sc-interp">Danh tính · Lái đò ở bến Cầu Gió hơn ba mươi năm
+Ngoại hình · Gầy, lưng hơi còng
+Quan hệ · giữ hộ → Lá thư gấp tư
+Nơi dùng · Chương 2, 11, 12</span></div>
+            
+              <div style="flex: 0 0 auto; display: flex; justify-content: space-between; gap: 12px; margin: 0px 36px; padding: 14px 0px 18px; border-top: 1px solid var(--line); font-family: Georgia, serif; font-style: italic; font-size: 11.5px; color: var(--muted);"><span>Lilikan · <span class="sc-interp">Wiki · Ông Sáu</span></span><span><span class="sc-interp"></span></span></div>
+            
+          
+        </section>
+      
+      
+        <span role="separator" aria-label="Kéo để đổi tỷ lệ khung" aria-orientation="vertical" tabindex="0" style="position: absolute; top: calc(0% + 22px); height: calc(100% - 44px); left: calc(60% - 10.4px); width: 12px; display: flex; align-items: center; justify-content: center; cursor: col-resize; z-index: 3;"><span aria-hidden="true" style="width: 5px; height: 44px; border-radius: 10px; background: rgb(122, 136, 125);"></span></span>
+      
+        <span role="separator" aria-label="Kéo để đổi tỷ lệ khung" aria-orientation="horizontal" tabindex="0" style="position: absolute; left: calc(60% + 7.6px); width: calc(40% - 29.6px); top: calc(50% - 6px); height: 12px; display: flex; align-items: center; justify-content: center; cursor: row-resize; z-index: 3;"><span aria-hidden="true" style="width: 44px; height: 5px; border-radius: 10px; background: rgb(122, 136, 125);"></span></span>
+      
+    </div>
+
+    
+      <footer role="status" style="flex: 0 0 32px; display: flex; align-items: center; gap: 22px; padding: 0px 20px; border-top: 1px solid var(--line); background: var(--chrome); font-size: 12.5px; color: var(--muted);">
+        <span style="display: inline-flex; align-items: center; gap: 6px; color: var(--accent);"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: var(--accent);"></span>Đã lưu trên máy</span>
+        <span>★ Bản chính: <strong style="color: var(--ink);"><span class="sc-interp">Chương 12 · Viết · Ch.12</span></strong></span>
+        <span>✎ Quyền sửa: <strong style="color: var(--ink);"><span class="sc-interp">Chương 12 · Viết · Ch.12</span></strong></span>
+        <span style="margin-left: auto;"><span class="sc-interp">Tab viết · có bản chính</span></span>
+      </footer>
+    
+    
+  </div>
+
+  </div></div></div>
+
+
+
+</body></html>
