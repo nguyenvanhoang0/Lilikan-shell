@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="vi" data-keeps-drags="" style="touch-action: pan-x pan-y; overscroll-behavior: none;"><head>
+
+
+<meta charset="utf-8">
+<title>Lilikan · Bộ công cụ soạn thảo</title>
+
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&amp;display=swap"><style>.sc-placeholder { background: color-mix(in srgb, currentcolor 8%, transparent 92%); border: 1px solid color-mix(in srgb, currentcolor, transparent); border-radius: 2px; box-sizing: border-box; overflow: hidden; }
+@keyframes sc-shine { 
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+html.sc-dc-streaming .sc-placeholder, html.sc-dc-streaming .sc-interp.sc-missing { position: relative; background: color-mix(in srgb, currentcolor 5%, transparent 95%); border-color: transparent; }
+html.sc-dc-streaming .sc-placeholder::before, html.sc-dc-streaming .sc-interp.sc-missing::before { content: ""; position: absolute; inset: 0px; pointer-events: none; background: linear-gradient(90deg, rgba(217, 119, 87, 0) 25%, rgba(247, 225, 211, 0.95) 37%, rgba(217, 119, 87, 0) 63%) 0% 0% / 400% 100%; animation: 1.4s ease 0s infinite normal none running sc-shine; }
+html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before, html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before { animation: auto ease 0s 1 normal none running none; background: color-mix(in srgb, currentcolor 8%, transparent 92%); }
+.sc-placeholder-error { padding: 4px 8px; font: 11px / 1.4 ui-monospace, monospace; color: color-mix(in srgb, currentcolor 70%, transparent 30%); word-break: break-word; }
+.sc-interp.sc-missing { display: inline-block; width: 2em; height: 1em; overflow: hidden; vertical-align: text-bottom; background: rgba(255, 255, 255, 0.3); border: 1px solid rgba(0, 0, 0, 0.5); border-radius: 2px; box-sizing: border-box; color: transparent; user-select: none; }
+.sc-interp.sc-unresolved { font-family: ui-monospace, monospace; font-size: 0.85em; color: color-mix(in srgb, currentcolor, transparent); background: color-mix(in srgb, currentcolor 10%, transparent 90%); border-radius: 3px; padding: 0px 3px; }
+.sc-host.sc-has-error { position: relative; }
+.sc-logic-error { position: absolute; top: 8px; left: 8px; z-index: 2147483647; max-width: 60ch; padding: 6px 10px; background: rgb(176, 0, 32); color: rgb(255, 255, 255); font: 12px / 1.4 ui-monospace, monospace; border-radius: 4px; white-space: pre-wrap; pointer-events: none; }
+@media print {
+  @page { margin: 0.5cm; }
+  figure, table { break-inside: avoid; }
+  #dc-root, #dc-root > .sc-host { height: auto; }
+  *, ::before, ::after { print-color-adjust: exact; backdrop-filter: none !important; animation-delay: -99s !important; animation-duration: 0.001s !important; animation-iteration-count: 1 !important; animation-fill-mode: both !important; animation-play-state: running !important; transition-duration: 0s !important; }
+}
+x-dc { display: none !important; }
+body { margin: 0px; }
+button { font-family: inherit; cursor: pointer; }
+button:focus-visible { outline: rgb(29, 95, 208) solid 2px; outline-offset: 2px; box-shadow: rgb(255, 255, 255) 0px 0px 0px 2px; }
+body:not([data-dc-editor-overlay-hidden]) [data-dc-editor-hover][data-dc-editor-hover-stroke]:not([data-dc-editor-selected]) { filter: drop-shadow(0 0 calc(1*var(--dc-chrome-unit,1px)) color-mix(in srgb,#2a78d6 90%,transparent)) drop-shadow(0 0 calc(2*var(--dc-chrome-unit,1px)) color-mix(in srgb,#2a78d6 55%,transparent)) !important; }
+body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy="copy"]) [data-dc-editor-dragging], body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy]) [data-dc-dragging], body[data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower] { opacity: 0.55 !important; }
+:is(body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy="copy"]) [data-dc-editor-dragging], body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy]) [data-dc-dragging], body[data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]):where(:not([style*="outline-offset"])) { outline: calc(2*var(--dc-chrome-unit,1px)) solid #2a78d6 !important; outline-offset: calc(-1*var(--dc-chrome-unit,1px)) !important; }
+body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging], body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging], body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging] > *, body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging] > * { opacity: 0 !important; outline: none !important; }
+[data-dc-editor-drag-proxy], [data-dc-editor-drag-proxy] * { pointer-events: none !important; }
+body[data-dc-editor-no-anchor], body[data-dc-editor-no-anchor] * { overflow-anchor: none !important; }
+body[data-dc-editor-on]:not([data-dc-editor-tool="interact"]) * { cursor: default !important; user-select: none !important; }
+body[data-dc-editor-on]:not([data-dc-editor-tool="interact"]) :not([data-dc-editor-overlay-root]):not([data-dc-editor-overlay-root] *) { pointer-events: auto !important; transition: none !important; animation: auto ease 0s 1 normal none running none !important; }
+body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]) { pointer-events: none !important; }
+body[data-dc-editor-move] :not([data-dc-editor-overlay-root]):not([data-dc-editor-overlay-root] *) { pointer-events: auto !important; transition: none !important; animation-duration: 0s !important; animation-delay: 0s !important; }
+body[data-dc-editor-on][data-dc-editor-tool="rect"] *, body[data-dc-editor-on][data-dc-editor-tool="frame"] *, body[data-dc-editor-on][data-dc-editor-tool="grid"] *, body[data-dc-editor-on][data-dc-editor-tool="oval"] *, body[data-dc-editor-on][data-dc-editor-tool="arrow"] *, body[data-dc-editor-on][data-dc-editor-tool="line"] * { cursor: crosshair !important; }
+body[data-dc-editor-on][data-dc-editor-tool="text"] * { cursor: text !important; }
+body[data-dc-editor-on][data-dc-editor-tool="draw"] * { cursor: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2216%22%20height=%2216%22%20viewBox=%220%200%2016%2016%22%3E%3Cpath%20d=%22M2%2014l1-4%208-8a2.1%202.1%200%200%201%203%203l-8%208-4%201z%22%20fill=%22%23333%22%20stroke=%22%23fff%22%20stroke-width=%221%22/%3E%3C/svg%3E") 1 15, crosshair !important; }
+body[data-dc-editor-on] [data-dc-editor-editing][contenteditable], body[data-dc-editor-on] [data-dc-editor-editing][contenteditable] *, body[data-dc-editor-on] [data-dc-editor-svg-editing] { cursor: text !important; }
+body[data-dc-editor-on] [data-dc-editor-editing="import"] { outline: none !important; }
+html:not([data-dc-canvas]):has(body[data-dc-editor-on]:not([data-dc-capturing]) .sc-host) { background: var(--dc-editor-backdrop,#ededeb); }
+html:not([data-dc-canvas]) body[data-dc-editor-on]:not([data-dc-capturing]):has(.sc-host) { background: var(--dc-editor-backdrop,#ededeb); }
+html:not([data-dc-canvas]) body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host) { min-height: calc(100vh - var(--dc-editor-host-vpad,0px)); }
+html:not([data-dc-canvas]) body[data-dc-editor-on]:not([data-dc-capturing]) .sc-host:not(.sc-host .sc-host) { background: var(--dc-editor-host-bg,#fff); }
+html[data-dc-frameless], html[data-dc-frameless] body[data-dc-editor-on], html[data-dc-frameless] body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host) { background: transparent !important; min-height: 0px !important; }
+html:has(body[data-dc-capturing]), body[data-dc-capturing] { transition: none !important; }
+html[data-dc-canvas] { overflow: hidden; }
+html[data-dc-canvas] body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host)::before { content: ""; position: absolute; left: -100000px; top: -100000px; width: 200000px; height: 200000px; pointer-events: none; background: repeating-linear-gradient(45deg,var(--dc-editor-hatch-ink,rgba(0,0,0,.05)) 0 8px,transparent 8px 16px); clip-path: polygon(0px 0px, 100% 0px, 100% 50%, 50% 50%, 50% 100%, 0px 100%); }</style></head>
+<body>
+<div id="dc-root"><div class="sc-host"><div style="position: relative; display: flex; height: 900px; font-family: &quot;Segoe UI Variable Text&quot;, &quot;Segoe UI&quot;, system-ui, sans-serif; color: rgb(38, 56, 44); background: rgb(250, 248, 240);">
+
+  
+  <nav aria-label="Điều hướng chính" style="flex: 0 0 72px; background: rgb(35, 61, 50); display: flex; flex-direction: column; align-items: center; padding: 16px 0px; gap: 6px;">
+    <div role="img" aria-label="Lilikan" style="position: relative; width: 40px; height: 40px; border-radius: 11px; background: rgba(255, 255, 255, 0.09); border: 1px solid rgba(255, 255, 255, 0.2); display: grid; place-items: center; margin-bottom: 12px;"><span style="font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-weight: 500; font-size: 28px; line-height: 1; color: rgb(243, 239, 227); margin-top: -2px;">L</span><span aria-hidden="true" style="position: absolute; left: 25px; bottom: 9px; width: 5px; height: 5px; border-radius: 50%; background: rgb(224, 174, 138);"></span></div>
+    
+      <button aria-label="Thư viện" title="Thư viện" aria-current="false" style="width: 48px; height: 48px; border: 0px; border-radius: 14px; display: grid; place-items: center; color: rgba(236, 242, 229, 0.75); background: transparent;"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="M4 4v16M8 4v16M12 4v16M17 5l4 14M2 20h20"></path></svg></button>
+    
+      <button aria-label="Tìm kiếm" title="Tìm kiếm" aria-current="false" style="width: 48px; height: 48px; border: 0px; border-radius: 14px; display: grid; place-items: center; color: rgba(236, 242, 229, 0.75); background: transparent;"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="M15.6 15.6 21 21M17.6 10.8a6.8 6.8 0 1 1-13.6 0 6.8 6.8 0 0 1 13.6 0Z"></path></svg></button>
+    
+      <button aria-label="Trở lại vùng viết" title="Trở lại vùng viết" aria-current="page" style="width: 48px; height: 48px; border: 0px; border-radius: 14px; display: grid; place-items: center; color: rgb(255, 255, 255); background: rgba(210, 231, 201, 0.19);"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="m4 20 5-1 11-11-4-4L5 15l-1 5ZM14 6l4 4"></path></svg></button>
+    
+      <button aria-label="Timeline" title="Timeline" aria-current="false" style="width: 48px; height: 48px; border: 0px; border-radius: 14px; display: grid; place-items: center; color: rgba(236, 242, 229, 0.75); background: transparent;"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="M4 6h9M4 12h16M4 18h7M17 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM15 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path></svg></button>
+    
+      <button aria-label="Cài đặt" title="Cài đặt" aria-current="false" style="width: 48px; height: 48px; border: 0px; border-radius: 14px; display: grid; place-items: center; margin-top: auto; color: rgba(236, 242, 229, 0.75); background: transparent;"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M18.4 5.6l-1.8 1.8M7.4 16.6l-1.8 1.8"></path></svg></button>
+    
+  </nav>
+
+  <div style="flex: 1 1 0px; min-width: 0px; display: flex; flex-direction: column; position: relative;">
+    
+    <header style="flex: 0 0 52px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0px 20px 0px 24px; border-bottom: 1px solid rgba(50, 74, 57, 0.12); background: rgb(255, 252, 244);">
+      <div style="display: flex; align-items: center; gap: 10px; min-width: 0px; font-size: 13px; color: rgb(95, 111, 98); white-space: nowrap;"><span>Mùa gió chướng</span><span aria-hidden="true">›</span><span>Quyển 2</span><span aria-hidden="true">›</span><strong style="color: rgb(38, 56, 44); font-size: 13.5px;">Chương 12 · Cầu Bến Gió</strong><span style="display: inline-flex; align-items: center; height: 22px; padding: 0px 8px; border-radius: 99px; background: rgb(35, 61, 50); color: rgb(255, 255, 255); font-size: 11.5px; font-weight: 700;">✎ VI v2 · bản chính</span></div>
+      <div style="display: flex; align-items: center; gap: 6px;">
+        <button aria-label="Tìm trong chương (Ctrl+F)" title="Tìm trong chương (Ctrl+F)" aria-pressed="false" style="width: 34px; height: 34px; border: 0px; border-radius: 9px; display: grid; place-items: center; color: rgb(38, 56, 44); background: transparent;"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round;"><path d="M15.6 15.6 21 21M17.6 10.8a6.8 6.8 0 1 1-13.6 0 6.8 6.8 0 0 1 13.6 0Z"></path></svg></button>
+        <span style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0px 12px; border: 1px solid rgb(122, 136, 125); border-radius: 99px; font-size: 12.5px;">Bình thường <span aria-hidden="true" style="font-size: 10px;">▾</span></span>
+        <button aria-label="Menu tài liệu" title="Chi tiết, lịch sử, xuất" style="width: 34px; height: 34px; border: 0px; border-radius: 9px; background: transparent; color: rgb(38, 56, 44); font-size: 18px; line-height: 1;">⋯</button>
+      </div>
+    </header>
+
+    
+    <div role="toolbar" aria-label="Định dạng và chèn · áp dụng cho khung đang sửa" style="flex: 0 0 50px; display: flex; align-items: center; gap: 4px; padding: 0px 14px; border-bottom: 1px solid rgba(50, 74, 57, 0.12); background: rgb(255, 252, 244); position: relative; z-index: 6;">
+      
+        
+        
+        
+          <div style="position: relative;">
+            
+            <button aria-label="Hoàn tác" title="Hoàn tác (Ctrl+Z)" aria-disabled="false" aria-haspopup="false" aria-expanded="false" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 34px; width: 34px; border: 0px; border-radius: 8px; font-size: 13px; white-space: nowrap; color: rgb(38, 56, 44); background: transparent; opacity: 1;"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M8 8H4V4M4 8c4-5 12-4 15 1 3 5-.5 11-6.5 11H10"></path></svg></button>
+
+            
+            
+            
+            
+            
+            
+          </div>
+        
+      
+        
+        
+        
+          <div style="position: relative;">
+            
+            <button aria-label="Làm lại" title="Làm lại (Ctrl+Y)" aria-disabled="false" aria-haspopup="false" aria-expanded="false" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 34px; width: 34px; border: 0px; border-radius: 8px; font-size: 13px; white-space: nowrap; color: rgb(38, 56, 44); background: transparent; opacity: 1;"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M16 8h4V4M20 8C16 3 8 4 5 9c-3 5 .5 11 6.5 11H14"></path></svg></button>
+
+            
+            
+            
+            
+            
+            
+          </div>
+        
+      
+        <span aria-hidden="true" style="width: 1px; height: 22px; background: rgba(50, 74, 57, 0.16); margin: 0px 6px;"></span>
+        
+        
+      
+        
+        
+        
+          <div style="position: relative;">
+            
+            <button aria-label="Kiểu đoạn: Đoạn thường" title="Kiểu đoạn" aria-disabled="false" aria-haspopup="menu" aria-expanded="false" style="display: inline-flex; align-items: center; gap: 6px; padding: 0px 10px; border-radius: 8px; font-size: 13px; white-space: nowrap; color: rgb(38, 56, 44); background: transparent; opacity: 1; min-width: 128px; justify-content: space-between; border: 1px solid rgb(122, 136, 125); height: 32px;"><span><span class="sc-interp">Đoạn thường</span></span><span aria-hidden="true" style="font-size: 9px; opacity: 0.8;">▾</span></button>
+
+            
+            
+            
+            
+            
+            
+          </div>
+        
+      
+        
+        
+        
+          <div style="position: relative;">
+            <button aria-label="Đậm" title="Đậm (Ctrl+B)" aria-pressed="false" aria-disabled="false" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 34px; width: 34px; border: 0px; border-radius: 8px; font-size: 13px; white-space: nowrap; color: rgb(38, 56, 44); background: transparent; opacity: 1;"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M6 4h7a4 4 0 0 1 0 8H6Zm0 8h8a4 4 0 0 1 0 8H6Z"></path></svg></button>
+            
+
+            
+            
+            
+            
+            
+            
+          </div>
+        
+      
+        
+        
+        
+          <div style="position: relative;">
+            <button aria-label="Nghiêng" title="Nghiêng (Ctrl+I)" aria-pressed="false" aria-disabled="false" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 34px; width: 34px; border: 0px; border-radius: 8px; font-size: 13px; white-space: nowrap; color: rgb(38, 56, 44); background: transparent; opacity: 1;"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M11 4h8M5 20h8M15 4 9 20"></path></svg></button>
+            
+
+            
+            
+            
+            
+            
+            
+          </div>
+        
+      
+        
+        
+        
+          <div style="position: relative;">
+            
+            <button aria-label="Gạch chân" title="Gạch chân (Ctrl+U) · đã ghim" aria-disabled="false" aria-haspopup="false" aria-expanded="false" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 34px; width: 34px; border: 0px; border-radius: 8px; font-size: 13px; white-space: nowrap; color: rgb(38, 56, 44); background: transparent; opacity: 1;"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M7 4v7a5 5 0 0 0 10 0V4M5 21h14"></path></svg></button>
+
+            
+            
+            
+            
+            
+            
+          </div>
+        
+      
+        <span aria-hidden="true" style="width: 1px; height: 22px; background: rgba(50, 74, 57, 0.16); margin: 0px 6px;"></span>
+        
+        
+      
+        
+        
+        
+          <div style="position: relative;">
+            
+            <button aria-label="Chèn" title="Chèn dấu phân cảnh, ký hiệu, liên kết, bảng, ảnh" aria-disabled="false" aria-haspopup="menu" aria-expanded="false" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 34px; padding: 0px 10px; border: 0px; border-radius: 8px; font-size: 13px; white-space: nowrap; color: rgb(38, 56, 44); background: transparent; opacity: 1;"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M12 5v14M5 12h14"></path></svg><span><span class="sc-interp">Chèn</span></span><span aria-hidden="true" style="font-size: 9px; opacity: 0.8;">▾</span></button>
+
+            
+            
+            
+            
+            
+            
+          </div>
+        
+      
+        
+        
+        
+          <div style="position: relative;">
+            
+            <button aria-label="Ghi chú" title="Gắn ghi chú vào đoạn" aria-disabled="false" aria-haspopup="false" aria-expanded="false" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 34px; padding: 0px 10px; border: 0px; border-radius: 8px; font-size: 13px; white-space: nowrap; color: rgb(38, 56, 44); background: transparent; opacity: 1;"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M5 4h14v12l-4 4H5ZM15 20v-4h4M9 9h6M9 13h4"></path></svg><span><span class="sc-interp">Ghi chú</span></span></button>
+
+            
+            
+            
+            
+            
+            
+          </div>
+        
+      
+        
+        
+        
+          <div style="position: relative;">
+            
+            <button aria-label="Ý tưởng" title="Ghi ý nhanh (Alt+I)" aria-disabled="false" aria-haspopup="false" aria-expanded="false" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 34px; padding: 0px 10px; border: 0px; border-radius: 8px; font-size: 13px; white-space: nowrap; color: rgb(38, 56, 44); background: transparent; opacity: 1;"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M9 18h6M10 21h4M8 14c-1.2-1-2-2.5-2-4.5a6 6 0 0 1 12 0c0 2-.8 3.5-2 4.5-.8.8-1 1.6-1 2.5H9c0-.9-.2-1.7-1-2.5Z"></path></svg><span><span class="sc-interp">Ý tưởng</span></span></button>
+
+            
+            
+            
+            
+            
+            
+          </div>
+        
+      
+        
+        
+        
+          <div style="position: relative;">
+            
+            <button aria-label="Gắn cảnh" title="Gắn cảnh · cần Dàn ý nâng cao" aria-disabled="true" aria-haspopup="false" aria-expanded="false" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 34px; padding: 0px 10px; border: 0px; border-radius: 8px; font-size: 13px; white-space: nowrap; color: rgb(38, 56, 44); background: transparent; opacity: 0.42;"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M12 3v18M5 8l7-5 7 5M7 21h10"></path></svg><span><span class="sc-interp">Cảnh</span></span></button>
+
+            
+            
+            
+            
+            
+            
+          </div>
+        
+      
+        
+        <span aria-hidden="true" style="flex: 1 1 auto;"></span>
+        
+      
+        
+        
+        
+          <div style="position: relative;">
+            
+            <button aria-label="Thêm công cụ" title="Thêm công cụ và công cụ nâng cao" aria-disabled="false" aria-haspopup="menu" aria-expanded="false" style="display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 0px 10px; border-radius: 8px; font-size: 13px; white-space: nowrap; color: rgb(38, 56, 44); background: transparent; opacity: 1; border: 1px solid rgb(122, 136, 125); height: 32px;"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M5 12h.01M12 12h.01M19 12h.01"></path></svg><span><span class="sc-interp">Thêm</span></span><span aria-hidden="true" style="font-size: 9px; opacity: 0.8;">▾</span></button>
+
+            
+            
+            
+            
+            
+            
+          </div>
+        
+      
+      
+      
+        <span style="margin-left: 8px; font-size: 12px; color: rgb(95, 111, 98); white-space: nowrap;">✎ <strong style="color: rgb(38, 56, 44); font-weight: 600;">Chương 12</strong></span>
+      
+    </div>
+
+    
+    
+
+    
+    <div style="flex: 1 1 0px; min-height: 0px; overflow: auto; position: relative;">
+      <article aria-label="Bản thảo Chương 12" lang="vi" style="position: relative; max-width: 800px; box-sizing: border-box; margin: 30px auto 120px; padding: 57px 73px 28px; background: rgb(255, 252, 244); border: 1px solid rgba(159, 180, 152, 0.32); border-radius: 3px; box-shadow: rgba(46, 60, 44, 0.086) 0px 22px 66px, rgba(46, 60, 44, 0.043) 0px 2px 12px; outline: rgb(62, 107, 86) solid 2px; outline-offset: -2px;">
+        <span aria-hidden="true" style="position: absolute; left: 36px; top: 28px; bottom: 28px; width: 1px; background: rgba(191, 160, 135, 0.32);"></span>
+        <div style="display: flex; align-items: center; gap: 10px; font-size: 10.5px; letter-spacing: 0.21em; text-transform: uppercase; color: rgb(95, 111, 98); font-weight: 600;"><span aria-hidden="true" style="width: 23px; height: 1px; background: rgb(204, 135, 94);"></span>Quyển 2 · Chương 12</div>
+        <h1 style="margin: 10px 0px 6px; font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-weight: 400; font-size: 35px; letter-spacing: -0.02em; color: rgb(35, 61, 50);">Cầu Bến Gió</h1>
+        <p style="margin: 0px 0px 24px; font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-style: italic; font-size: 15px; color: rgb(62, 107, 86);"><span class="sc-interp">✎ Đang sửa · Tiếng Việt v2</span></p>
+        
+          
+          <p style="margin: 0px; font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-size: 18px; line-height: 31px; color: rgb(38, 56, 44); text-indent: 1.7em;"><span style=""><span class="sc-interp">Gió chướng về sớm hơn mọi năm. Từ hiên nhà, Hạnh nghe </span></span><span style="background: rgb(207, 224, 212); border-radius: 2px;"><span class="sc-interp">tiếng tre gõ vào nhau</span></span><span style=""><span class="sc-interp">, khô khốc như người đang đếm điều gì đó mà không muốn nói thành lời.</span></span></p>
+        
+          
+          <p style="margin: 0px; font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-size: 18px; line-height: 31px; color: rgb(38, 56, 44); text-indent: 1.7em;"><span style=""><span class="sc-interp">Cô gấp lá thư làm tư rồi nhét vào túi áo. Con đò cuối ngày vẫn chưa cập bến. Ngoài sông, gió đẩy những lớp sóng nhỏ dồn về phía cầu.</span></span></p>
+        
+          <div role="separator" aria-label="Dấu phân cảnh" style="text-align: center; margin: 14px 0px; color: rgb(154, 90, 54); font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-size: 18px; letter-spacing: 0.6em;">✦ ✦ ✦</div>
+          
+        
+          
+          <p style="margin: 0px; font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-size: 18px; line-height: 31px; color: rgb(38, 56, 44); text-indent: 1.7em;"><span style="border-bottom: 1.5px dotted rgb(62, 107, 86); cursor: pointer;"><span class="sc-interp">Ông Sáu</span></span><span style=""><span class="sc-interp"> đứng đợi ở đầu cầu từ lúc nào, không ai biết. Hạnh định hỏi, nhưng ông đã giơ tay ra hiệu im lặng. Trong tiếng gió, cô nghe có ai gọi tên mình.</span></span></p>
+        
+          
+          <p style="margin: 0px; font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-size: 18px; line-height: 31px; color: rgb(38, 56, 44); text-indent: 1.7em;"><span style="font-style: italic;"><span class="sc-interp">Nếu cha còn sống, cha sẽ nói gì với ông?</span></span></p>
+        
+        <div style="display: flex; justify-content: space-between; margin-top: 30px; padding-top: 14px; border-top: 1px solid rgba(50, 74, 57, 0.12); font-family: Georgia, serif; font-style: italic; font-size: 11.5px; color: rgb(95, 111, 98);"><span>Lilikan · Chương 12</span><span>12 / 31 chương</span></div>
+
+        
+        
+          <div role="toolbar" aria-label="Công cụ cho vùng chọn" style="position: absolute; top: 142px; left: 190px; display: flex; align-items: center; gap: 2px; padding: 4px; border-radius: 12px; background: rgb(35, 61, 50); color: rgb(255, 255, 255); box-shadow: rgba(20, 35, 28, 0.28) 0px 10px 30px; z-index: 4;">
+            
+              
+              <div style="position: relative;"><button title="Ctrl+B" style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0px 9px; border: 0px; border-radius: 8px; background: transparent; color: rgb(255, 255, 255); font-size: 12.5px; white-space: nowrap;"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M6 4h7a4 4 0 0 1 0 8H6Zm0 8h8a4 4 0 0 1 0 8H6Z"></path></svg><span><span class="sc-interp">Đậm</span></span></button>
+                
+              </div>
+            
+              
+              <div style="position: relative;"><button title="Ctrl+I" style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0px 9px; border: 0px; border-radius: 8px; background: transparent; color: rgb(255, 255, 255); font-size: 12.5px; white-space: nowrap;"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M11 4h8M5 20h8M15 4 9 20"></path></svg><span><span class="sc-interp">Nghiêng</span></span></button>
+                
+              </div>
+            
+              
+              <div style="position: relative;"><button title="Bao vùng chọn (Ctrl+Shift+G)" style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0px 9px; border: 0px; border-radius: 8px; background: transparent; color: rgb(255, 255, 255); font-size: 12.5px; white-space: nowrap;"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M8 4c-2 2-3 5-3 8s1 6 3 8M16 4c2 2 3 5 3 8s-1 6-3 8"></path></svg><span><span class="sc-interp">Ngoặc</span></span></button>
+                
+              </div>
+            
+              
+              <div style="position: relative;"><button title="Ctrl+K" style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0px 9px; border: 0px; border-radius: 8px; background: transparent; color: rgb(255, 255, 255); font-size: 12.5px; white-space: nowrap;"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"></path></svg><span><span class="sc-interp">Liên kết</span></span></button>
+                
+              </div>
+            
+              <span aria-hidden="true" style="width: 1px; height: 20px; background: rgba(255, 255, 255, 0.22); margin: 0px 4px;"></span>
+              
+            
+              
+              <div style="position: relative;"><button title="Gắn ghi chú" style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0px 9px; border: 0px; border-radius: 8px; background: transparent; color: rgb(255, 255, 255); font-size: 12.5px; white-space: nowrap;"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M5 4h14v12l-4 4H5ZM15 20v-4h4M9 9h6M9 13h4"></path></svg><span><span class="sc-interp">Ghi chú</span></span></button>
+                
+              </div>
+            
+              
+              <div style="position: relative;"><button title="Liên kết Wiki" style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0px 9px; border: 0px; border-radius: 8px; background: transparent; color: rgb(255, 255, 255); font-size: 12.5px; white-space: nowrap;"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="flex: 0 0 auto; fill: none; stroke: currentcolor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;"><path d="M12 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM5 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM19 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM10 8l-3 8m7-8 3 8M8 19h8"></path></svg><span><span class="sc-interp">Wiki</span></span></button>
+                
+              </div>
+            
+          </div>
+        
+      </article>
+
+      
+      <div style="position: absolute; left: 16px; bottom: 14px; width: 300px; border-radius: 14px; background: rgba(255, 252, 244, 0.96); border: 1px solid rgba(50, 74, 57, 0.2); box-shadow: rgba(30, 45, 38, 0.12) 0px 10px 28px; z-index: 5;">
+        <button aria-expanded="true" style="width: 100%; display: flex; align-items: center; justify-content: space-between; height: 38px; padding: 0px 14px; border: 0px; background: transparent; color: rgb(38, 56, 44); font-size: 12.5px; font-weight: 600;">Xem thử trạng thái <span aria-hidden="true" style="font-size: 10px;"><span class="sc-interp">▾</span></span></button>
+        
+          <div style="padding: 0px 14px 14px; display: flex; flex-direction: column; gap: 10px; font-size: 12px;">
+            <div style="display: flex; flex-direction: column; gap: 6px;"><span style="color: rgb(95, 111, 98);">Mức công cụ của Quyển (từ Công cụ và kiểm tra)</span>
+              <div role="radiogroup" aria-label="Mức công cụ" style="display: flex; gap: 2px; padding: 3px; border: 1px solid rgb(122, 136, 125); border-radius: 10px;"><button role="radio" aria-checked="true" style="flex: 1 1 0%; height: 28px; border: 1.5px solid rgb(62, 107, 86); border-radius: 8px; font-size: 12.5px; color: rgb(38, 56, 44); background: rgb(233, 238, 229); font-weight: 600;"><span class="sc-interp">Cơ bản</span></button><button role="radio" aria-checked="false" style="flex: 1 1 0%; height: 28px; border: 1.5px solid transparent; border-radius: 8px; font-size: 12.5px; color: rgb(38, 56, 44); background: transparent; font-weight: 400;"><span class="sc-interp">Nâng cao</span></button></div></div>
+            <div style="display: flex; flex-wrap: wrap; gap: 6px;"><button aria-pressed="true" style="height: 28px; padding: 0px 10px; border-radius: 99px; font-size: 12px; color: rgb(38, 56, 44); border: 1px solid rgb(62, 107, 86); background: rgb(233, 238, 229); font-weight: 600;"><span class="sc-interp">Có Wiki · Ý tưởng</span></button><button aria-pressed="true" style="height: 28px; padding: 0px 10px; border-radius: 99px; font-size: 12px; color: rgb(38, 56, 44); border: 1px solid rgb(62, 107, 86); background: rgb(233, 238, 229); font-weight: 600;"><span class="sc-interp">Đang bôi chọn</span></button><button aria-pressed="false" style="height: 28px; padding: 0px 10px; border-radius: 99px; font-size: 12px; color: rgb(38, 56, 44); border: 1px solid rgb(122, 136, 125); background: rgb(255, 252, 244); font-weight: 400;"><span class="sc-interp">Khung khóa</span></button><button aria-pressed="false" style="height: 28px; padding: 0px 10px; border-radius: 99px; font-size: 12px; color: rgb(38, 56, 44); border: 1px solid rgb(122, 136, 125); background: rgb(255, 252, 244); font-weight: 400;"><span class="sc-interp">Cửa sổ hẹp</span></button><button aria-pressed="false" style="height: 28px; padding: 0px 10px; border-radius: 99px; font-size: 12px; color: rgb(38, 56, 44); border: 1px solid rgb(122, 136, 125); background: rgb(255, 252, 244); font-weight: 400;"><span class="sc-interp">Tìm–thay</span></button></div>
+          </div>
+        
+      </div>
+    </div>
+
+    <footer role="status" style="flex: 0 0 32px; display: flex; align-items: center; gap: 20px; padding: 0px 20px; border-top: 1px solid rgba(50, 74, 57, 0.12); background: rgb(255, 252, 244); font-size: 12.5px; color: rgb(95, 111, 98);">
+      <span style="display: inline-flex; align-items: center; gap: 6px; color: rgb(62, 107, 86);"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: rgb(62, 107, 86);"></span>Đã lưu trên máy · 11:42</span>
+      <span><strong style="color: rgb(38, 56, 44);">1.284</strong> tiếng</span><span>Đoạn 1 / 14</span><span>Tiếng Việt</span>
+      <span style="margin-left: auto;"><span class="sc-interp">Mức công cụ: Cơ bản · đặt ở Quyển 2</span></span>
+    </footer>
+
+    
+  </div>
+
+  
+  
+    <aside aria-label="Thống kê" style="flex: 0 0 312px; display: flex; flex-direction: column; background: rgb(255, 252, 244); border-left: 1px solid rgba(50, 74, 57, 0.12);">
+      <div style="flex: 0 0 auto; display: flex; justify-content: space-between; align-items: flex-start; padding: 18px 16px 12px 20px; border-bottom: 1px solid rgba(50, 74, 57, 0.12);">
+        <div><div style="font-size: 10.5px; letter-spacing: 0.21em; text-transform: uppercase; color: rgb(95, 111, 98); font-weight: 600;">Công cụ viết · <span class="sc-interp">Cơ bản</span></div><h2 style="margin: 4px 0px 0px; font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-weight: 400; font-size: 24px; color: rgb(35, 61, 50);"><span class="sc-interp">Thống kê</span></h2></div>
+        <button aria-label="Thu cột công cụ" style="width: 30px; height: 30px; border: 0px; border-radius: 8px; background: transparent; color: rgb(95, 111, 98); font-size: 16px;">×</button>
+      </div>
+      <div style="flex: 1 1 0%; overflow: auto; padding: 14px 16px 20px 20px; display: flex; flex-direction: column; gap: 14px;">
+        
+          <section style="display: flex; flex-direction: column; gap: 0px;">
+            <h3 style="margin: 0px 0px 2px; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(95, 111, 98); font-weight: 600;"><span class="sc-interp">Tài liệu hiện tại</span></h3>
+            
+              <button style="display: flex; flex-direction: column; align-items: stretch; gap: 6px; padding: 10px 2px; border-width: 0px 0px 1px; border-style: none none solid; border-color: currentcolor currentcolor rgba(50, 74, 57, 0.12); border-image: none; border-radius: 0px; background: transparent; color: rgb(38, 56, 44); text-align: left;"><span style="display: flex; justify-content: space-between; gap: 10px; width: 100%;"><span style="font-size: 13.5px; text-align: left;"><span class="sc-interp">1.284 tiếng</span></span><span style="font-size: 12px; color: rgb(95, 111, 98); white-space: nowrap;"><span class="sc-interp">14 đoạn</span></span></span></button>
+            
+              <button style="display: flex; flex-direction: column; align-items: stretch; gap: 6px; padding: 10px 2px; border-width: 0px 0px 1px; border-style: none none solid; border-color: currentcolor currentcolor rgba(50, 74, 57, 0.12); border-image: none; border-radius: 0px; background: transparent; color: rgb(38, 56, 44); text-align: left;"><span style="display: flex; justify-content: space-between; gap: 10px; width: 100%;"><span style="font-size: 13.5px; text-align: left;"><span class="sc-interp">≈ 62 câu</span></span><span style="font-size: 12px; color: rgb(95, 111, 98); white-space: nowrap;"><span class="sc-interp">ước tính</span></span></span><span style="font-size: 12px; line-height: 1.5; color: rgb(95, 111, 98); text-align: left;"><span class="sc-interp">Bộ tách câu tự động · có thể sai với “TS.”, “Dr.”</span></span></button>
+            
+              <button style="display: flex; flex-direction: column; align-items: stretch; gap: 6px; padding: 10px 2px; border-width: 0px 0px 1px; border-style: none none solid; border-color: currentcolor currentcolor rgba(50, 74, 57, 0.12); border-image: none; border-radius: 0px; background: transparent; color: rgb(38, 56, 44); text-align: left;"><span style="display: flex; justify-content: space-between; gap: 10px; width: 100%;"><span style="font-size: 13.5px; text-align: left;"><span class="sc-interp">Câu dài nhất · 41 tiếng</span></span><span style="font-size: 12px; color: rgb(95, 111, 98); white-space: nowrap;"><span class="sc-interp">đoạn 7</span></span></span></button>
+            
+            
+          </section>
+        
+          <section style="display: flex; flex-direction: column; gap: 0px;">
+            <h3 style="margin: 0px 0px 2px; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(95, 111, 98); font-weight: 600;"><span class="sc-interp">Từ lặp gần nhau</span></h3>
+            
+              <button style="display: flex; flex-direction: column; align-items: stretch; gap: 6px; padding: 10px 2px; border-width: 0px 0px 1px; border-style: none none solid; border-color: currentcolor currentcolor rgba(50, 74, 57, 0.12); border-image: none; border-radius: 0px; background: transparent; color: rgb(38, 56, 44); text-align: left;"><span style="display: flex; justify-content: space-between; gap: 10px; width: 100%;"><span style="font-size: 13.5px; text-align: left;"><span class="sc-interp">gió</span></span><span style="font-size: 12px; color: rgb(95, 111, 98); white-space: nowrap;"><span class="sc-interp">6 lần · 3 đoạn</span></span></span></button>
+            
+              <button style="display: flex; flex-direction: column; align-items: stretch; gap: 6px; padding: 10px 2px; border-width: 0px 0px 1px; border-style: none none solid; border-color: currentcolor currentcolor rgba(50, 74, 57, 0.12); border-image: none; border-radius: 0px; background: transparent; color: rgb(38, 56, 44); text-align: left;"><span style="display: flex; justify-content: space-between; gap: 10px; width: 100%;"><span style="font-size: 13.5px; text-align: left;"><span class="sc-interp">cầu</span></span><span style="font-size: 12px; color: rgb(95, 111, 98); white-space: nowrap;"><span class="sc-interp">4 lần · 2 đoạn</span></span></span></button>
+            
+            
+          </section>
+        
+          <section style="display: flex; flex-direction: column; gap: 0px;">
+            <h3 style="margin: 0px 0px 2px; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: rgb(95, 111, 98); font-weight: 600;"><span class="sc-interp">Thành phần văn bản</span></h3>
+            
+            
+              <div style="display: flex; flex-direction: column; gap: 8px; padding: 12px; border: 1.5px dashed rgb(122, 136, 125); border-radius: 10px; font-size: 12.5px; line-height: 1.5; color: rgb(95, 111, 98);"><span><strong style="color: rgb(38, 56, 44);">Nâng cao · chưa bật cho Quyển 2.</strong> <span class="sc-interp">Tỷ lệ hội thoại, suy nghĩ, thông tin, khác kèm độ phủ; xem theo cảnh, vùng chọn, phiên bản.</span></span><button style="align-self: flex-start; height: 30px; padding: 0px 10px; border: 1px solid rgb(62, 107, 86); border-radius: 8px; background: rgb(255, 252, 244); color: rgb(35, 61, 50); font-size: 12.5px; font-weight: 600;">Xem trước và bật…</button></div>
+            
+          </section>
+        
+      </div>
+    </aside>
+  
+  <aside aria-label="Thanh công cụ của Soạn thảo" style="flex: 0 0 58px; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 0px; background: rgb(242, 244, 236); border-left: 1px solid rgba(50, 74, 57, 0.12);">
+    
+      
+      <button aria-label="Mục lục (Ctrl+Shift+O)" title="Mục lục (Ctrl+Shift+O)" aria-pressed="false" style="position: relative; width: 42px; height: 42px; border: 0px; border-radius: 11px; display: grid; place-items: center; color: rgb(61, 79, 67); background: transparent;"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="M4 6h16M4 11h11M4 16h16M4 21h8"></path></svg></button>
+    
+      
+      <button aria-label="Ghi chú · 3 chưa xử lý" title="Ghi chú · 3 chưa xử lý" aria-pressed="false" style="position: relative; width: 42px; height: 42px; border: 0px; border-radius: 11px; display: grid; place-items: center; color: rgb(61, 79, 67); background: transparent;"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="M5 4h14v12l-4 4H5ZM15 20v-4h4M9 9h6M9 13h4"></path></svg><span style="position: absolute; top: 4px; right: 4px; min-width: 16px; height: 16px; padding: 0px 4px; box-sizing: border-box; border-radius: 8px; background: rgb(154, 90, 54); color: rgb(255, 255, 255); font-size: 10px; font-weight: 700; line-height: 16px;"><span class="sc-interp">3</span></span></button>
+    
+      
+      <button aria-label="Wiki trong đoạn" title="Wiki trong đoạn" aria-pressed="false" style="position: relative; width: 42px; height: 42px; border: 0px; border-radius: 11px; display: grid; place-items: center; color: rgb(61, 79, 67); background: transparent;"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="M12 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM5 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM19 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM10 8l-3 8m7-8 3 8M8 19h8"></path></svg></button>
+    
+      
+      <button aria-label="Thống kê" title="Thống kê" aria-pressed="true" style="position: relative; width: 42px; height: 42px; border: 0px; border-radius: 11px; display: grid; place-items: center; color: rgb(255, 255, 255); background: rgb(62, 107, 86);"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></button>
+    
+      
+      <button aria-label="Kiểm tra" title="Kiểm tra" aria-pressed="false" style="position: relative; width: 42px; height: 42px; border: 0px; border-radius: 11px; display: grid; place-items: center; color: rgb(61, 79, 67); background: transparent;"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="m5 12.5 4.2 4.2L19 7"></path></svg><span style="position: absolute; top: 4px; right: 4px; min-width: 16px; height: 16px; padding: 0px 4px; box-sizing: border-box; border-radius: 8px; background: rgb(154, 90, 54); color: rgb(255, 255, 255); font-size: 10px; font-weight: 700; line-height: 16px;"><span class="sc-interp">2</span></span></button>
+    
+      <span aria-hidden="true" style="flex: 1 1 auto;"></span>
+      
+    
+      
+      <button aria-label="Công cụ nâng cao (Ctrl+Shift+P)" title="Công cụ nâng cao (Ctrl+Shift+P)" aria-pressed="false" style="position: relative; width: 42px; height: 42px; border: 1px solid rgb(122, 136, 125); border-radius: 11px; display: grid; place-items: center; color: rgb(35, 61, 50); background: rgb(255, 252, 244);"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="fill: none; stroke: currentcolor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"></path></svg></button>
+    
+  </aside>
+
+  
+  </div></div></div>
+
+
+
+</body></html>

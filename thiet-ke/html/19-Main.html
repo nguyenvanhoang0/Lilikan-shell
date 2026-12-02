@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="vi" data-keeps-drags="" style="touch-action: pan-x pan-y; overscroll-behavior: none;"><head>
+
+
+<meta charset="utf-8">
+<title>Lilikan · Vỏ ứng dụng</title>
+
+
+
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&amp;display=swap"><style>.sc-placeholder { background: color-mix(in srgb, currentcolor 8%, transparent 92%); border: 1px solid color-mix(in srgb, currentcolor, transparent); border-radius: 2px; box-sizing: border-box; overflow: hidden; }
+@keyframes sc-shine { 
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+html.sc-dc-streaming .sc-placeholder, html.sc-dc-streaming .sc-interp.sc-missing { position: relative; background: color-mix(in srgb, currentcolor 5%, transparent 95%); border-color: transparent; }
+html.sc-dc-streaming .sc-placeholder::before, html.sc-dc-streaming .sc-interp.sc-missing::before { content: ""; position: absolute; inset: 0px; pointer-events: none; background: linear-gradient(90deg, rgba(217, 119, 87, 0) 25%, rgba(247, 225, 211, 0.95) 37%, rgba(217, 119, 87, 0) 63%) 0% 0% / 400% 100%; animation: 1.4s ease 0s infinite normal none running sc-shine; }
+html.sc-dc-streaming .sc-placeholder:nth-child(n+9 of .sc-placeholder)::before, html.sc-dc-streaming .sc-interp.sc-missing:nth-child(n+9 of .sc-interp.sc-missing)::before { animation: auto ease 0s 1 normal none running none; background: color-mix(in srgb, currentcolor 8%, transparent 92%); }
+.sc-placeholder-error { padding: 4px 8px; font: 11px / 1.4 ui-monospace, monospace; color: color-mix(in srgb, currentcolor 70%, transparent 30%); word-break: break-word; }
+.sc-interp.sc-missing { display: inline-block; width: 2em; height: 1em; overflow: hidden; vertical-align: text-bottom; background: rgba(255, 255, 255, 0.3); border: 1px solid rgba(0, 0, 0, 0.5); border-radius: 2px; box-sizing: border-box; color: transparent; user-select: none; }
+.sc-interp.sc-unresolved { font-family: ui-monospace, monospace; font-size: 0.85em; color: color-mix(in srgb, currentcolor, transparent); background: color-mix(in srgb, currentcolor 10%, transparent 90%); border-radius: 3px; padding: 0px 3px; }
+.sc-host.sc-has-error { position: relative; }
+.sc-logic-error { position: absolute; top: 8px; left: 8px; z-index: 2147483647; max-width: 60ch; padding: 6px 10px; background: rgb(176, 0, 32); color: rgb(255, 255, 255); font: 12px / 1.4 ui-monospace, monospace; border-radius: 4px; white-space: pre-wrap; pointer-events: none; }
+@media print {
+  @page { margin: 0.5cm; }
+  figure, table { break-inside: avoid; }
+  #dc-root, #dc-root > .sc-host { height: auto; }
+  *, ::before, ::after { print-color-adjust: exact; backdrop-filter: none !important; animation-delay: -99s !important; animation-duration: 0.001s !important; animation-iteration-count: 1 !important; animation-fill-mode: both !important; animation-play-state: running !important; transition-duration: 0s !important; }
+}
+x-dc { display: none !important; }
+body { margin: 0px; }
+button { font-family: inherit; cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [contenteditable]:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; box-shadow: rgb(255, 255, 255) 0px 0px 0px 2px; }
+.ed p { text-indent: 1.7em; }
+.ed p.brk { text-indent: 0px; }
+.menuitem:hover { background: var(--sel); }
+.seltool button:hover { background: rgba(255, 255, 255, 0.16); }
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: auto ease 0s 1 normal none running none !important; }
+}
+.rowbtn:hover { background: var(--sel); }
+.railbtn:hover { background: rgba(255, 255, 255, 0.12); color: rgb(255, 255, 255); }
+.cardbtn:hover { border-color: var(--accent); }
+body:not([data-dc-editor-overlay-hidden]) [data-dc-editor-hover][data-dc-editor-hover-stroke]:not([data-dc-editor-selected]) { filter: drop-shadow(0 0 calc(1*var(--dc-chrome-unit,1px)) color-mix(in srgb,#2a78d6 90%,transparent)) drop-shadow(0 0 calc(2*var(--dc-chrome-unit,1px)) color-mix(in srgb,#2a78d6 55%,transparent)) !important; }
+body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy="copy"]) [data-dc-editor-dragging], body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy]) [data-dc-dragging], body[data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower] { opacity: 0.55 !important; }
+:is(body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy="copy"]) [data-dc-editor-dragging], body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy]) [data-dc-dragging], body[data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]):where(:not([style*="outline-offset"])) { outline: calc(2*var(--dc-chrome-unit,1px)) solid #2a78d6 !important; outline-offset: calc(-1*var(--dc-chrome-unit,1px)) !important; }
+body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging], body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging], body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging] > *, body[data-dc-editor-proxy="move"]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging] > * { opacity: 0 !important; outline: none !important; }
+[data-dc-editor-drag-proxy], [data-dc-editor-drag-proxy] * { pointer-events: none !important; }
+body[data-dc-editor-no-anchor], body[data-dc-editor-no-anchor] * { overflow-anchor: none !important; }
+body[data-dc-editor-on]:not([data-dc-editor-tool="interact"]) * { cursor: default !important; user-select: none !important; }
+body[data-dc-editor-on]:not([data-dc-editor-tool="interact"]) :not([data-dc-editor-overlay-root]):not([data-dc-editor-overlay-root] *) { pointer-events: auto !important; transition: none !important; animation: auto ease 0s 1 normal none running none !important; }
+body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]), body[data-dc-editor-on][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-editor-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-dragging]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]), body[data-dc-editor-move][data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]:not([data-dc-editor-overlay-root]) :not([data-dc-editor-overlay-root]) { pointer-events: none !important; }
+body[data-dc-editor-move] :not([data-dc-editor-overlay-root]):not([data-dc-editor-overlay-root] *) { pointer-events: auto !important; transition: none !important; animation-duration: 0s !important; animation-delay: 0s !important; }
+body[data-dc-editor-on][data-dc-editor-tool="rect"] *, body[data-dc-editor-on][data-dc-editor-tool="frame"] *, body[data-dc-editor-on][data-dc-editor-tool="grid"] *, body[data-dc-editor-on][data-dc-editor-tool="oval"] *, body[data-dc-editor-on][data-dc-editor-tool="arrow"] *, body[data-dc-editor-on][data-dc-editor-tool="line"] * { cursor: crosshair !important; }
+body[data-dc-editor-on][data-dc-editor-tool="text"] * { cursor: text !important; }
+body[data-dc-editor-on][data-dc-editor-tool="draw"] * { cursor: url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20width=%2216%22%20height=%2216%22%20viewBox=%220%200%2016%2016%22%3E%3Cpath%20d=%22M2%2014l1-4%208-8a2.1%202.1%200%200%201%203%203l-8%208-4%201z%22%20fill=%22%23333%22%20stroke=%22%23fff%22%20stroke-width=%221%22/%3E%3C/svg%3E") 1 15, crosshair !important; }
+body[data-dc-editor-on] [data-dc-editor-editing][contenteditable], body[data-dc-editor-on] [data-dc-editor-editing][contenteditable] *, body[data-dc-editor-on] [data-dc-editor-svg-editing] { cursor: text !important; }
+body[data-dc-editor-on] [data-dc-editor-editing="import"] { outline: none !important; }
+html:not([data-dc-canvas]):has(body[data-dc-editor-on]:not([data-dc-capturing]) .sc-host) { background: var(--dc-editor-backdrop,#ededeb); }
+html:not([data-dc-canvas]) body[data-dc-editor-on]:not([data-dc-capturing]):has(.sc-host) { background: var(--dc-editor-backdrop,#ededeb); }
+html:not([data-dc-canvas]) body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host) { min-height: calc(100vh - var(--dc-editor-host-vpad,0px)); }
+html:not([data-dc-canvas]) body[data-dc-editor-on]:not([data-dc-capturing]) .sc-host:not(.sc-host .sc-host) { background: var(--dc-editor-host-bg,#fff); }
+html[data-dc-frameless], html[data-dc-frameless] body[data-dc-editor-on], html[data-dc-frameless] body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host) { background: transparent !important; min-height: 0px !important; }
+html:has(body[data-dc-capturing]), body[data-dc-capturing] { transition: none !important; }
+html[data-dc-canvas] { overflow: hidden; }
+html[data-dc-canvas] body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host)::before { content: ""; position: absolute; left: -100000px; top: -100000px; width: 200000px; height: 200000px; pointer-events: none; background: repeating-linear-gradient(45deg,var(--dc-editor-hatch-ink,rgba(0,0,0,.05)) 0 8px,transparent 8px 16px); clip-path: polygon(0px 0px, 100% 0px, 100% 50%, 50% 50%, 50% 100%, 0px 100%); }</style></head>
+<body>
+<div id="dc-root"><div class="sc-host"><div style="display: flex; height: 100vh; min-height: 780px; font-family: &quot;Segoe UI Variable Text&quot;, &quot;Segoe UI&quot;, system-ui, sans-serif; background: var(--bg); color: var(--ink); --bg: #F4EFE3; --paper: #FFFAEE; --ink: #2C332A; --muted: #5C6558; --accent: #3C624F; --accent-ink: #FFFFFF; --warm: #A4572F; --line: rgba(44,51,42,.16); --rail: #233D32; --sel: #E6E2D0; --err: #A83A2A; --errbg: #FBE9E3; --okc: #3C624F; --focus: #1D5FD0;"><svg width="0" height="0" aria-hidden="true" style="position: absolute;"><symbol id="i-lib" viewBox="0 0 24 24"><path d="M4 4v16M8 4v16M12 4v16M17 5l4 14M2 20h20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="m16 16 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="m4 20 5-1 11-11-4-4L5 15l-1 5ZM14 6l4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></symbol><symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M18.4 5.6l-1.8 1.8M7.4 16.6l-1.8 1.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></symbol><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"></circle><path d="M9.5 9.2a2.5 2.5 0 1 1 4.2 1.8c-1.2 1-1.7 1.4-1.7 2.6M12 17h.01" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></symbol><symbol id="i-undo" viewBox="0 0 24 24"><path d="M8 8H4V4M4 8c4-5 12-4 15 1 3 5-.5 11-6.5 11H10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></symbol><symbol id="i-redo" viewBox="0 0 24 24"><path d="M16 8h4V4M20 8C16 3 8 4 5 9c-3 5 .5 11 6.5 11H14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></symbol><symbol id="i-bold" viewBox="0 0 24 24"><path d="M6 4h7a4 4 0 0 1 0 8H6Zm0 8h8a4 4 0 0 1 0 8H6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"></path></symbol><symbol id="i-italic" viewBox="0 0 24 24"><path d="M11 4h8M5 20h8M15 4 9 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></symbol><symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"></path></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></symbol><symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></symbol><symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 4 2.8 19.5h18.4ZM12 10v4.5M12 17.2h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></symbol><symbol id="i-dots" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="3 2"></circle></symbol><symbol id="i-min" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></symbol><symbol id="i-toc" viewBox="0 0 24 24"><path d="M4 6h16M4 11h11M4 16h16M4 21h8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></symbol><symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M8 14c-1.2-1-2-2.5-2-4.5a6 6 0 0 1 12 0c0 2-.8 3.5-2 4.5-.8.8-1 1.6-1 2.5H9c0-.9-.2-1.7-1-2.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.7"></path></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="m14 7-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></symbol></svg><nav aria-label="Điều hướng chính" style="flex: 0 0 72px; background: var(--rail); color: rgb(207, 220, 203); display: flex; flex-direction: column; align-items: center; padding: 18px 0px; gap: 6px;">
+  <div role="img" aria-label="Lilikan" style="position: relative; width: 44px; height: 44px; border-radius: 12px; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.2); display: grid; place-items: center; margin-bottom: 14px;"><span style="font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-weight: 500; font-size: 30px; line-height: 1; color: rgb(243, 239, 227); margin-top: -2px;">L</span><span aria-hidden="true" style="position: absolute; left: 27px; bottom: 10px; width: 5px; height: 5px; border-radius: 50%; background: rgb(224, 174, 138);"></span></div>
+  <button class="railbtn" aria-label="Thư viện" title="Thư viện" aria-current="page" style="width: 48px; height: 48px; border: 0px; border-radius: 14px; display: grid; place-items: center; position: relative; color: rgb(255, 255, 255); background: rgba(210, 231, 201, 0.2);"><svg width="22" height="22" aria-hidden="true"><use href="#i-lib"></use></svg></button>
+  <button class="railbtn" aria-label="Tìm kiếm (Ctrl+Shift+F)" title="Tìm kiếm (Ctrl+Shift+F)" style="width: 48px; height: 48px; border: 0px; border-radius: 14px; display: grid; place-items: center; position: relative; color: rgba(235, 242, 230, 0.78); background: transparent;"><svg width="22" height="22" aria-hidden="true"><use href="#i-search"></use></svg></button>
+  
+  <button class="railbtn" aria-label="Trở lại vùng viết" title="Trở lại vùng viết" aria-current="false" style="width: 48px; height: 48px; border: 0px; border-radius: 14px; display: grid; place-items: center; position: relative; color: rgba(235, 242, 230, 0.78); background: transparent;"><svg width="22" height="22" aria-hidden="true"><use href="#i-pen"></use></svg>
+    <span aria-hidden="true" style="position: absolute; right: 8px; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: rgb(224, 174, 138); border: 2px solid var(--rail);"></span></button>
+  
+  <div style="margin-top: auto; display: flex; flex-direction: column; gap: 6px; align-items: center;">
+    <button class="railbtn" aria-label="Cài đặt" title="Cài đặt" style="width: 48px; height: 48px; border: 0px; border-radius: 14px; display: grid; place-items: center; position: relative; color: rgba(235, 242, 230, 0.78); background: transparent;"><svg width="22" height="22" aria-hidden="true"><use href="#i-gear"></use></svg></button>
+    <button class="railbtn" aria-label="Trợ giúp" title="Trợ giúp" style="width: 48px; height: 48px; border: 0px; border-radius: 14px; display: grid; place-items: center; position: relative; color: rgba(235, 242, 230, 0.78); background: transparent;"><svg width="22" height="22" aria-hidden="true"><use href="#i-help"></use></svg></button>
+  </div></nav><div style="flex: 1 1 0px; min-width: 0px; display: flex; flex-direction: column;"><header style="flex: 0 0 60px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0px 28px; border-bottom: 1px solid var(--line); background: var(--bg);">
+  <div style="display: flex; align-items: center; gap: 22px; min-width: 0px;">
+    <span style="font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-size: 21px; letter-spacing: 0.2em; font-weight: 500; color: var(--ink);">LILIKAN</span>
+    <span aria-hidden="true" style="width: 1px; height: 24px; background: var(--line);"></span>
+    <nav aria-label="Đường dẫn" style="display: flex; align-items: center; gap: 6px; min-width: 0px; font-size: 13px; color: var(--muted); white-space: nowrap;">
+      
+        <span style="display: flex; align-items: center; gap: 6px;">
+          
+          <button aria-current="page" style="border: 0px; background: none; padding: 8px 2px; font-size: 13px; color: var(--ink); font-weight: 600;"><span class="sc-interp">Thư viện</span></button>
+        </span>
+      
+    </nav>
+  </div>
+  <div style="display: flex; align-items: center; gap: 14px; flex: 0 0 auto;">
+    
+    
+  </div></header><main style="flex: 1 1 0px; overflow: auto; padding: 36px 48px 48px;">
+ <div style="max-width: 1120px; margin: 0px auto; display: flex; flex-direction: column; gap: 32px;">
+
+  
+  <section aria-labelledby="h-continue" style="display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-end; justify-content: space-between;">
+    <div style="flex: 1 1 440px; min-width: 0px;">
+      <p style="margin: 0px 0px 6px; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600;">Viết tiếp</p>
+      <h1 id="h-continue" style="margin: 0px; font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-weight: 500; font-size: 40px; line-height: 1.15; color: var(--ink);">Chương 12 · Cầu Bến Gió</h1>
+      <p style="margin: 10px 0px 0px; font-size: 14px; color: var(--muted);">Mùa gió chướng › Quyển 2 · sửa lần cuối hôm nay, 11:42 · đang dở ở đoạn “Ông Sáu đứng đợi…”</p>
+    </div>
+    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+      <button style="height: 48px; padding: 0px 24px; border: 0px; border-radius: 12px; background: var(--accent); color: var(--accent-ink); font-size: 15px; font-weight: 600; display: flex; align-items: center; gap: 10px;"><svg width="19" height="19" aria-hidden="true"><use href="#i-pen"></use></svg>Viết tiếp</button>
+      <button style="height: 48px; padding: 0px 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); font-size: 15px; font-weight: 500; display: flex; align-items: center; gap: 10px;"><svg width="19" height="19" aria-hidden="true"><use href="#i-plus"></use></svg>Tạo nháp <span style="font-size: 12px; color: var(--muted);">Ctrl+N</span></button>
+    </div>
+  </section>
+
+  
+  <section aria-label="Duyệt thư viện" style="display: flex; flex-direction: column; gap: 0px;">
+    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line);">
+      <div role="tablist" aria-label="Nhóm nội dung" style="display: flex; gap: 4px;">
+        
+          <button role="tab" aria-selected="true" style="border-top: 0px; border-right: 0px; border-left: 0px; border-image: none; background: none; padding: 12px 14px; font-size: 14px; display: flex; align-items: center; margin-bottom: -1px; color: var(--ink); font-weight: 600; border-bottom: 2px solid var(--accent);"><span class="sc-interp">Truyện</span></button>
+        
+          <button role="tab" aria-selected="false" style="border-width: 0px 0px 2px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; background: none; padding: 12px 14px; font-size: 14px; display: flex; align-items: center; margin-bottom: -1px; color: var(--muted);"><span class="sc-interp">Bản thảo độc lập</span></button>
+        
+          <button role="tab" aria-selected="false" style="border-width: 0px 0px 2px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; background: none; padding: 12px 14px; font-size: 14px; display: flex; align-items: center; margin-bottom: -1px; color: var(--muted);"><span class="sc-interp">Gần đây</span></button>
+        
+          <button role="tab" aria-selected="false" disabled="" style="border-width: 0px 0px 2px; border-style: none none solid; border-color: currentcolor currentcolor transparent; border-image: none; background: none; padding: 12px 14px; font-size: 14px; display: flex; align-items: center; margin-bottom: -1px; color: var(--muted); cursor: not-allowed;"><span class="sc-interp">Dùng chung</span><span style="margin-left: 8px; font-size: 11px; padding: 2px 7px; border-radius: 99px; background: var(--sel); color: var(--muted);">Sau V1</span></button>
+        
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px; padding-bottom: 8px;">
+        <label style="position: relative; display: block;">
+          <span class="sr" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px);">Tìm trong Thư viện</span>
+          <svg width="16" height="16" aria-hidden="true" style="position: absolute; left: 11px; top: 11px; color: var(--muted);"><use href="#i-search"></use></svg>
+          <input type="search" placeholder="Tìm trong Thư viện" style="height: 38px; width: 220px; padding: 0px 12px 0px 34px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-size: 13px;" value="">
+        </label>
+        <label style="font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 8px;">Sắp theo
+          <select style="height: 38px; padding: 0px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-size: 13px;"><option selected="">Sửa gần nhất</option><option>Tên A–Z</option></select>
+        </label>
+        <div role="group" aria-label="Kiểu xem" style="display: flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden;">
+          <button aria-pressed="true" aria-label="Xem dạng lưới" title="Lưới" style="width: 40px; height: 36px; border: 0px; background: var(--sel); color: var(--ink); display: grid; place-items: center;"><svg width="17" height="17" aria-hidden="true"><use href="#i-grid"></use></svg></button>
+          <button aria-pressed="false" aria-label="Xem dạng danh sách" title="Danh sách" style="width: 40px; height: 36px; border: 0px; background: transparent; color: var(--muted); display: grid; place-items: center;"><svg width="17" height="17" aria-hidden="true"><use href="#i-list"></use></svg></button>
+        </div>
+      </div>
+    </div>
+
+    
+    
+    <div style="display: grid; grid-template-columns: repeat(4, minmax(0px, 1fr)); gap: 24px; padding-top: 24px;">
+      
+        <button class="cardbtn" style="text-align: left; border: 1px solid transparent; border-radius: 14px; background: transparent; padding: 0px; display: flex; flex-direction: column; gap: 12px; color: var(--ink);">
+          <div style="aspect-ratio: 3 / 4; border-radius: 12px; background: rgb(60, 98, 79); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box;"><span style="font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-size: 26px; line-height: 1.15; color: rgb(255, 250, 238); max-width: 150px;"><span class="sc-interp">Mùa gió chướng</span></span><span style="font-size: 11px; letter-spacing: 0.14em; color: rgba(255, 250, 238, 0.85);">LILIKAN</span></div>
+          <div style="padding: 0px 2px 6px;"><div style="font-weight: 600; font-size: 15px;"><span class="sc-interp">Mùa gió chướng</span></div><div style="font-size: 12.5px; color: var(--muted); margin-top: 3px;"><span class="sc-interp">2 Quyển · 12 Chương</span></div></div>
+        </button>
+      
+        <button class="cardbtn" style="text-align: left; border: 1px solid transparent; border-radius: 14px; background: transparent; padding: 0px; display: flex; flex-direction: column; gap: 12px; color: var(--ink);">
+          <div style="aspect-ratio: 3 / 4; border-radius: 12px; background: rgb(138, 90, 60); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box;"><span style="font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-size: 26px; line-height: 1.15; color: rgb(255, 250, 238); max-width: 150px;"><span class="sc-interp">Thư gửi người bên kia sông</span></span><span style="font-size: 11px; letter-spacing: 0.14em; color: rgba(255, 250, 238, 0.85);">LILIKAN</span></div>
+          <div style="padding: 0px 2px 6px;"><div style="font-weight: 600; font-size: 15px;"><span class="sc-interp">Thư gửi người bên kia sông</span></div><div style="font-size: 12.5px; color: var(--muted); margin-top: 3px;"><span class="sc-interp">1 Quyển · 5 Chương</span></div></div>
+        </button>
+      
+        <button class="cardbtn" style="text-align: left; border: 1px solid transparent; border-radius: 14px; background: transparent; padding: 0px; display: flex; flex-direction: column; gap: 12px; color: var(--ink);">
+          <div style="aspect-ratio: 3 / 4; border-radius: 12px; background: rgb(65, 86, 107); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box;"><span style="font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-size: 26px; line-height: 1.15; color: rgb(255, 250, 238); max-width: 150px;"><span class="sc-interp">Nhật ký tàu đêm</span></span><span style="font-size: 11px; letter-spacing: 0.14em; color: rgba(255, 250, 238, 0.85);">LILIKAN</span></div>
+          <div style="padding: 0px 2px 6px;"><div style="font-weight: 600; font-size: 15px;"><span class="sc-interp">Nhật ký tàu đêm</span></div><div style="font-size: 12.5px; color: var(--muted); margin-top: 3px;"><span class="sc-interp">9 Chương</span></div></div>
+        </button>
+      
+        <button class="cardbtn" style="text-align: left; border: 1px solid transparent; border-radius: 14px; background: transparent; padding: 0px; display: flex; flex-direction: column; gap: 12px; color: var(--ink);">
+          <div style="aspect-ratio: 3 / 4; border-radius: 12px; background: rgb(107, 76, 95); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box;"><span style="font-family: &quot;Source Serif 4&quot;, Georgia, serif; font-size: 26px; line-height: 1.15; color: rgb(255, 250, 238); max-width: 150px;"><span class="sc-interp">Tiệm sách cuối phố</span></span><span style="font-size: 11px; letter-spacing: 0.14em; color: rgba(255, 250, 238, 0.85);">LILIKAN</span></div>
+          <div style="padding: 0px 2px 6px;"><div style="font-weight: 600; font-size: 15px;"><span class="sc-interp">Tiệm sách cuối phố</span></div><div style="font-size: 12.5px; color: var(--muted); margin-top: 3px;"><span class="sc-interp">Chưa có Chương</span></div></div>
+        </button>
+      
+    </div>
+    
+
+    
+    
+
+    
+    
+
+    
+    
+  </section>
+
+  
+  <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 18px; font-size: 13px; color: var(--muted);">
+    <span style="display: flex; align-items: center; gap: 8px;"><svg width="15" height="15" aria-hidden="true" style="color: var(--accent);"><use href="#i-check"></use></svg>Sao lưu gần nhất: hôm nay 11:30 · đủ 4 Truyện và 2 bản thảo độc lập</span>
+    <span style="display: flex; gap: 18px;"><button style="border: 0px; background: none; color: var(--accent); font-size: 13px; font-weight: 600; padding: 6px 0px;">Nhập dự án</button><button style="border: 0px; background: none; color: var(--accent); font-size: 13px; font-weight: 600; padding: 6px 0px;">Phục hồi</button></span>
+  </div>
+ </div></main></div></div></div></div>
+
+
+
+</body></html>
