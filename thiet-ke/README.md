@@ -1,14 +1,14 @@
 # Thiết kế UI/UX Lilikan (HTML)
 
-Tạo lúc: 02/12/2026  
-Nguồn: canvas thiết kế "Lilikan · Thiết kế UI/UX" trong Claude, bản 1796199840-a8b3.  
+Tạo lúc: 02/12/2026; xuất lại 09/12/2026  
+Nguồn: canvas thiết kế "Lilikan · Thiết kế UI/UX" trong Claude, bản 1796777652-0773.  
 Dành cho: các tài khoản cần xem thiết kế mà không mở được canvas.
 
 ## Có gì trong thư mục
 
 | Thư mục, tệp | Nội dung |
 |---|---|
-| `index.html` | Mục lục 44 bảng, nhóm theo trang của canvas. Mở tệp này trước. |
+| `index.html` | Mục lục 49 bảng, nhóm theo trang của canvas. Mở tệp này trước. |
 | `html/` | Mỗi bảng một tệp HTML tĩnh, đánh số theo thứ tự trên canvas. Mở thẳng bằng trình duyệt, không cần cài gì. |
 | `nguon/` | Mã nguồn `.dc.html` của từng bảng và `canvas.json` (vị trí, kích thước, trang). |
 
@@ -16,7 +16,7 @@ Dành cho: các tài khoản cần xem thiết kế mà không mở được can
 
 - **HTML tĩnh** là ảnh chụp DOM sau khi bảng dựng xong: đủ bố cục, chữ, màu, icon SVG; đã bỏ JavaScript. Dropdown, tab, nút bước… không bấm được, mỗi bảng chỉ giữ trạng thái mặc định khi mở. Font Source Serif 4 tải từ Google Fonts; không có mạng thì trình duyệt dùng font thay thế.
 - **Mã nguồn `.dc.html`** chứa đủ logic và mọi trạng thái (các bước, tab, chủ đề, dữ liệu mẫu) trong `renderVals()` và các khối `<sc-if>`, `<sc-for>`. Tệp này cần runtime của canvas để hiển thị, nên mở trực tiếp bằng trình duyệt sẽ không ra giao diện; dùng nó để đọc khi cần trạng thái mà bản tĩnh không có.
-- Trang **Đã ghép vào A0** là các bảng cũ đã gộp vào A0 (Trang tổng); giữ để tra cứu, A0 là bản hiện hành.
+- Trang **Đã ghép vào A0** là các bảng cũ đã gộp vào A0 (Trang tổng), và năm bảng nguồn M03, M03b, M06, M07, M08 chưa ghép (bản 02/12, trước khi chia lại mô-đun). Giữ để tra cứu; A0 là bản hiện hành.
 - Đặc tả và quyết định nằm ở repo tài liệu Lilikan (`docs/`); khi thiết kế và tài liệu lệch nhau, tài liệu `docs/hien-hanh` là nguồn chính.
 
 ## Danh sách bảng
@@ -33,7 +33,7 @@ Dành cho: các tài khoản cần xem thiết kế mà không mở được can
 | 12 | [A9 · Hồ sơ Wiki · kiểu Hiện đại (sửa tại chỗ, gõ nhanh, dòng thay đổi) và Cổ điển · 8 mục lớn, mục nhỏ tự tạo, khung tài](html/12-A9-Ho-so-Wiki.html) |  |
 | 13 | [A10 · Trang chọn bộ công cụ · cách viết + 13 gói thể loại, cấu trúc, phát hành xếp lớp · tinh chỉnh 4 phần nền, 10 mô-đun có phụ thuộc](html/13-A10-Bo-cong-cu.html) |  |
 | 16 | [A13 · Phiên bản, nhánh và đăng tải · bản đồ Chương 12 (VI v1–v5 với 12 mốc gộp, nhánh C, EN v1–v3), bản chính chọn hoặc](html/16-A13-Phien-ban-va-luong-mo.html) |  |
-| 17 | [A14 · Bộ định dạng vai trò · 11 ký hiệu (" ", nghiêng, - , Tên:, [ ], { }, / /, \ \, < >, *…*, / /) gán vai trò, 4 bộ có](html/17-A14-Bo-dinh-dang-vai-tro.html) |  |
+| 17 | [A14 · Bộ định dạng vai trò · 11 ký hiệu (" ", nghiêng, - , Tên:, \[ \], { }, \| \|, \\ \\, < >, *…*, / /) gán vai trò, 4 bộ có](html/17-A14-Bo-dinh-dang-vai-tro.html) |  |
 | 18 | [A15 · Soạn Wiki trong Soạn thảo · tab nhãn Wiki, Mục Wiki, Bản thảo / Điền trường, chuyển và sắp xếp mục giữa các khung,](html/18-A15-Soan-Wiki.html) | có |
 | 33 | [A16 · Lịch hư cấu · bắt đầu từ “1”; nhiều bộ lịch theo khu vực; mốc thế giới và truyện bắt đầu; Cơ bản / Nâng cao; sự kiện lặp](html/33-A16-Lich-hu-cau.html) |  |
 | 34 | [A17 · Ba trường hợp thời gian · ×100 (nơi chốn), 1 = 100 ngày (lịch), trùng sinh (mạch kể)](html/34-A17-Thoi-gian-dac-biet.html) |  |
@@ -68,13 +68,13 @@ Dành cho: các tài khoản cần xem thiết kế mà không mở được can
 | 37 | [F2 · Luồng thao tác chức năng · 79 chức năng, đường vào từng bước, hướng sửa](html/37-F2-Luong-thao-tac.html) | có |
 | 38 | [F3 · Ma trận tạo, xem, sửa, xóa · 24 loại dữ liệu, thao tác còn thiếu và nơi đã thiết kế](html/38-F3-Ma-tran-CRUD.html) | có |
 | 39 | [F4 · Mật độ màn hình · màn ngợp nút, ngợp chữ ở A0 và các bảng chưa ghép](html/39-F4-Mat-do-man-hinh.html) | có |
-| 40 | [F5 · Nhóm việc · việc còn lại gom theo chỗ làm, xếp theo lô (15 nhóm)](html/40-F5-Nhom-viec.html) | có |
+| 40 | [F5 · Nhóm việc · đợt hai: 16 nhóm, 126 việc, đánh dấu 36 mục chưa có](html/40-F5-Nhom-viec.html) | có |
 | 41 | [F6 · Phần chạm dữ liệu · đối chiếu tài liệu; mọi mục thiếu đã có thiết kế ở F7, F8](html/41-F6-Du-lieu-chua-thiet-ke.html) | có |
 | 42 | [F7 · Xóa Quyển, lưu trữ Quyển, gộp hồ sơ, chuyển kho · quyết định 02/12](html/42-F7-Xoa-Quyen-gop-ho-so.html) | có |
 | 43 | [F8 · Các ca dữ liệu còn lại · đánh số theo loại Chương, xóa Chương, gỡ quan hệ, bỏ lịch, nhập tệp](html/43-F8-Ca-du-lieu-con-lai.html) | có |
 | 44 | [F9 · Thư viện chức năng · thống kê sử dụng, gửi về trang quản lý, nhật ký cá nhân](html/44-F9-Thu-vien-chuc-nang.html) | có |
 
-### Đã ghép vào A0 · 11 bảng
+### Đã ghép vào A0 · 16 bảng
 
 | # | Bảng | Tương tác ở bản gốc |
 |---|---|---|
@@ -89,6 +89,11 @@ Dành cho: các tài khoản cần xem thiết kế mà không mở được can
 | 30 | [Quy tắc cột công cụ · 7 bảng, Timeline cột, phím tắt, cập nhật tài liệu](html/30-T4-Quy-tac-cot-cong-cu.html) |  |
 | 31 | [P10 · Cài đặt bản trước · đã làm sạch vào A0 Trang tổng (chạy thử)](html/31-P10-Cai-dat.html) | có |
 | 32 | [Danh mục cài đặt · nguyên tắc, khóa, nơi lưu, mốc, cập nhật tài liệu](html/32-P10b-Danh-muc-cai-dat.html) |  |
+| 45 | [M03 · Ý tưởng · danh sách, ghi ý nhanh, ý tưởng cạnh bản văn · nguồn cho M1 (chạy thử)](html/45-M03-Y-tuong.html) | có |
+| 46 | [M03b · Duyệt nhanh Ý tưởng · đưa ý thành hồ sơ Wiki hoặc bổ sung hồ sơ · nguồn cho M1 + M2 (chạy thử)](html/46-M03b-Duyet-nhanh.html) | có |
+| 47 | [M06 · Tìm kiếm toàn kho · phạm vi, kết quả theo nguồn · nguồn cho N5 và trang Tìm kiếm của A0 (chạy thử)](html/47-M06-Tim-kiem.html) | có |
+| 48 | [M07 · Ngôn ngữ và đối chiếu bản dịch · nguồn cho M10 (chạy thử)](html/48-M07-Ngon-ngu-doi-chieu.html) | có |
+| 49 | [M08 · Hành trình viết · phiên viết, mục tiêu, sản lượng · nguồn cho M8 (chạy thử)](html/49-M08-Hanh-trinh-viet.html) | có |
 
 ## Cập nhật
 
