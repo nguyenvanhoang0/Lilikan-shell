@@ -1133,6 +1133,42 @@ button.sh-fold:hover { background: var(--line2); }
 .wt5 .wt-panel { padding-bottom: calc(48px + 20vh); }
 .tmapw, .tgridw, .fullsp.wtv .wtv-main, .wt-gridwrap { cursor: grab; }
 .tmapw[data-grab], .tgridw[data-grab], .fullsp.wtv .wtv-main[data-grab], .wt-gridwrap[data-grab] { cursor: grabbing; user-select: none; }
+.wf { position: relative; display: flex; flex-direction: column; height: 100vh; min-height: 620px; overflow: hidden; background: var(--rail); }
+.wf > .app { flex: 1 1 0px; height: auto; min-height: 0px; }
+.wf .tbar { flex: 0 0 36px; display: flex; align-items: center; background: var(--rail); color: var(--railInk); user-select: none; font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+.wf .tb-l { position: relative; flex: 0 0 auto; display: grid; place-items: center; width: 22px; height: 22px; margin: 0px 10px 0px 12px; border-radius: 7px; background: var(--logoBg); border: 1px solid var(--logoLine); }
+.wf .tb-l b { font-family: "Source Serif 4", Georgia, serif; font-weight: 500; font-size: 15px; line-height: 1; color: rgb(243, 239, 227); margin-top: -1px; }
+.wf .tb-l i { position: absolute; left: 13px; bottom: 4px; width: 3px; height: 3px; border-radius: 50%; background: rgb(224, 174, 138); }
+.wf .tb-t { min-width: 0px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12.5px; }
+.wf .tb-sp { flex: 1 1 0%; }
+.wf .tb-pill { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px; height: 22px; margin-left: 12px; padding: 0px 10px; border-radius: 999px; background: var(--railOn); color: var(--railOnInk); font-size: 12px; }
+.wf .tb-spin { width: 10px; height: 10px; border-radius: 50%; border-width: 1.5px; border-style: solid; border-color: currentcolor transparent currentcolor currentcolor; border-image: none; animation: 1s linear 0s infinite normal none running tbsp; }
+@keyframes tbsp { 
+  100% { transform: rotate(360deg); }
+}
+.wf .tb-b { display: flex; align-self: stretch; }
+.wf .tbb { position: relative; display: grid; place-items: center; width: 44px; height: 100%; padding: 0px; border: 0px; background: transparent; color: inherit; cursor: pointer; }
+.wf .tbb::before { content: ""; position: absolute; inset: 5px 6px; border-radius: 8px; transition: background 0.12s; }
+.wf .tbb svg { position: relative; width: 12px; height: 12px; fill: none; stroke: currentcolor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.wf .tbb:hover::before { background: var(--railHover); }
+.wf .tbb:active::before { background: var(--railOn); }
+.wf .tbb.x:hover { color: rgb(255, 255, 255); }
+.wf .tbb.x:hover::before { background: rgb(177, 58, 43); }
+.wf .tbb.x:active::before { background: rgb(150, 47, 34); }
+.wf .tb-hot { display: none; }
+.wf[data-nav="left"] .tb-l { display: none; }
+.wf[data-nav="left"] .tb-t { padding-left: calc(var(--navW) + 16px); }
+.wf[data-mode="focus1"] .tbar, .wf[data-mode="focus2"] .tbar { position: absolute; top: 0px; left: 0px; right: 0px; z-index: 40; transform: translateY(-100%); transition: transform 0.18s 0.6s; box-shadow: 0 6px 18px var(--shadow); }
+.wf[data-mode="focus1"] .tb-hot, .wf[data-mode="focus2"] .tb-hot { display: block; position: absolute; top: 0px; left: 0px; right: 0px; height: 4px; z-index: 41; }
+.wf .tb-hot:hover + .tbar, .wf[data-mode] .tbar:hover, .wf[data-mode] .tbar:focus-within { transform: none; transition-delay: 0s; }
+@media (prefers-reduced-motion: reduce) {
+  .wf .tbar { transition: none !important; }
+  .wf .tb-spin { animation: auto ease 0s 1 normal none running none; }
+}
+@media (forced-colors: active) {
+  .wf .tbb:hover::before { background: highlight; }
+  .wf .tbb:hover { color: highlighttext; }
+}
 body:not([data-dc-editor-overlay-hidden]) [data-dc-editor-hover][data-dc-editor-hover-stroke]:not([data-dc-editor-selected]) { filter: drop-shadow(0 0 calc(1*var(--dc-chrome-unit,1px)) color-mix(in srgb,#2a78d6 90%,transparent)) drop-shadow(0 0 calc(2*var(--dc-chrome-unit,1px)) color-mix(in srgb,#2a78d6 55%,transparent)) !important; }
 body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy="copy"]) [data-dc-editor-dragging], body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy]) [data-dc-dragging], body[data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower] { opacity: 0.55 !important; }
 :is(body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy="copy"]) [data-dc-editor-dragging], body:not([data-dc-editor-overlay-hidden]):not([data-dc-editor-proxy]) [data-dc-dragging], body[data-dc-editor-brk]:not([data-dc-editor-overlay-hidden]) [data-dc-drag-follower]):where(:not([style*="outline-offset"])) { outline: calc(2*var(--dc-chrome-unit,1px)) solid #2a78d6 !important; outline-offset: calc(-1*var(--dc-chrome-unit,1px)) !important; }
@@ -1169,7 +1205,7 @@ html:has(body[data-dc-capturing]), body[data-dc-capturing] { transition: none !i
 html[data-dc-canvas] { overflow: hidden; }
 html[data-dc-canvas] body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host)::before { content: ""; position: absolute; left: -100000px; top: -100000px; width: 200000px; height: 200000px; pointer-events: none; background: repeating-linear-gradient(45deg,var(--dc-editor-hatch-ink,rgba(0,0,0,.05)) 0 8px,transparent 8px 16px); clip-path: polygon(0px 0px, 100% 0px, 100% 50%, 50% 50%, 50% 100%, 0px 100%); }</style></head>
 <body>
-<div id="dc-root"><div class="sc-host"><div class="app" data-nav="left" data-size="mid" data-st="bottom" data-motion="sys" data-mode="normal" data-facts="always" style="--bg: #F3F5F2; --bg2: #E9EEE9; --surface: #FFFFFF; --paper: #FFFFFF; --desk: #EEF1EC; --ink: #20302A; --ink2: #3A4A42; --muted: #58655E; --line: rgba(32,48,42,.16); --line2: rgba(32,48,42,.09); --ctl: #77857D; --accent: #325F4B; --onaccent: #FFFFFF; --sel: #E3EAE4; --accentBg: #DCE8DF; --btn: #233D32; --onbtn: #FFFFFF; --rail: #233D32; --railInk: rgba(235,242,230,.82); --railHover: rgba(235,242,230,.1); --railOn: rgba(210,231,201,.22); --railOnInk: #FFFFFF; --logoBg: rgba(255,255,255,.09); --logoLine: rgba(255,255,255,.2); --warn: #8F5409; --warnBg: #FBF1DC; --err: #A83A2A; --errText: #8A2A1D; --errBg: #FBE9E3; --focus: #1D5FD0; --halo: #FFFFFF; --pborder: rgba(32,48,42,.14); --shadow: rgba(30,45,38,.12); --hiCur: #E2BE5E; --hi: #F4E6B8; --marginLine: rgba(168,58,42,.3); --navW: 72px; --nbS: 48px; --sbH: 34px; --sbF: 12.5px;">
+<div id="dc-root"><div class="sc-host"><div class="wf" data-mode="normal" data-nav="left" data-max="true" style="--bg: #F3F5F2; --bg2: #E9EEE9; --surface: #FFFFFF; --paper: #FFFFFF; --desk: #EEF1EC; --ink: #20302A; --ink2: #3A4A42; --muted: #58655E; --line: rgba(32,48,42,.16); --line2: rgba(32,48,42,.09); --ctl: #77857D; --accent: #325F4B; --onaccent: #FFFFFF; --sel: #E3EAE4; --accentBg: #DCE8DF; --btn: #233D32; --onbtn: #FFFFFF; --rail: #233D32; --railInk: rgba(235,242,230,.82); --railHover: rgba(235,242,230,.1); --railOn: rgba(210,231,201,.22); --railOnInk: #FFFFFF; --logoBg: rgba(255,255,255,.09); --logoLine: rgba(255,255,255,.2); --warn: #8F5409; --warnBg: #FBF1DC; --err: #A83A2A; --errText: #8A2A1D; --errBg: #FBE9E3; --focus: #1D5FD0; --halo: #FFFFFF; --pborder: rgba(32,48,42,.14); --shadow: rgba(30,45,38,.12); --hiCur: #E2BE5E; --hi: #F4E6B8; --marginLine: rgba(168,58,42,.3); --navW: 72px; --nbS: 48px; --sbH: 34px; --sbF: 12.5px;"><div class="tb-hot" aria-hidden="true"></div><div class="tbar"><span class="tb-l" role="img" aria-label="Lilikan"><b>L</b><i></i></span><span class="tb-t"><span class="sc-interp">Thư viện — Lilikan</span></span><span class="tb-sp"></span><div class="tb-b" role="group" aria-label="Điều khiển cửa sổ"><button class="tbb" tabindex="-1" aria-label="Ẩn" title="Ẩn · Win+↓"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.6 8.4h6.8"></path></svg></button><button class="tbb" tabindex="-1" aria-label="Thu gọn" title="Thu gọn · Win+↓"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4.4 4.2V3.7a1.1 1.1 0 0 1 1.1-1.1h2.8a1.1 1.1 0 0 1 1.1 1.1v2.8a1.1 1.1 0 0 1-1.1 1.1h-.5"></path><rect x="2.6" y="4.4" width="5" height="5" rx="1.3"></rect></svg></button><button class="tbb x" tabindex="-1" aria-label="Đóng" title="Đóng · Alt+F4"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3.2 3.2 5.6 5.6M8.8 3.2 3.2 8.8"></path></svg></button></div></div><div class="app" data-nav="left" data-size="mid" data-st="bottom" data-motion="sys" data-mode="normal" data-facts="always" style="--bg: #F3F5F2; --bg2: #E9EEE9; --surface: #FFFFFF; --paper: #FFFFFF; --desk: #EEF1EC; --ink: #20302A; --ink2: #3A4A42; --muted: #58655E; --line: rgba(32,48,42,.16); --line2: rgba(32,48,42,.09); --ctl: #77857D; --accent: #325F4B; --onaccent: #FFFFFF; --sel: #E3EAE4; --accentBg: #DCE8DF; --btn: #233D32; --onbtn: #FFFFFF; --rail: #233D32; --railInk: rgba(235,242,230,.82); --railHover: rgba(235,242,230,.1); --railOn: rgba(210,231,201,.22); --railOnInk: #FFFFFF; --logoBg: rgba(255,255,255,.09); --logoLine: rgba(255,255,255,.2); --warn: #8F5409; --warnBg: #FBF1DC; --err: #A83A2A; --errText: #8A2A1D; --errBg: #FBE9E3; --focus: #1D5FD0; --halo: #FFFFFF; --pborder: rgba(32,48,42,.14); --shadow: rgba(30,45,38,.12); --hiCur: #E2BE5E; --hi: #F4E6B8; --marginLine: rgba(168,58,42,.3); --navW: 72px; --nbS: 48px; --sbH: 34px; --sbF: 12.5px;">
   <nav class="nav" aria-label="Điều hướng chính">
     <div class="logo" role="img" aria-label="Lilikan"><b>L</b><i aria-hidden="true"></i></div>
     
@@ -1247,7 +1283,7 @@ html[data-dc-canvas] body[data-dc-editor-on] .sc-host:not(.sc-host .sc-host)::be
   
   
   
-  </div></div></div>
+  </div></div></div></div>
 
 
 
